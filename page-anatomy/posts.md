@@ -94,3 +94,49 @@ Template by Ira Bodnar and the Ryze AI team, inspired by Rob Hoffman's SOP. Orig
 
 ### Follow-up post (optional, a few days later)
 Post `anatomy-carousel.pdf` as a LinkedIn document. Hook: "Save this before you write your next page. 19 elements, 7 CTAs, 6 technical checks, in 4 slides."
+
+---
+
+# Video version: the whole infographic, scrolling (X + LinkedIn)
+
+`anatomy-scroll.mp4`: 1080 × 1350, 78 seconds. It opens on the cover for 3 seconds, scrolls top to bottom, pauses at each section (page map, elements 01–10, 11–19, the 7 CTAs, the tech layer), and has an orange progress bar along the bottom. Upload it as native video on both platforms (it autoplays muted). `anatomy-long.png` is the same infographic as one full-size image.
+
+## X. Attach `anatomy-scroll.mp4`
+
+The anatomy of a page that wins Google and AI search.
+
+19 elements. 7 CTAs. 6 technical checks.
+
+Top to bottom, in 78 seconds 👇
+
+Bookmark it. Readable versions of every section are in the reply.
+
+### Reply 1. Attach `x-01.png` → `x-04.png`
+The full template, section by section. Tap to zoom.
+
+Template by @irabukht and Ryze AI, inspired by @RobHoffman_'s SOP.
+
+## LinkedIn. Upload `anatomy-scroll.mp4`
+
+Your page isn't losing in AI search because of what you wrote.
+
+It's losing because of how it's built.
+
+AI doesn't read pages top to bottom. It lifts pieces: the 40–60 word answer, the key facts, one row of a comparison table, one FAQ answer.
+
+This is the full anatomy of a page that wins both Google and AI search:
+
+→ 19 on-page elements, in the order they appear
+→ 7 places to ask for the conversion
+→ 6 technical checks most pages skip
+
+Watch it scroll, then save the full version from the comments.
+
+Which of the 19 is your best page missing?
+
+#AISearch #GEO #B2BMarketing
+
+### First comment. Attach `anatomy-full.png`
+The full template, every element explained. Save it.
+
+Template by Ira Bodnar and the Ryze AI team, inspired by Rob Hoffman's SOP.

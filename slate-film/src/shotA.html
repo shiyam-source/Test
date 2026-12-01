@@ -1,0 +1,348 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Slate — The Birth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#050505;overflow:hidden}
+  #stage{display:none}
+  canvas{position:absolute;inset:0;width:100%;height:100%}
+  #grain{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.22;pointer-events:none}
+  .bar{position:absolute;left:0;right:0;height:9.5%;background:#000;z-index:5}
+  .bar.top{top:0}.bar.bot{bottom:0}
+  #cap{position:absolute;left:7%;top:15%;font:500 1.15vw 'JetBrains Mono',monospace;color:#e9e2d8;letter-spacing:.18em;opacity:0;z-index:4}
+  #cap span{color:#ff5a1f}
+  #day{position:absolute;left:0;right:0;top:76%;text-align:center;font:italic 4.4vw 'Instrument Serif',serif;color:#f4efe8;opacity:0;z-index:4;letter-spacing:.01em}
+  #vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.65) 100%);pointer-events:none;z-index:3}
+  #fade{position:absolute;inset:0;background:#000;z-index:6;opacity:1}
+</style>
+<script type="importmap">
+{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<canvas id="c"></canvas>
+<canvas id="grain"></canvas>
+<div id="vig"></div>
+<div id="cap"></div>
+<div id="day">Day 1.</div>
+<div class="bar top"></div><div class="bar bot"></div>
+<div id="fade"></div>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+
+const params = new URLSearchParams(location.search);
+const W = +params.get('w') || 1920, H = +params.get('h') || 1080;
+const SS = +params.get('ss') || 1.5;          // supersampling factor
+const DUR = 10.0;
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lerp=(a,b,t)=>a+(b-a)*t;
+const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
+const easeOutBack=(t)=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2);};
+const easeInOut=(t)=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function rng(seed){let s=seed>>>0;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return((s>>>0)%100000)/100000;};}
+
+// ---------- renderer ----------
+const canvas=document.getElementById('c');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);
+renderer.setSize(W*SS,H*SS,false);
+renderer.setClearColor(0x050505,1);
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.05;
+
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(30,W/H,0.05,200);
+const pmrem=new THREE.PMREMGenerator(renderer);
+scene.environment=pmrem.fromScene(new RoomEnvironment(),0.04).texture;
+{const c=document.createElement('canvas');c.width=1024;c.height=576;const x=c.getContext('2d');
+ const g=x.createRadialGradient(512,250,0,512,250,620);g.addColorStop(0,'#1a1310');g.addColorStop(0.45,'#0c0a09');g.addColorStop(1,'#030303');
+ x.fillStyle=g;x.fillRect(0,0,1024,576);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;scene.background=t;}
+
+// ---------- fur shell material ----------
+const furVS=/* glsl */`
+uniform float uShell,uLen,uGrow,uTime,uWind,uGravity,uClump;
+varying vec3 vObjPos; varying vec3 vObjN; varying vec3 vWN; varying vec3 vWP; varying float vH;
+float h3(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}
+float n3(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+  return mix(mix(mix(h3(i),h3(i+vec3(1,0,0)),f.x),mix(h3(i+vec3(0,1,0)),h3(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3(1,1,1)),f.x),f.y),f.z);}
+void main(){
+  vec3 n=normalize(normal);
+  float h=uShell;
+  float L=uLen*uGrow;
+  vec3 p=position+n*(L*h);
+  // clumping: strands lean together in tufts
+  vec3 cl=vec3(n3(position*7.0)-.5,n3(position*7.0+11.3)-.5,n3(position*7.0+23.1)-.5);
+  vec3 cl2=vec3(n3(position*19.0+3.0)-.5,n3(position*19.0+41.3)-.5,n3(position*19.0+9.1)-.5);
+  p+=(cl*2.0+cl2*1.4)*uClump*L*h*h;
+  // gravity droop + wind
+  p.y-=uGravity*L*h*h;
+  float w=sin(uTime*2.3+position.y*4.0+position.x*3.0)+0.5*sin(uTime*5.1+position.z*6.0);
+  p.x+=w*uWind*L*h*h; p.z+=w*uWind*L*h*h*0.6;
+  vObjPos=position; vObjN=n; vH=h;
+  vec4 wp=modelMatrix*vec4(p,1.0);
+  vWP=wp.xyz; vWN=normalize(mat3(modelMatrix)*n);
+  gl_Position=projectionMatrix*viewMatrix*wp;
+}`;
+const furFS=/* glsl */`
+uniform float uShell,uDensity,uExposure,uRim,uEyeR,uSpec;
+uniform vec3 uRoot,uTip,uRimColor,uKey,uKeyColor,uFill,uFillColor,uEyeL,uEyeRt;
+varying vec3 vObjPos; varying vec3 vObjN; varying vec3 vWN; varying vec3 vWP; varying float vH;
+vec2 hh2(vec2 p){return fract(sin(vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3))))*43758.5453);}
+float hh(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*91543.17);}
+void main(){
+  vec3 an=abs(vObjN);
+  vec2 c=(an.x>an.y&&an.x>an.z)?vObjPos.yz+vec2(3.1,0.0):((an.y>an.z)?vObjPos.xz+vec2(0.0,7.7):vObjPos.xy);
+  vec2 g=c*uDensity; vec2 cell=floor(g); vec2 f=fract(g);
+  float md=9.0; float sh=0.0;
+  for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){
+    vec2 o=vec2(float(i),float(j));
+    vec2 r=hh2(cell+o);
+    vec2 d=o+r-f; float dd=dot(d,d);
+    if(dd<md){md=dd;sh=hh(cell+o);}
+  }
+  float h=vH;
+  float sl=mix(0.45,1.0,sh);
+  // part the fur around the eyes so they read cleanly
+  float de=min(length(vObjPos-uEyeL),length(vObjPos-uEyeRt));
+  sl*=smoothstep(uEyeR*0.55,uEyeR*1.15,de)*0.4+0.6;
+  if(h>0.001){
+    if(h>sl) discard;
+    float q=h/sl;
+    float rad=0.56*(1.0-q*q*q)+0.04;
+    if(sqrt(md)>rad) discard;
+  }
+  vec3 N=normalize(vWN);
+  vec3 V=normalize(cameraPosition-vWP);
+  vec3 Lk=normalize(uKey), Lf=normalize(uFill);
+  float dk=clamp(dot(N,Lk)*0.55+0.45,0.0,1.0);
+  float df=clamp(dot(N,Lf)*0.5+0.5,0.0,1.0);
+  float ao=mix(0.42,1.0,pow(h/sl,0.6));
+  ao*=mix(0.7,1.0,h);                       // deeper occlusion near skin
+  vec3 base=mix(uRoot,uTip,smoothstep(0.0,1.0,h)*mix(.6,1.,sh));
+  vec3 col=base*(uKeyColor*dk*1.15+uFillColor*df*0.45)*ao;
+  // strand highlight (Kajiya-Kay style along the normal-aligned strand)
+  vec3 Hv=normalize(Lk+V); float th=dot(N,Hv);
+  col+=uKeyColor*pow(sqrt(max(0.0,1.0-th*th)),48.0)*uSpec*h*h;
+  // rim / back-scatter glow
+  float rim=pow(1.0-max(dot(N,V),0.0),2.2);
+  col+=uRimColor*rim*uRim*(0.25+0.75*h);
+  gl_FragColor=vec4(col*uExposure,1.0);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+}`;
+
+const light={
+  key:new THREE.Vector3(-0.55,0.75,0.6), keyColor:new THREE.Color(1.0,0.93,0.84),
+  fill:new THREE.Vector3(0.7,-0.2,0.5), fillColor:new THREE.Color(0.45,0.5,0.62),
+};
+const eyeL=new THREE.Vector3(-0.115,0.07,0.47), eyeR=new THREE.Vector3(0.115,0.07,0.47);
+const furGroups=[];
+function makeFur(geo,o){
+  const shared={
+    uLen:{value:o.len},uGrow:{value:1},uTime:{value:0},uWind:{value:o.wind??0.25},uGravity:{value:o.gravity??0.35},
+    uClump:{value:o.clump??0.35},uDensity:{value:o.density},uExposure:{value:o.exposure??1},
+    uRim:{value:o.rim??0.8},uSpec:{value:o.spec??0.25},uEyeR:{value:o.eyeR??0.0},
+    uRoot:{value:new THREE.Color(o.root)},uTip:{value:new THREE.Color(o.tip)},uRimColor:{value:new THREE.Color(o.rimColor)},
+    uKey:{value:light.key},uKeyColor:{value:light.keyColor},uFill:{value:light.fill},uFillColor:{value:light.fillColor},
+    uEyeL:{value:eyeL},uEyeRt:{value:eyeR},
+  };
+  const g=new THREE.Group();
+  for(let i=0;i<o.shells;i++){
+    const m=new THREE.ShaderMaterial({uniforms:{...shared,uShell:{value:i/(o.shells-1)}},vertexShader:furVS,fragmentShader:furFS});
+    const mesh=new THREE.Mesh(geo,m); mesh.renderOrder=i; mesh.frustumCulled=false;
+    g.add(mesh);
+  }
+  g.userData.u=shared; furGroups.push(g);
+  return g;
+}
+
+// ---------- Slate ----------
+const slate=new THREE.Group(); scene.add(slate);
+const body=new THREE.Group(); slate.add(body);
+let bodyGeo=new RoundedBoxGeometry(0.96,1.04,0.9,8,0.22);bodyGeo.deleteAttribute('uv');bodyGeo.deleteAttribute('normal');bodyGeo=mergeVertices(bodyGeo,1e-4);
+// soften: slight pillow bulge
+{const p=bodyGeo.attributes.position;const v=new THREE.Vector3();
+ for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const k=1+0.05*(1-Math.abs(v.y)/0.52);v.x*=k;v.z*=k;if(v.y<0)v.x*=1+0.03*(-v.y);p.setXYZ(i,v.x,v.y,v.z);}
+ bodyGeo.computeVertexNormals();}
+const bodyFur=makeFur(bodyGeo,{shells:56,len:0.09,density:118,root:'#9a1c05',tip:'#ff5d24',rimColor:'#ff5a1c',rim:1.3,wind:0.3,gravity:0.28,clump:0.8,spec:0.3,eyeR:0.075,exposure:1.2});
+body.add(bodyFur);
+
+// eyes: glossy black plush ovals
+const eyeMat=new THREE.MeshPhysicalMaterial({color:0x020202,roughness:0.55,clearcoat:0.35,clearcoatRoughness:0.4,envMapIntensity:0.45,sheen:1,sheenRoughness:0.6,sheenColor:new THREE.Color(0x3a2a24)});
+const eyeGeo=new THREE.CapsuleGeometry(0.034,0.07,8,16);
+const eyes=[eyeL,eyeR].map(p=>{const e=new THREE.Mesh(eyeGeo,eyeMat);e.position.copy(p).add(new THREE.Vector3(0,0,0.068));e.scale.set(1,1,0.55);body.add(e);return e;});
+
+// limbs (black felt-plush)
+function tube(points,r,seg=48){return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points.map(a=>new THREE.Vector3(...a))),seg,r,18,false);}
+function capEnds(g,geoA,ptsA,r){ // add spheres to cap tube ends
+  for(const p of [ptsA[0],ptsA[ptsA.length-1]]){const s=new THREE.SphereGeometry(r,24,16);s.translate(...p);g.push(s);}
+}
+const limbOpts={len:0.028,density:200,root:'#050404',tip:'#4a4440',rimColor:'#8a4a30',rim:0.42,wind:0.1,gravity:0.1,clump:0.3,spec:0.9,exposure:1.35};
+const limbs=new THREE.Group(); body.add(limbs);
+function limb(pts,r,shells=14,extraR){
+  const geos=[tube(pts,r)]; capEnds(geos,null,pts,r);
+  if(extraR){const s=new THREE.SphereGeometry(extraR,28,20);s.translate(...pts[pts.length-1]);geos.push(s);}
+  geos.forEach(g=>limbs.add(makeFur(g,{...limbOpts,shells})));
+}
+// arms: out from the sides, elbow down, fist raised (meditation)
+for(const s of [-1,1]){
+  limb([[s*0.47,-0.06,0.02],[s*0.62,-0.2,0.05],[s*0.74,-0.18,0.08],[s*0.78,-0.06,0.1]],0.052,12,0.085);
+  // thumb nub
+  const t=new THREE.SphereGeometry(0.04,20,14); t.translate(s*0.72,0.0,0.15); limbs.add(makeFur(t,{...limbOpts,shells:10}));
+}
+// crossed legs under the body
+limb([[-0.38,-0.5,-0.05],[-0.18,-0.6,0.18],[0.12,-0.62,0.3],[0.3,-0.6,0.32]],0.11,14,0.13);
+limb([[0.38,-0.52,-0.08],[0.2,-0.63,0.12],[-0.1,-0.66,0.26],[-0.3,-0.63,0.3]],0.11,14,0.13);
+
+// hanging thread (as in the brand art)
+const thread=new THREE.Mesh(new THREE.CylinderGeometry(0.0035,0.0035,30,6),new THREE.MeshStandardMaterial({color:0xd8d2c8,roughness:0.6,emissive:0x221e1a}));
+thread.position.set(0,0.52+15,0); slate.add(thread);
+
+// lights for standard materials
+scene.add(new THREE.AmbientLight(0x404050,0.4));
+const kl=new THREE.DirectionalLight(0xffeedd,2.2); kl.position.copy(light.key).multiplyScalar(5); scene.add(kl);
+const rimL=new THREE.PointLight(0xff5a1a,6,6,1.5); rimL.position.set(0,0.1,-0.9); scene.add(rimL);
+
+// ---------- glow sprites ----------
+function radialTex(stops){const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
+  const g=x.createRadialGradient(128,128,0,128,128,128);stops.forEach(([o,col])=>g.addColorStop(o,col));x.fillStyle=g;x.fillRect(0,0,256,256);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+const haloTex=radialTex([[0,'rgba(255,110,40,1)'],[0.25,'rgba(255,80,25,.55)'],[0.6,'rgba(200,50,10,.12)'],[1,'rgba(0,0,0,0)']]);
+const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:haloTex,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true}));
+halo.position.set(0,0,-0.7); halo.scale.set(3.2,3.2,1); scene.add(halo);
+const coreTex=radialTex([[0,'rgba(255,245,225,1)'],[0.18,'rgba(255,190,120,.9)'],[0.45,'rgba(255,90,30,.35)'],[1,'rgba(0,0,0,0)']]);
+const core=new THREE.Sprite(new THREE.SpriteMaterial({map:coreTex,blending:THREE.AdditiveBlending,depthWrite:false,depthTest:false,transparent:true}));
+core.scale.set(1,1,1); core.renderOrder=999; scene.add(core);
+
+// ---------- stars ----------
+function starLayer(n,spread,depth,size,seed){
+  const r=rng(seed);const pos=new Float32Array(n*3),ph=new Float32Array(n),br=new Float32Array(n);
+  for(let i=0;i<n;i++){pos[i*3]=(r()-.5)*spread;pos[i*3+1]=(r()-.5)*spread*0.6;pos[i*3+2]=-depth-r()*depth;ph[i]=r()*6.28;br[i]=Math.pow(r(),3);}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('ph',new THREE.BufferAttribute(ph,1));g.setAttribute('br',new THREE.BufferAttribute(br,1));
+  const m=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uTime:{value:0},uSize:{value:size*SS},uFade:{value:0}},
+    vertexShader:`attribute float ph,br;uniform float uTime,uSize;varying float vA;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;
+      vA=(0.25+0.75*br)*(0.7+0.3*sin(uTime*1.7+ph));gl_PointSize=uSize*(0.5+br)*(30./-mv.z);}`,
+    fragmentShader:`uniform float uFade;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.0,d);gl_FragColor=vec4(vec3(1.,.96,.9)*a*vA*uFade,1.);}`});
+  const p=new THREE.Points(g,m);p.frustumCulled=false;return p;}
+const stars=[starLayer(900,60,12,2.2,7),starLayer(500,40,6,2.6,11),starLayer(160,20,3,3.0,13)];
+stars.forEach(s=>scene.add(s));
+
+// ---------- knowledge particles spiralling in ----------
+const NP=1400; const pr=rng(42);
+const pData=[]; const pPos=new Float32Array(NP*3), pCol=new Float32Array(NP*3), pSz=new Float32Array(NP);
+for(let i=0;i<NP;i++){
+  const a=pr()*Math.PI*2, el=(pr()-.5)*1.6, R=3+pr()*5, t0=0.2+pr()*3.6, dur=1.0+pr()*1.6, spin=(pr()<.5?-1:1)*(1.5+pr()*2.5);
+  pData.push({a,el,R,t0,dur,spin});
+  const warm=pr(); pCol.set(warm<.6?[1,.55+pr()*.3,.25]:[1,.95,.85],i*3); pSz[i]=0.6+pr()*1.6;
+}
+const pGeo=new THREE.BufferGeometry();pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));pGeo.setAttribute('color',new THREE.BufferAttribute(pCol,3));pGeo.setAttribute('sz',new THREE.BufferAttribute(pSz,1));
+const pAlpha=new Float32Array(NP);pGeo.setAttribute('al',new THREE.BufferAttribute(pAlpha,1));
+const pMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uS:{value:9*SS}},
+  vertexShader:`attribute vec3 color;attribute float sz,al;uniform float uS;varying vec3 vC;varying float vA;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;gl_PointSize=uS*sz*(3./-mv.z);vC=color;vA=al;}`,
+  fragmentShader:`varying vec3 vC;varying float vA;void main(){float d=length(gl_PointCoord-.5);float a=pow(smoothstep(.5,.0,d),1.6);gl_FragColor=vec4(vC*a*vA*1.6,1.);}`});
+const parts=new THREE.Points(pGeo,pMat);parts.frustumCulled=false;scene.add(parts);
+
+// word sprites: the knowledge it swallows
+const words=['SEO','AEO','GEO','ChatGPT','Perplexity','Gemini','Ahrefs','Semrush','GSC','Webflow','Reddit ×10,000','BrightonSEO','schema.org','llms.txt','Core Web Vitals','E-E-A-T','Meta Ads','GA4','Claude','Copilot'];
+const wr=rng(99);
+const wordSprites=words.map((w,i)=>{
+  const c=document.createElement('canvas');c.width=512;c.height=96;const x=c.getContext('2d');
+  x.font="500 44px 'JetBrains Mono', monospace";x.textAlign='center';x.textBaseline='middle';
+  x.shadowColor='rgba(255,120,50,.9)';x.shadowBlur=18;x.fillStyle='#ffe9d6';x.fillText(w,256,48);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;
+  const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));
+  s.userData={a:wr()*Math.PI*2,el:(wr()-.5)*1.2,R:2.6+wr()*2.2,t0:0.7+i*0.15+wr()*0.3,dur:1.5+wr()*0.8,spin:(wr()<.5?-1:1)*(0.8+wr())};
+  s.scale.set(0.9,0.17,1);scene.add(s);return s;});
+
+// ---------- grain ----------
+const gc=document.getElementById('grain');gc.width=W/2;gc.height=H/2;const gx=gc.getContext('2d');const gImg=gx.createImageData(gc.width,gc.height);
+function grain(seed){const r=rng(seed*7919+1);const d=gImg.data;for(let i=0;i<d.length;i+=4){const v=r()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}gx.putImageData(gImg,0,0);}
+
+// ---------- timeline ----------
+const cap=document.getElementById('cap'), day=document.getElementById('day'), fade=document.getElementById('fade');
+const capText='FRIDAY, 6:59 PM';
+function eyeOpen(t){
+  if(t<6.1) return 0.1;
+  if(t<6.3) return lerp(0.1,1,smooth(6.1,6.3,t));
+  const blink=(c)=>{const d=Math.abs(t-c);return d<0.09?lerp(0.08,1,d/0.09):1;};
+  return Math.min(blink(7.0),blink(7.45));
+}
+window.seek=function(t){
+  // fades & text
+  fade.style.opacity=String(1-smooth(0,0.8,t)+smooth(DUR-0.35,DUR,t));
+  const n=Math.floor(clamp((t-0.6)/1.1)*capText.length);
+  cap.innerHTML=capText.slice(0,n).replace('6:59','<span>6:59</span>');
+  cap.style.opacity=String(smooth(0.5,0.7,t)*(1-smooth(3.0,3.6,t)));
+  day.style.opacity=String(smooth(8.0,8.7,t));
+  day.style.transform=`translateY(${(1-smooth(8.0,8.9,t))*14}px)`;
+  day.style.filter=`blur(${(1-smooth(8.0,8.8,t))*6}px)`;
+
+  // camera: slow push in with a gentle arc
+  const ct=easeInOut(clamp(t/DUR));
+  const ang=lerp(-0.22,0.06,ct), dist=lerp(8.0,4.45,ct);
+  camera.position.set(Math.sin(ang)*dist,lerp(0.55,0.12,ct),Math.cos(ang)*dist);
+  camera.lookAt(0,lerp(-0.05,-0.3,ct),0);
+  camera.fov=30; camera.updateProjectionMatrix();
+
+  // birth
+  const form=clamp((t-3.3)/1.3);
+  const sc=form<=0?0.0001:easeOutBack(form);
+  const breathe=1+0.012*Math.sin(t*2.1);
+  slate.scale.set(sc*breathe,sc/breathe,sc*breathe);
+  slate.position.y=0.04*Math.sin(t*1.3)+(1-sc)*0.1;
+  slate.rotation.y=0.05*Math.sin(t*0.7);
+  slate.rotation.z=0.015*Math.sin(t*0.9);
+  const grow=smooth(3.5,5.4,t);
+  const absorb=Math.exp(-Math.pow((t-4.4)/0.9,2));
+  for(const g of furGroups){const u=g.userData.u;u.uTime.value=t;u.uGrow.value=Math.max(grow,0.02);u.uWind.value=(g===bodyFur?0.3:0.1)+absorb*1.1;}
+  thread.visible=t>4.2; thread.material.opacity=1;
+  eyes.forEach(e=>{e.scale.y=eyeOpen(t);e.visible=form>0.6;});
+
+  // glow: seed of light -> flash -> warm halo
+  const seed=smooth(1.2,3.6,t)*(1-smooth(4.4,5.2,t));
+  const flash=Math.exp(-Math.pow((t-4.45)/0.28,2));
+  core.scale.setScalar(0.3+seed*1.1+flash*3.5);
+  core.material.opacity=Math.min(1,seed*0.95+flash);
+  halo.material.opacity=0.15+0.85*smooth(3.5,5.5,t)+0.6*flash;
+  halo.scale.setScalar(2.4+0.8*smooth(3.5,6,t)+0.05*Math.sin(t*2));
+  rimL.intensity=2+6*smooth(3.5,5.5,t);
+  renderer.toneMappingExposure=1.05+flash*0.6;
+
+  // stars
+  stars.forEach((s,i)=>{s.material.uniforms.uTime.value=t;s.material.uniforms.uFade.value=smooth(0.2,2.0,t);});
+
+  // particles spiral inward
+  for(let i=0;i<NP;i++){const d=pData[i];const k=(t-d.t0)/d.dur;
+    if(k<0||k>1){pAlpha[i]=0;continue;}
+    const e=k*k*(1.6-0.6*k); const R=d.R*(1-e); const a=d.a+d.spin*e*2.2;
+    pPos[i*3]=Math.cos(a)*Math.cos(d.el)*R; pPos[i*3+1]=Math.sin(d.el)*R*0.8+ (1-e)*0.3; pPos[i*3+2]=Math.sin(a)*Math.cos(d.el)*R;
+    pAlpha[i]=smooth(0,0.15,k)*(1-smooth(0.85,1,k));}
+  pGeo.attributes.position.needsUpdate=true;pGeo.attributes.al.needsUpdate=true;
+  wordSprites.forEach(s=>{const d=s.userData;const k=(t-d.t0)/d.dur;
+    if(k<0||k>1){s.visible=false;return;} s.visible=true;
+    const e=k*k; const R=d.R*(1-e); const a=d.a+d.spin*e*2.0;
+    s.position.set(Math.cos(a)*R,Math.sin(d.el)*R*0.7,Math.sin(a)*R*0.6);
+    s.material.opacity=smooth(0,0.2,k)*(1-smooth(0.7,1,k)); const z=1-e*0.7; s.scale.set(0.9*z,0.17*z,1);});
+
+  renderer.render(scene,camera);
+  grain(Math.floor(t*24));
+  return true;
+};
+await document.fonts.ready;
+window.seek(0);
+window.DUR=DUR;
+window.ready=true;
+</script>
+</body>
+</html>

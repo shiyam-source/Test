@@ -1,0 +1,167 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Slate — The Job Description</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet">
+<style>
+  :root{--o:#ff5a1f;--ink:#191512;--paper:#f5f1ea}
+  html,body{margin:0;height:100%;overflow:hidden;background:#050505;font-family:Inter,sans-serif}
+  #bg{position:absolute;inset:0;background:
+     radial-gradient(ellipse 60% 50% at 50% 70%,rgba(255,90,31,.10),rgba(0,0,0,0) 70%),
+     radial-gradient(ellipse at 50% 40%,#16120f 0%,#0a0908 50%,#030303 100%)}
+  #stars{position:absolute;inset:0}
+  #world{position:absolute;inset:0;perspective:1400px;perspective-origin:50% 45%}
+  #card{position:absolute;left:50%;top:50%;width:46vw;height:76vh;margin-left:-23vw;margin-top:-38vh;background:var(--paper);border-radius:1.1vw;
+        box-shadow:0 3vw 8vw rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.05);overflow:hidden;transform-style:preserve-3d;color:var(--ink)}
+  #head{position:absolute;left:0;right:0;top:0;padding:2.1vw 2.4vw 1.2vw;background:var(--paper);z-index:2;border-bottom:1px solid #e3ddd2}
+  .co{display:flex;align-items:center;gap:.7vw;font:600 .95vw Inter;color:#6d655c}
+  .logo{width:1.7vw;height:1.7vw;border-radius:.4vw;background:#1f1b18;display:grid;place-items:center;color:#f5f1ea;font:700 .9vw Inter}
+  h1{margin:.9vw 0 .35vw;font:700 2.3vw/1.05 Inter;letter-spacing:-.03em}
+  .meta{font:500 .9vw Inter;color:#7b7268;display:flex;gap:1.1vw;flex-wrap:wrap}
+  .meta b{color:var(--o);font-weight:600}
+  .lead{margin-top:1.1vw;font:600 1.08vw Inter;color:var(--ink)}
+  #count{position:absolute;right:2.4vw;top:2.2vw;font:500 .8vw 'JetBrains Mono';color:#8a8077;text-align:right;line-height:1.6}
+  #count span{color:var(--ink);font-weight:500}
+  #listwrap{position:absolute;left:0;right:0;top:12.6vw;bottom:0;overflow:hidden;filter:url(#vblur)}
+  #list{position:absolute;left:2.4vw;right:3.2vw;top:0;margin:0;padding:0;list-style:none}
+  #list li{display:flex;gap:.9vw;align-items:flex-start;padding:.62vw 0;border-bottom:1px solid #ebe5db;font:500 1.12vw/1.35 Inter;color:#2a241f}
+  #list li i{flex:0 0 auto;width:1.05vw;height:1.05vw;margin-top:.18vw;border:2px solid #cfc6b9;border-radius:.25vw}
+  #list li.hot{color:var(--o)} #list li.hot i{border-color:var(--o)}
+  #list li small{color:#9a9086;font-weight:400}
+  #fadeL{position:absolute;left:0;right:0;bottom:0;height:5vw;background:linear-gradient(rgba(245,241,234,0),var(--paper));z-index:2}
+  #track{position:absolute;right:.9vw;top:13.2vw;bottom:1.2vw;width:.38vw;border-radius:1vw;background:#e7e0d5;z-index:3}
+  #thumb{position:absolute;left:0;right:0;top:0;border-radius:1vw;background:#bdb3a6}
+  /* mockumentary lower third */
+  #lt{position:absolute;left:6%;bottom:17%;z-index:5;opacity:0}
+  #lt .n{font:600 1.45vw Inter;color:#fff;letter-spacing:-.01em;padding:.5vw 1vw;background:rgba(10,8,7,.82);display:inline-block}
+  #lt .r{font:500 .95vw Inter;color:#1a1512;padding:.35vw 1vw;background:#f5f1ea;display:block;width:max-content}
+  #lt .bar{position:absolute;left:-.45vw;top:0;bottom:0;width:.3vw;background:var(--o)}
+  #sub{position:absolute;left:0;right:0;bottom:12.2%;text-align:center;z-index:5;opacity:0}
+  #sub span{font:500 1.6vw Inter;color:#fff;background:rgba(8,6,5,.78);padding:.35vw .9vw;border-radius:.3vw}
+  #end{position:absolute;inset:0;background:#000;z-index:7;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6vw}
+  #end div{font:italic 4.2vw 'Instrument Serif',serif;color:#f4efe8;opacity:0}
+  #end div:last-child{color:var(--o)}
+  .bars{position:absolute;left:0;right:0;height:9.5%;background:#000;z-index:8}.bars.t{top:0}.bars.b{bottom:0}
+  #grain{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.2;z-index:6;pointer-events:none}
+  #vig{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%)}
+  #fade{position:absolute;inset:0;background:#000;z-index:9}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><filter id="vblur" x="0" y="-5%" width="100%" height="110%"><feGaussianBlur id="vb" stdDeviation="0 0"/></filter></svg>
+<div id="bg"></div><canvas id="stars"></canvas>
+<div id="world">
+  <div id="card">
+    <div id="head">
+      <div class="co"><div class="logo">N</div>Northwind · Series B SaaS</div>
+      <h1>Marketing Manager</h1>
+      <div class="meta"><span>Full-time</span><span>Hybrid</span><span><b>Fast-paced environment</b></span><span>Applicants: 0</span></div>
+      <div class="lead">We're hiring ONE marketer who can:</div>
+      <div id="count">REQUIREMENT<br><span id="cn">1</span> / <span id="ct">312</span></div>
+    </div>
+    <div id="listwrap"><ul id="list"></ul></div>
+    <div id="fadeL"></div>
+    <div id="track"><div id="thumb"></div></div>
+  </div>
+</div>
+<div id="vig"></div>
+<div id="lt"><div class="bar"></div><div class="n">Dana Reyes</div><div class="r">Chief Marketing Officer</div></div>
+<div id="sub"></div>
+<canvas id="grain"></canvas>
+<div id="end"><div>312 requirements.</div><div>0 applicants.</div></div>
+<div class="bars t"></div><div class="bars b"></div>
+<div id="fade"></div>
+<script>
+const P=new URLSearchParams(location.search);const W=+P.get('w')||1920,H=+P.get('h')||1080;
+const DUR=8.5;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,t)=>a+(b-a)*t;
+const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
+function rng(seed){let s=seed>>>0;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return((s>>>0)%100000)/100000;};}
+
+const reqs=[
+ ['8+ years of experience in AI search',' (it has existed for 2)'],
+ ['SEO, AEO and GEO',' (and whatever gets named next week)'],
+ ['Get us cited in ChatGPT, Perplexity, Gemini, Claude, Copilot + 45 more AI models','',1],
+ ['Expert in Ahrefs, Semrush, GSC, GA4, Webflow, HubSpot, Meta Ads'],
+ ['Publish 400 pages a week','',1],
+ ['Refresh every page before it decays'],
+ ['Monitor 30 competitors, 24/7'],
+ ['Reply to 10,000 Reddit threads',' (authentically)'],
+ ['Rank #1 for "best software"'],
+ ['Write like a human. Ship like a machine.'],
+ ['Fix Core Web Vitals',' (you are not a developer, but)'],
+ ['Schema markup on every single page'],
+ ['Track citations in every AI answer, every day'],
+ ['Own llms.txt, robots.txt and 14 sitemaps'],
+ ['Weekly reporting to 6 stakeholders'],
+ ['Run the podcast, the newsletter and LinkedIn'],
+ ['Speak at BrightonSEO'],
+ ['Must be comfortable with weekends','',1],
+ ['Startup mindset. Wear many hats',' (all of them)'],
+ ['Translate everything into 12 languages'],
+ ['Video, design and copy'],
+ ['Own the budget',' (there is no budget)'],
+ ['Make us go viral',' (tastefully)'],
+ ['Reply on Slack within 3 minutes'],
+ ['Comfortable with ambiguity'],
+ ['Salary: competitive*'],
+];
+const list=document.getElementById('list');
+const r=rng(5);
+let html='';
+for(let k=0;k<9;k++)for(let i=0;i<reqs.length;i++){const [a,b='',hot]=reqs[(i+k*7)%reqs.length];
+  html+=`<li class="${hot?'hot':''}"><i></i><div>${a}<small>${b}</small></div></li>`;}
+list.innerHTML=html;
+
+// stars
+const sc=document.getElementById('stars');sc.width=W;sc.height=H;const sx=sc.getContext('2d');
+const st=[];{const r=rng(3);for(let i=0;i<260;i++)st.push([r()*W,r()*H,Math.pow(r(),3)*1.6+0.3,r()*6.28]);}
+// grain
+const gc=document.getElementById('grain');gc.width=W/2;gc.height=H/2;const gx=gc.getContext('2d');const gi=gx.createImageData(gc.width,gc.height);
+function grain(seed){const r=rng(seed*7919+3);const d=gi.data;for(let i=0;i<d.length;i+=4){const v=r()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}gx.putImageData(gi,0,0);}
+// handheld camera noise
+function hn(t,s){return Math.sin(t*1.3+s)*0.6+Math.sin(t*2.7+s*2.1)*0.3+Math.sin(t*5.9+s*3.7)*0.1;}
+
+const card=document.getElementById('card'), vb=document.getElementById('vb'), cn=document.getElementById('cn'), thumb=document.getElementById('thumb');
+const lt=document.getElementById('lt'), sub=document.getElementById('sub'), end=document.getElementById('end'), fade=document.getElementById('fade');
+const endL=end.querySelectorAll('div');
+const subs=[[1.0,3.3,'“We just needed one marketer.”'],[4.3,6.4,'“Just… one.”']];
+let itemH=0, listH=0;
+// scroll position as a function of time: slow read, then accelerating into a blur
+function scrollAt(t){const u=clamp(t-1.1,0,6);return 1.05*u+0.12*u*u*u*u;} // in items
+window.seek=function(t){
+  fade.style.opacity=String(1-smooth(0,0.6,t));
+  // camera: card in 3D, slowly turning toward the lens with a handheld feel
+  const k=smooth(0,7,t);
+  const rx=lerp(14,4,k)+hn(t,1)*0.6, ry=lerp(-16,-3,k)+hn(t,2)*0.8, s=lerp(0.9,1.08,k);
+  card.style.transform=`translate3d(${hn(t,3)*6}px,${hn(t,4)*5+lerp(30,0,k)}px,0) rotateX(${rx}deg) rotateY(${ry}deg) scale(${s})`;
+  // scroll
+  const y=scrollAt(t)*itemH, p=clamp(y/(listH-H*0.5));
+  list.style.transform=`translateY(${-y}px)`;
+  const dt=1/24, v=(scrollAt(t+dt)-scrollAt(t))*itemH/dt; // px per second
+  vb.setAttribute('stdDeviation',`0 ${Math.min(40,v/180).toFixed(2)}`);
+  const idx=Math.floor(y/itemH)+1;
+  cn.textContent=String(Math.min(312,Math.round(1+(idx-1)*1.95)));
+  const th=lerp(40,6,smooth(1,6,t));thumb.style.height=th+'%';thumb.style.top=(p*(100-th))+'%';
+  // lower third & subtitles
+  lt.style.opacity=String(smooth(0.6,0.95,t)*(1-smooth(3.6,3.9,t)));
+  lt.style.transform=`translateX(${(1-smooth(0.6,1.0,t))*-20}px)`;
+  let s1='',so=0;for(const [a,b,txt] of subs){if(t>=a&&t<b){s1=txt;so=smooth(a,a+0.2,t)*(1-smooth(b-0.2,b,t));}}
+  sub.innerHTML=s1?`<span>${s1}</span>`:'';sub.style.opacity=String(so);
+  // hard cut to black title
+  const e=t>=7.0?1:0; end.style.opacity=String(e);
+  endL[0].style.opacity=String(smooth(7.15,7.5,t));endL[1].style.opacity=String(smooth(7.65,8.0,t));
+  endL.forEach((d,i)=>d.style.transform=`translateY(${(1-smooth(7.15+i*0.5,7.6+i*0.5,t))*10}px)`);
+  // stars
+  sx.clearRect(0,0,W,H);for(const [x,y,rr,ph] of st){sx.globalAlpha=0.35+0.35*Math.sin(t*1.5+ph);sx.fillStyle='#fff3e6';sx.beginPath();sx.arc(x+hn(t,3)*2,y+hn(t,4)*2,rr,0,6.28);sx.fill();}
+  grain(Math.floor(t*24));
+  return true;
+};
+document.fonts.ready.then(()=>{
+  const lis=list.querySelectorAll('li');itemH=lis[1].offsetTop-lis[0].offsetTop;listH=list.scrollHeight;
+  window.seek(0);window.DUR=DUR;window.ready=true;
+});
+</script>
+</body>
+</html>

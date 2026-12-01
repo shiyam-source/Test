@@ -1,0 +1,254 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Slate — UI Shots</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  :root{--o:#ff5a1f;--paper:#f5f1ea;--ink:#191512;--mut:#8a8077}
+  html,body{margin:0;height:100%;overflow:hidden;background:#050505;font-family:Inter,sans-serif}
+  #bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 70%,rgba(255,90,31,.08),rgba(0,0,0,0) 70%),radial-gradient(ellipse at 50% 40%,#16120f 0%,#0a0908 50%,#030303 100%)}
+  #world{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 45%}
+  .card{position:absolute;left:50%;top:50%;transform-style:preserve-3d;border-radius:1vw;overflow:hidden;box-shadow:0 3vw 8vw rgba(0,0,0,.65)}
+  .bar{position:absolute;left:0;right:0;height:9.5%;background:#000;z-index:8}.bar.t{top:0}.bar.b{bottom:0}
+  #grain{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:overlay;opacity:.18;z-index:6;pointer-events:none}
+  #vig{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 50%,rgba(0,0,0,.7) 100%)}
+  #cap{position:absolute;left:6%;top:14%;font:500 1.1vw 'JetBrains Mono',monospace;color:#f2ece4;letter-spacing:.18em;z-index:7;opacity:0}
+  #cap span{color:var(--o)}
+  .hide{display:none}
+  /* ---------- CV ---------- */
+  #cv{width:44vw;height:74vh;margin:-37vh 0 0 -22vw;background:var(--paper);color:var(--ink)}
+  #cv .hd{display:flex;gap:1.6vw;align-items:center;padding:2.4vw 2.6vw 1.6vw;border-bottom:1px solid #e3ddd2}
+  #cv .ph{width:7vw;height:7vw;border-radius:50%;background:#111 url(avatar.png) center/cover;box-shadow:0 0 0 .3vw #fff,0 .4vw 1.4vw rgba(0,0,0,.25)}
+  #cv h1{margin:0;font:700 3vw/1 Inter;letter-spacing:-.03em}
+  #cv .role{margin-top:.5vw;font:500 1vw Inter;color:var(--mut)} #cv .role b{color:var(--o);font-weight:600}
+  #cv .sec{padding:1.4vw 2.6vw 0;font:600 .8vw 'JetBrains Mono';letter-spacing:.2em;color:var(--mut)}
+  #cv ul{list-style:none;margin:.6vw 0 0;padding:0 2.6vw}
+  #cv li{position:relative;display:flex;gap:.9vw;align-items:center;padding:.75vw 0;font:500 1.3vw/1.3 Inter;border-bottom:1px solid #ebe5db;opacity:0}
+  #cv li i{flex:0 0 auto;width:1.25vw;height:1.25vw;border-radius:.3vw;background:var(--o);display:grid;place-items:center;color:#fff;font:700 .9vw Inter;font-style:normal}
+  #cv li .hl{position:absolute;left:2.1vw;top:22%;height:56%;background:rgba(255,90,31,.16);border-radius:.2vw;z-index:0;width:0}
+  #cv li span{position:relative;z-index:1}
+  #cv .misc{display:flex;gap:2vw;padding:1.2vw 2.6vw;font:500 1.05vw Inter;color:#3a332d;opacity:0}
+  #cv .misc b{color:var(--mut);font-weight:500;margin-right:.4vw}
+  #stamp{position:absolute;right:2.4vw;bottom:2.6vw;padding:.6vw 1.4vw;border:.35vw solid var(--o);color:var(--o);font:800 3.2vw 'Inter';letter-spacing:.12em;border-radius:.6vw;transform:rotate(-12deg);opacity:0;mix-blend-mode:multiply}
+  /* ---------- chat (shared) ---------- */
+  .chat{width:62vw;height:72vh;margin:-36vh 0 0 -31vw;background:#17181c;color:#e8e6e3;display:grid;grid-template-columns:15vw 1fr}
+  .side{background:#111215;padding:1.4vw 1.1vw;border-right:1px solid #24262b}
+  .ws{font:700 1.15vw Inter;color:#fff;margin-bottom:1.4vw;display:flex;align-items:center;gap:.6vw}
+  .ws i{width:1.6vw;height:1.6vw;border-radius:.4vw;background:#2a2c33;display:grid;place-items:center;font:700 .85vw Inter;font-style:normal}
+  .sl{font:500 .95vw Inter;color:#9a9ca3;padding:.42vw .6vw;border-radius:.4vw;display:flex;justify-content:space-between;align-items:center}
+  .sl.on{background:#2b3a55;color:#fff}
+  .sl .badge{background:var(--o);color:#fff;font:700 .7vw Inter;border-radius:99px;padding:.1vw .45vw}
+  .sh{font:600 .75vw 'JetBrains Mono';letter-spacing:.15em;color:#5e6068;margin:1.2vw 0 .4vw .6vw}
+  .main{display:flex;flex-direction:column;min-width:0}
+  .top{padding:1.1vw 1.6vw;border-bottom:1px solid #24262b;font:700 1.15vw Inter;display:flex;align-items:center;gap:.7vw}
+  .top small{font:400 .85vw Inter;color:#8b8d94}
+  .msgs{flex:1;padding:1.2vw 1.6vw;display:flex;flex-direction:column;justify-content:flex-end;gap:1.1vw;overflow:hidden}
+  .m{display:flex;gap:.9vw;opacity:0}
+  .av{flex:0 0 auto;width:2.6vw;height:2.6vw;border-radius:.6vw;display:grid;place-items:center;font:700 .95vw Inter;color:#fff}
+  .av.slate{background:#111 url(avatar.png) center/cover}
+  .who{font:700 1.15vw Inter;color:#fff} .who small{font:400 .8vw Inter;color:#8b8d94;margin-left:.5vw} .who em{font-style:normal;font:600 .7vw Inter;background:#3a2a1f;color:#ff9a6a;border-radius:.3vw;padding:.08vw .35vw;margin-left:.4vw}
+  .tx{font:400 1.32vw/1.45 Inter;color:#dcdad6;margin-top:.15vw}
+  .typing{height:1.6vw;font:500 .9vw Inter;color:#9a9ca3;padding:0 1.6vw .9vw;opacity:0}
+  .dots span{display:inline-block;width:.35vw;height:.35vw;border-radius:50%;background:#9a9ca3;margin-right:.18vw}
+  .compose{margin:0 1.6vw 1.3vw;border:1px solid #2f3137;border-radius:.6vw;padding:.9vw 1vw;font:400 1vw Inter;color:#5e6068}
+  .att{margin-top:.7vw;border:1px solid #2f3137;border-left:.3vw solid var(--o);border-radius:.5vw;padding:1vw 1.2vw;background:#1c1d22;max-width:38vw}
+  .att h4{margin:0 0 .5vw;font:700 1.2vw Inter;color:#fff}
+  .att div{font:400 1.08vw/1.6 Inter;color:#b9b7b3}
+  .btn{display:inline-flex;align-items:center;gap:.5vw;margin-top:.9vw;padding:.75vw 1.5vw;border-radius:.45vw;background:var(--o);color:#fff;font:600 1.2vw Inter;position:relative}
+  #cursor{position:absolute;width:1.6vw;height:1.6vw;z-index:9;opacity:0;pointer-events:none}
+  /* ---------- graph ---------- */
+  #graph{width:56vw;height:66vh;margin:-33vh 0 0 -28vw;background:var(--paper);color:var(--ink);padding:0}
+  #graph .gh{padding:2.2vw 2.6vw 0}
+  #graph h2{margin:0;font:700 1.9vw Inter;letter-spacing:-.02em}
+  #graph .chips{margin-top:.8vw;display:flex;gap:.6vw}
+  #graph .chips span{font:500 .85vw Inter;border:1px solid #d9d2c6;border-radius:99px;padding:.25vw .8vw;color:#5a524a}
+  #graph svg{position:absolute;left:2.6vw;right:2.6vw;bottom:2vw;width:calc(100% - 5.2vw);height:62%}
+  .toast{position:absolute;right:4vw;top:15%;z-index:7;background:#17181c;color:#fff;border-radius:.8vw;padding:1vw 1.3vw;display:flex;gap:.9vw;align-items:center;box-shadow:0 1.5vw 4vw rgba(0,0,0,.6);opacity:0;width:24vw}
+  .toast .tx{color:#e8e6e3;font-size:1.05vw}
+  /* ---------- calendar ---------- */
+  #cal{width:58vw;height:64vh;margin:-30vh 0 0 -29vw;background:#fbfaf7;color:var(--ink)}
+  #cal .ch{padding:1.4vw 2vw;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e7e2d9}
+  #cal .ch b{font:700 1.5vw Inter}
+  #cal .grid{position:absolute;left:0;right:0;top:5.2vw;bottom:0;display:grid;grid-template-columns:5vw repeat(4,1fr)}
+  #cal .col{border-left:1px solid #ece7de;position:relative}
+  #cal .dh{padding:.8vw 1vw;font:600 .95vw Inter;color:#6a625a;border-bottom:1px solid #ece7de}
+  #cal .dh big{display:block;font:700 1.7vw Inter;color:var(--ink)}
+  #cal .hr{position:absolute;left:0;right:0;border-top:1px solid #f1ede6}
+  #cal .ev{position:absolute;left:.5vw;right:.5vw;border-radius:.5vw;padding:.6vw .8vw;font:600 1vw/1.3 Inter;opacity:0}
+  #ooo{position:absolute;left:5vw;right:0;top:4.4vw;height:3.2vw;margin:0 .5vw;border-radius:.6vw;background:#1f6f5c;color:#fff;font:600 1.1vw Inter;display:flex;align-items:center;padding:0 1vw;opacity:0;transform-origin:left center}
+  #reply{position:absolute;right:3vw;bottom:9vh;width:26vw;background:#fff;border-radius:.8vw;box-shadow:0 1.5vw 4vw rgba(0,0,0,.35);padding:1.2vw 1.4vw;color:var(--ink);opacity:0;z-index:7}
+  #reply h5{margin:0 0 .5vw;font:600 .8vw 'JetBrains Mono';letter-spacing:.15em;color:var(--mut)}
+  #reply p{margin:0;font:400 1.15vw/1.45 Inter}
+  #reply b{color:var(--o)}
+  /* ---------- lock screen ---------- */
+  #stage{position:absolute;inset:0;opacity:0;background:
+    radial-gradient(circle at 30% 28%,rgba(255,190,110,.55),rgba(0,0,0,0) 9%),radial-gradient(circle at 52% 22%,rgba(255,170,90,.5),rgba(0,0,0,0) 8%),
+    radial-gradient(circle at 74% 30%,rgba(255,210,140,.5),rgba(0,0,0,0) 9%),radial-gradient(ellipse at 50% 35%,rgba(160,70,30,.45),rgba(0,0,0,0) 55%),#0b0705;filter:blur(6px)}
+  #phone{width:21vw;height:43vw;margin:-21.5vw 0 0 -10.5vw;border-radius:3.2vw;background:linear-gradient(160deg,#2a1c14,#0e0a08 60%);box-shadow:0 0 0 .5vw #1b1b1d,0 0 0 .62vw #3a3a3e,0 3vw 8vw rgba(0,0,0,.8);color:#fff;text-align:center}
+  #phone .tm{margin-top:6vw;font:600 6.2vw/1 Inter;letter-spacing:-.04em}
+  #phone .dt{margin-top:.6vw;font:500 1.15vw Inter;opacity:.8}
+  #notif{position:absolute;left:1.2vw;right:1.2vw;top:17vw;background:rgba(60,48,40,.72);backdrop-filter:blur(10px);border-radius:1.4vw;padding:1vw 1.1vw;text-align:left;display:flex;gap:.8vw;opacity:0}
+  #notif .av{width:2.4vw;height:2.4vw;border-radius:.6vw}
+  #notif .who{font-size:.95vw} #notif .tx{font-size:1vw;color:#f1ece6}
+  /* ---------- quote ---------- */
+  #quote{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:5;gap:.4vw}
+  #quote div{font:italic 4.3vw/1.12 'Instrument Serif',serif;color:#f4efe8;opacity:0;text-align:center}
+  #quote div.o{color:var(--o)}
+  #quote small{margin-top:1.8vw;font:500 1vw 'JetBrains Mono';letter-spacing:.2em;color:#9d958b;opacity:0}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="stage"></div>
+<div id="world"></div>
+<div id="vig"></div>
+<canvas id="grain"></canvas>
+<div id="cap"></div>
+<div id="extra"></div>
+<div class="bar t"></div><div class="bar b"></div>
+<svg id="cursor" viewBox="0 0 24 24"><path d="M3 2l7.5 19 2.6-7.4L20.5 11z" fill="#fff" stroke="#000" stroke-width="1.2"/></svg>
+<script>
+const P=new URLSearchParams(location.search);const W=+P.get('w')||1920,H=+P.get('h')||1080;const SHOT=P.get('shot')||'cv';
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,t)=>a+(b-a)*t;
+const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
+const back=(a,b,x)=>{const t=clamp((x-a)/(b-a));const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2);};
+function rng(seed){let s=seed>>>0;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return((s>>>0)%100000)/100000;};}
+function hn(t,s){return Math.sin(t*1.3+s)*0.6+Math.sin(t*2.7+s*2.1)*0.3+Math.sin(t*5.9+s*3.7)*0.1;}
+const world=document.getElementById('world'), cap=document.getElementById('cap'), extra=document.getElementById('extra'), cursor=document.getElementById('cursor');
+function typeCap(t,a,txt,hi){const n=Math.floor(clamp((t-a)/0.9)*txt.length);let s=txt.slice(0,n);if(hi&&s.includes(hi))s=s.replace(hi,`<span>${hi}</span>`);cap.innerHTML=s;cap.style.opacity=String(smooth(a-0.1,a+0.1,t));}
+function cam(el,t,o){const k=smooth(0,o.dur,t);
+  el.style.transform=`translate3d(${hn(t,3)*5+(o.x||0)}px,${hn(t,4)*4+lerp(o.y0||20,o.y1||0,k)}px,0) rotateX(${lerp(o.rx0,o.rx1,k)+hn(t,1)*0.5}deg) rotateY(${lerp(o.ry0,o.ry1,k)+hn(t,2)*0.6}deg) scale(${lerp(o.s0,o.s1,k)})`;}
+const show=(el,v)=>{el.style.opacity=String(v);};
+const pop=(el,t,a,dy=12)=>{el.style.opacity=String(smooth(a,a+0.25,t));el.style.transform=`translateY(${(1-smooth(a,a+0.3,t))*dy}px)`;};
+let DUR=6, seekFn=()=>{};
+
+if(SHOT==='cv'){
+  DUR=6.2;
+  world.innerHTML=`<div class="card" id="cv">
+   <div class="hd"><div class="ph"></div><div><h1>Slate</h1><div class="role">Marketing teammate · Northwind · <b>Day 1 → present</b></div></div></div>
+   <div class="sec">SKILLS</div>
+   <ul>
+    <li><i>✓</i><div class="hl"></div><span>Sees where you're invisible in AI answers</span></li>
+    <li><i>✓</i><div class="hl"></div><span>Refreshes pages before they decay</span></li>
+    <li><i>✓</i><div class="hl"></div><span>Watches competitors while you sleep</span></li>
+    <li><i>✓</i><div class="hl"></div><span>Works on top of every tool you already use</span></li>
+   </ul>
+   <div class="sec">OTHER</div>
+   <div class="misc"><span><b>Coffee</b>No</span><span><b>Weekends</b>Yes</span><span><b>Small talk</b>Learning</span></div>
+   <div id="stamp">HIRED</div></div>`;
+  const cv=document.getElementById('cv'), lis=cv.querySelectorAll('li'), misc=cv.querySelector('.misc'), stamp=document.getElementById('stamp');
+  seekFn=t=>{cam(cv,t,{dur:DUR,rx0:10,rx1:3,ry0:12,ry1:2,s0:0.92,s1:1.04});
+    lis.forEach((li,i)=>{const a=0.7+i*0.75;pop(li,t,a);li.querySelector('.hl').style.width=`${smooth(a+0.2,a+0.65,t)*(li.querySelector('span').offsetWidth+16)}px`;});
+    pop(misc,t,3.85);
+    const s=smooth(4.7,4.85,t);stamp.style.opacity=String(s*0.92);stamp.style.transform=`rotate(-12deg) scale(${lerp(1.8,1,s)})`;};
+}
+else if(SHOT==='crisis'||SHOT==='dm'){
+  const isDM=SHOT==='dm'; DUR=isDM?8.0:6.0;
+  world.innerHTML=`<div class="card chat" id="chat">
+   <div class="side"><div class="ws"><i>N</i>Northwind</div>
+     <div class="sh">CHANNELS</div><div class="sl ${isDM?'':'on'}"># marketing</div><div class="sl"># general</div><div class="sl"># content</div><div class="sl"># random</div>
+     <div class="sh">DIRECT MESSAGES</div><div class="sl ${isDM?'on':''}" id="dmrow"><span>Slate</span>${isDM?'<span class="badge" id="badge">2</span>':''}</div><div class="sl">Priya</div><div class="sl">Tom</div><div class="sl">Rob Kessler</div></div>
+   <div class="main"><div class="top">${isDM?'<div class="av slate" style="width:1.8vw;height:1.8vw;border-radius:.4vw"></div>Slate <small>Marketing teammate · works nights</small>':'# marketing <small>Friday pizza leftovers are in the kitchen</small>'}</div>
+     <div class="msgs" id="msgs"></div><div class="typing" id="typing"></div><div class="compose">Message ${isDM?'Slate':'#marketing'}</div></div></div>`;
+  const msgs=document.getElementById('msgs'), typing=document.getElementById('typing'), chat=document.getElementById('chat');
+  const M=(av,who,time,tx,extraHTML='',cls='')=>{const d=document.createElement('div');d.className='m';d.innerHTML=`<div class="av ${cls}" style="${av}">${cls?'':who.split(' ').map(w=>w[0]).join('').slice(0,2)}</div><div><div class="who">${who}<small>${time}</small></div><div class="tx">${tx}</div>${extraHTML}</div>`;msgs.appendChild(d);return d;};
+  if(!isDM){
+    const old1=M('background:#6b4f9a','Tom Becker','Fri 9:58 PM','best party yet 🎉 where was everyone after midnight?');
+    const old2=M('background:#b5852a','Priya Nair','Fri 10:03 PM','home. Slate was still here though 👀');
+    const ceo=M('background:#7c8794','Rob Kessler','9:04 AM','Why is our competitor in ChatGPT and we\'re not??','');
+    ceo.querySelector('.who').insertAdjacentHTML('beforeend','<em>CEO</em>');
+    old1.style.opacity=old2.style.opacity='0.45';
+    chat.style.transformOrigin='55% 80%';
+    seekFn=t=>{cam(chat,t,{dur:DUR,rx0:6,rx1:2,ry0:-9,ry1:-2,s0:0.98,s1:1.12});
+      typeCap(t,0.2,'MONDAY, 9:04 AM','9:04 AM');
+      pop(ceo,t,0.7,20);
+      const who=t<3.8?'Maya, Tom, Priya and 3 others are typing':'Maya, Tom, Priya and 9 others are typing';
+      const d=Math.floor(t*3)%4;typing.innerHTML=`<span class="dots">${'<span></span>'.repeat(3)}</span> ${who}${'.'.repeat(d)}`;
+      typing.style.opacity=String(smooth(1.7,1.9,t));};
+  }else{
+    const s1=M('','Slate','3:12 AM','Noticed. Drafted 14 fixes.','','slate');
+    const att=`<div class="att"><h4>14 fixes for AI search · ready to publish</h4><div>• /pricing: add a comparison table ChatGPT can quote<br>• /features: FAQ schema for 6 questions<br>• /blog/ai-search-guide: refresh stats, new intro<br>• +11 more</div><div class="btn" id="pub">Publish 14 fixes</div></div>`;
+    const s2=M('','Slate','3:12 AM','I would publish them myself, but humans prefer to click the button.',att,'slate');
+    s2.querySelector('.who').style.display='none'; s2.querySelector('.av').style.visibility='hidden';
+    const pub=document.getElementById('pub');
+    seekFn=t=>{const k=smooth(0,5.2,t);
+      chat.style.transformOrigin='62% 62%';
+      cam(chat,t,{dur:DUR,rx0:5,rx1:1,ry0:8,ry1:1,s0:0.96,s1:1.07,y0:10,y1:0});
+      pop(s1,t,0.45,16); pop(s2,t,1.1,16);
+      const b=document.getElementById('badge'); if(b) b.style.opacity=String(1-smooth(0.3,0.5,t));
+      // cursor to the button and click
+      const r=pub.getBoundingClientRect();
+      const tx=r.left+r.width*0.6, ty=r.top+r.height*0.55;
+      const m=smooth(4.4,5.6,t); const sx=W*0.82, sy=H*0.86;
+      cursor.style.left=`${lerp(sx,tx,m)}px`;cursor.style.top=`${lerp(sy,ty,m)-(Math.sin(m*Math.PI)*40)}px`;
+      cursor.style.opacity=String(smooth(4.2,4.4,t));
+      const press=t>5.85&&t<6.0; cursor.style.transform=`scale(${press?0.85:1})`;
+      pub.style.transform=`scale(${press?0.95:1})`;
+      if(t>=6.0){pub.style.background='#2f9e63';pub.textContent='✓ Published · 14 fixes live';}else{pub.style.background='';pub.textContent='Publish 14 fixes';}
+      pub.style.boxShadow=t>=6.0?`0 0 ${20*(1-smooth(6,7,t))}px rgba(47,158,99,.9)`:'none';};
+  }
+}
+else if(SHOT==='graph'){
+  DUR=5.2;
+  world.innerHTML=`<div class="card" id="graph"><div class="gh"><h2>How often AI answers mention Northwind</h2><div class="chips"><span>ChatGPT</span><span>Perplexity</span><span>Gemini</span></div></div>
+   <svg viewBox="0 0 1000 400" preserveAspectRatio="none">
+    ${[0,1,2,3].map(i=>`<line x1="0" x2="1000" y1="${60+i*100}" y2="${60+i*100}" stroke="#e4ddd2" stroke-width="2"/>`).join('')}
+    <path id="comp" d="" fill="none" stroke="#b9afa2" stroke-width="5" stroke-dasharray="14 12"/>
+    <path id="nw" d="" fill="none" stroke="#ff5a1f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="dot" r="14" fill="#ff5a1f"/>
+    <text x="0" y="395" font-family="JetBrains Mono" font-size="22" fill="#9a9086">MON</text><text x="930" y="395" font-family="JetBrains Mono" font-size="22" fill="#9a9086">MON</text>
+    <text id="lab1" x="1000" y="0" font-family="Inter" font-weight="700" font-size="30" fill="#ff5a1f" text-anchor="end">Northwind</text>
+    <text id="lab2" x="1000" y="0" font-family="Inter" font-weight="500" font-size="26" fill="#9a9086" text-anchor="end">Competitor</text>
+   </svg></div>`;
+  extra.innerHTML=`<div class="toast" id="toast"><div class="av" style="background:#7c8794">RK</div><div><div class="who">Rob Kessler<small>now</small></div><div class="tx">Great work, Maya 🙌</div></div></div>`;
+  const nw=document.getElementById('nw'), comp=document.getElementById('comp'), dot=document.getElementById('dot'), toast=document.getElementById('toast'), g=document.getElementById('graph');
+  const fN=u=>360-300*Math.pow(u,1.8)-12*Math.sin(u*14)*u, fC=u=>200+8*Math.sin(u*9);
+  seekFn=t=>{cam(g,t,{dur:DUR,rx0:8,rx1:2,ry0:-10,ry1:-2,s0:0.94,s1:1.04});
+    typeCap(t,0.15,'ONE WEEK LATER','');
+    const p=smooth(0.6,3.4,t);let d='',dc='';const N=80;
+    for(let i=0;i<=N;i++){const u=i/N; if(u<=p) d+=(i?'L':'M')+(u*1000).toFixed(1)+' '+fN(u).toFixed(1)+' '; dc+=(i?'L':'M')+(u*1000).toFixed(1)+' '+fC(u).toFixed(1)+' ';}
+    nw.setAttribute('d',d||'M0 360'); comp.setAttribute('d',dc); comp.style.opacity=String(smooth(0.2,0.6,t));
+    dot.setAttribute('cx',p*1000);dot.setAttribute('cy',fN(p));
+    const l1=document.getElementById('lab1'),l2=document.getElementById('lab2');l1.setAttribute('y',fN(1)-24);l1.style.opacity=String(smooth(3.3,3.6,t));l2.setAttribute('y',fC(1)-22);l2.style.opacity=String(smooth(0.5,0.8,t));
+    pop(toast,t,3.7,-16);};
+}
+else if(SHOT==='ooo'){
+  DUR=5.2;
+  const hrs=[...Array(10)].map((_,i)=>`<div class="hr" style="top:${4.4+3.6+i*3.2}vw"></div>`).join('');
+  world.innerHTML=`<div class="card" id="cal"><div class="ch"><b>Maya's calendar</b><span style="font:500 1vw Inter;color:#8a8077">This week</span></div>
+   <div class="grid"><div></div>
+     ${['FRI','SAT','SUN','MON'].map((d,i)=>`<div class="col"><div class="dh">${d}<big>${12+i}</big></div>${hrs}${i==1?'<div class="ev" id="play" style="top:25vw;height:5.2vw;background:#ffe2d6;color:#b83a0e;border-left:.3vw solid #ff5a1f">🎭 Leo\'s school play<br><span style="font-weight:500">6:00 – 8:00 PM</span></div>':''}${i==0?'<div class="ev" id="old" style="top:10vw;height:4vw;background:#ece7de;color:#9a9086;text-decoration:line-through">Weekly content sync</div>':''}</div>`).join('')}
+     <div id="ooo">🌴 Out of office · first leave in 3 years</div></div></div>`;
+  extra.innerHTML=`<div id="reply"><h5>AUTO-REPLY</h5><p>I'm out until Tuesday.<br>Anything urgent? <b>Ask Slate.</b></p></div>`;
+  const cal=document.getElementById('cal'), ooo=document.getElementById('ooo'), play=document.getElementById('play'), old=document.getElementById('old'), reply=document.getElementById('reply');
+  seekFn=t=>{cam(cal,t,{dur:DUR,rx0:7,rx1:2,ry0:9,ry1:2,s0:0.94,s1:1.05});
+    typeCap(t,0.15,'THREE WEEKS LATER','');
+    show(old,0.85*smooth(0.3,0.5,t));
+    const o=smooth(0.8,1.5,t); ooo.style.opacity=String(o>0?1:0); ooo.style.transform=`scaleX(${o})`;
+    pop(play,t,1.7,10); pop(reply,t,2.6,18);};
+}
+else if(SHOT==='lock'){
+  DUR=4.6;
+  document.getElementById('stage').style.opacity='1';document.getElementById('bg').style.display='none';
+  world.innerHTML=`<div class="card" id="phone"><div class="tm">7:42</div><div class="dt">Saturday</div>
+    <div id="notif"><div class="av slate"></div><div><div class="who">Slate<small>now</small></div><div class="tx">38 pages refreshed. Competitors quiet. Enjoy the play 🎭</div></div></div></div>`;
+  const ph=document.getElementById('phone'), nt=document.getElementById('notif');
+  seekFn=t=>{cam(ph,t,{dur:DUR,rx0:6,rx1:3,ry0:-8,ry1:-4,s0:0.92,s1:1.0,y0:30,y1:10});
+    document.getElementById('stage').style.transform=`scale(${1.05+0.02*Math.sin(t)}) translateX(${hn(t,5)*6}px)`;
+    nt.style.opacity=String(smooth(1.0,1.3,t)); nt.style.transform=`translateY(${(1-back(1.0,1.45,t))*-30}px)`;};
+}
+else if(SHOT==='quote'){
+  DUR=4.8;
+  extra.innerHTML=`<div id="quote"><div>“He didn't take my job.</div><div class="o">He took the boring bits.”</div><small>MAYA · SENIOR MARKETER · NORTHWIND</small></div>`;
+  const q=document.querySelectorAll('#quote > *');
+  seekFn=t=>{q.forEach((el,i)=>{const a=[0.3,1.5,2.6][i];el.style.opacity=String(smooth(a,a+0.5,t));el.style.filter=`blur(${(1-smooth(a,a+0.5,t))*6}px)`;el.style.transform=`translateY(${(1-smooth(a,a+0.6,t))*10}px)`;});};
+}
+
+const gc=document.getElementById('grain');gc.width=W/2;gc.height=H/2;const gx=gc.getContext('2d');const gi=gx.createImageData(gc.width,gc.height);
+function grain(seed){const r=rng(seed*7919+5);const d=gi.data;for(let i=0;i<d.length;i+=4){const v=r()*255;d[i]=d[i+1]=d[i+2]=v;d[i+3]=255;}gx.putImageData(gi,0,0);}
+window.seek=t=>{seekFn(t);grain(Math.floor(t*24));return true;};
+document.fonts.ready.then(()=>{const img=new Image();img.onload=img.onerror=()=>{window.seek(0);window.DUR=DUR;window.ready=true;};img.src='avatar.png';});
+</script>
+</body>
+</html>

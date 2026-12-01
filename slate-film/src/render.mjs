@@ -8,7 +8,7 @@ const browser=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftsh
 const page=await browser.newPage({viewport:{width:W,height:H},deviceScaleFactor:1});
 page.on('console',m=>{if(m.type()==='error')console.error('[page]',m.text());});
 page.on('pageerror',e=>console.error('[pageerror]',e.message));
-await page.goto(`http://127.0.0.1:8765/${pageName}?w=${W}&h=${H}&ss=${SS}`);
+await page.goto(`http://127.0.0.1:8765/${pageName}${pageName.includes('?')?'&':'?'}w=${W}&h=${H}&ss=${SS}`);
 await page.waitForFunction(()=>window.ready===true,null,{timeout:120000});
 const dur=await page.evaluate(()=>window.DUR);
 const start=startS?+startS:0, end=endS?+endS:dur;

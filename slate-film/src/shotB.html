@@ -75,6 +75,7 @@
 <script>
 const P=new URLSearchParams(location.search);const W=+P.get('w')||1920,H=+P.get('h')||1080;
 const DUR=8.5;
+if(P.get('clean')){document.getElementById('lt').style.display='none';document.getElementById('sub').style.display='none';}
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,t)=>a+(b-a)*t;
 const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a));return t*t*(3-2*t);};
 function rng(seed){let s=seed>>>0;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return((s>>>0)%100000)/100000;};}

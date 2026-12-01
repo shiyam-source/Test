@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
+#lt{position:absolute;left:6%;bottom:17%}
+#lt .n{font:600 1.45vw Inter;color:#fff;letter-spacing:-.01em;padding:.5vw 1vw;background:rgba(10,8,7,.82);display:inline-block}
+#lt .r{font:500 .95vw Inter;color:#1a1512;padding:.35vw 1vw;background:#f5f1ea;display:block;width:max-content}
+#lt .bar{position:absolute;left:-.45vw;top:0;bottom:0;width:.3vw;background:#ff5a1f}
+#sub{position:absolute;left:0;right:0;bottom:12.2%;text-align:center}
+#sub span{font:500 1.6vw Inter;color:#fff;background:rgba(8,6,5,.78);padding:.35vw .9vw;border-radius:.3vw}
+#cap{position:absolute;left:6%;top:14%;font:500 1.1vw 'JetBrains Mono',monospace;color:#f2ece4;letter-spacing:.18em;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+#cap span{color:#ff5a1f}
+</style></head><body><div id="root"></div>
+<script>
+window.make=(k,a,b)=>{const r=document.getElementById('root');
+ if(k==='lt') r.innerHTML=`<div id="lt"><div class="bar"></div><div class="n">${a}</div><div class="r">${b}</div></div>`;
+ if(k==='sub') r.innerHTML=`<div id="sub"><span>${a}</span></div>`;
+ if(k==='cap') r.innerHTML=`<div id="cap">${a}</div>`;};
+document.fonts.ready.then(()=>window.ready=true);
+</script></body></html>

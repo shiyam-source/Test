@@ -1,0 +1,35 @@
+Since August, we've put 1,000 B2B software questions through ChatGPT, Perplexity, Claude and Gemini, logged 31,128 citations and decoded the hidden searches AI models run behind a prompt*.
+
+Here's what we learned about AI search:
+
+𝟭. 𝗧𝗵𝗲 𝗲𝗻𝗴𝗶𝗻𝗲𝘀 𝗮𝗹𝗺𝗼𝘀𝘁 𝗻𝗲𝘃𝗲𝗿 𝗰𝗶𝘁𝗲 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝗽𝗮𝗴𝗲.
+ChatGPT, Perplexity and Claude agreed on 29 citations out of 31,128. 88.7% of citations came from a single engine.
+
+𝟮. 𝗧𝗵𝗲𝘆 𝗱𝗼 𝗮𝗴𝗿𝗲𝗲 𝗼𝗻 𝘃𝗲𝗻𝗱𝗼𝗿𝘀.
+Any two engines share 35–42% of the brands they recommend. Being named in the answer is the metric that holds still.
+
+𝟯. 𝗠𝗼𝘀𝘁 𝗰𝗶𝘁𝗲𝗱 𝗽𝗮𝗴𝗲𝘀 𝗮𝗿𝗲𝗻'𝘁 𝗶𝗻 𝗚𝗼𝗼𝗴𝗹𝗲'𝘀 𝘁𝗼𝗽 𝟭𝟬.
+74% of cited URLs (14,757 of 19,906) weren't in the top 10 or the AI Overview for that query.
+
+𝟰. 𝗥𝗮𝗻𝗸 𝘀𝘁𝗶𝗹𝗹 𝗿𝘂𝗻𝘀 𝗣𝗲𝗿𝗽𝗹𝗲𝘅𝗶𝘁𝘆.
+It cites the #1 Google result 87% of the time, falling to 46% at #9. Claude cites #1 just 35% of the time.
+
+𝟱. 𝗣𝗮𝗴𝗲 𝘁𝘄𝗲𝗮𝗸𝘀 𝗯𝗮𝗿𝗲𝗹𝘆 𝗿𝗲𝗴𝗶𝘀𝘁𝗲𝗿.
+We tested 19 attributes on 6,881 ranking pages: word count, schema, H3s, lists, depth. For Perplexity and AI Overviews, none cleared a negligible effect size. Claude leans slightly toward longer, more structured pages.
+
+𝟲. 𝗥𝗲𝗱𝗱𝗶𝘁 𝗼𝗻𝗹𝘆 𝘄𝗼𝗿𝗸𝘀 𝗼𝗻 𝗣𝗲𝗿𝗽𝗹𝗲𝘅𝗶𝘁𝘆.
+Perplexity quoted 74% of the 546 Reddit, Quora and Stack Overflow pages ranking on page one. Claude quoted none. ChatGPT and Claude cited reddit.com zero times in 1,000 answers.
+
+𝟳. 𝗖𝗵𝗮𝘁𝗚𝗣𝗧 𝗹𝗶𝗻𝗸𝘀 𝘄𝗵𝗲𝗻 𝗽𝗲𝗼𝗽𝗹𝗲 𝗮𝗿𝗲 𝗿𝗲𝗮𝗱𝘆 𝘁𝗼 𝗯𝘂𝘆.
+It showed links on 91% of bottom-funnel questions and 8% of top-funnel ones. A third of its links went to pricing pages.
+
+𝟴. 𝗟𝗶𝗻𝗸 𝗰𝗼𝘂𝗻𝘁𝘀 𝗮𝗿𝗲 𝗮 𝗽𝗿𝗼𝗱𝘂𝗰𝘁 𝗰𝗵𝗼𝗶𝗰𝗲.
+Links per answer: Perplexity 19, Claude 12.5, AI Overviews 9.4, ChatGPT 3.1.
+
+𝟵. 𝗘𝘃𝗲𝗿𝘆 𝗺𝗼𝗱𝗲𝗹 𝗮𝗱𝗱𝘀 𝗮 𝘆𝗲𝗮𝗿 𝘁𝗼 𝗶𝘁𝘀 𝘀𝗲𝗮𝗿𝗰𝗵𝗲𝘀.
+57% of Claude Opus 5's hidden searches include a year, 36% of Sonnet 5's, 25% of ChatGPT's. From 1 January, that year is 2027.
+
+𝟭𝟬. 𝗖𝗵𝗮𝘁𝗚𝗣𝗧 𝘀𝗲𝗮𝗿𝗰𝗵𝗲𝘀 𝗶𝗻𝘀𝗶𝗱𝗲 𝘁𝗵𝗲 𝘀𝗶𝘁𝗲 𝗶𝘁 𝘁𝗿𝘂𝘀𝘁𝘀.
+20% of its hidden searches use site:, and 14% add "official". Neither makes the top 100 for any Claude model. If the answer isn't on your own site, it cites someone describing you.
+
+*Method and full reports in the first comment.

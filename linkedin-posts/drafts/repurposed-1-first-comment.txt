@@ -1,0 +1,5 @@
+Method:
+• Citation Lab: 1,000 B2B SaaS queries across 40 categories, run once on 3 Aug 2026 through each engine's API with web search (gpt-5.4-mini, sonar-pro, claude-sonnet-4.6, gemini-2.5-flash). Every URL normalised and joined per query to Google's top 10 and the AI Overview. Effect sizes: Mann-Whitney with Cliff's δ. Gemini scored on brand mentions only. Akilan on our team ran it.
+• Fan-out study: [__] prompts, [__] fan-out queries from ChatGPT, Claude Haiku 4.5, Sonnet 5 and Opus 5, run [__].
+• Both use the APIs, not the consumer apps, so read the levels as API-side.
+Full reports: [link]

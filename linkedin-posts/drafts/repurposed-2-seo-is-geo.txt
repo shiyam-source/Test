@@ -1,0 +1,25 @@
+Google's line on AI search: good SEO is good GEO.
+
+Every time it comes up, the replies split two ways:
+- "Google is hiding the real playbook."
+- "Great, so GEO is just SEO."
+
+We have data on this. 1,000 B2B software questions, four AI engines, every citation checked against Google's top 10.
+
+Both camps are half right.
+
+Google is right about Perplexity and AI Overviews. Perplexity cites the #1 Google result 87% of the time. We tested 19 page attributes on 6,881 ranking pages. For these two engines, none of them cleared a negligible effect size. Only rank did.
+
+ChatGPT and Claude play a different game:
+→ Only 1% of Google's top-10 pages ever showed up in a ChatGPT answer.
+→ ChatGPT links on 8% of top-of-funnel questions and 91% of buying questions. A third of those links go to pricing pages.
+→ Claude cites the #1 result 35% of the time and leans toward deeper, more structured pages.
+
+Across the engines, 74% of cited URLs weren't in Google's top 10 or the AI Overview for that query.
+
+What I'd do:
+→ Start with the SEO work. It's what moves Perplexity and AI Overviews.
+→ Make pricing and product pages answer buying questions plainly. That's what ChatGPT links to.
+→ Track whether you're named in the answer, engine by engine. Any two engines agree on 35–42% of the vendors they recommend. They almost never agree on pages.
+
+Good SEO is the base. It isn't the whole job.

@@ -1,0 +1,6 @@
+Method:
+• 25 B2B founders and marketers, up to 85 most recent original posts each, collected 2 Dec 2026. 2,093 posts in total.
+• Plain reposts and co-authored ("collaborated on this") posts excluded.
+• For each creator: median reactions on their posts with the trait ÷ median reactions on their posts without it. A creator counts only with 3+ posts on each side. The headline figure is the median across creators. "Better for X of Y" counts creators above 1.0x.
+• Reactions = LinkedIn's total reaction count. Length = characters. Money figure = a $ amount, ARR, MRR or "revenue" in the text.
+• Limits: observational, reactions rather than impressions (impressions aren't public), engagement as of collection day.

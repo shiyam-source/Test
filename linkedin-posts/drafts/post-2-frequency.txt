@@ -1,0 +1,31 @@
+𝗣𝗼𝘀𝘁𝗶𝗻𝗴 𝗺𝗼𝗿𝗲 𝗹𝗼𝘄𝗲𝗿𝘀 𝗿𝗲𝗮𝗰𝘁𝗶𝗼𝗻𝘀 𝗽𝗲𝗿 𝗽𝗼𝘀𝘁. 𝗜𝘁 𝘀𝘁𝗶𝗹𝗹 𝘄𝗶𝗻𝘀.
+
+The 6 creators in my dataset who post 7+ times a week get less than half the reactions per post of the 10 who post under 3 times a week (median 70 vs 152).
+
+They also get 2.5x the reactions per week (1,170 vs 461).
+
+That's from 2,093 posts by 25 B2B founders and marketers, up to 85 recent posts each.
+
+Comparing people can mislead. Frequent posters might just have different audiences. So I checked each creator against their own history.
+
+In weeks when a creator posted more than usual:
+→ Each post got 0.87x their normal reactions. Lower for 19 of 23 creators.
+→ Total reactions for the week: 1.72x. Higher for all 23.
+
+The quality vs quantity argument has both sides right, about different numbers. Extra posts dilute each post, and they still add up.
+
+Two creators show both routes:
+Tanay Kothari: 2 to 3 posts a week, median post 865 reactions.
+Chris Donnelly: about 9 a week, median post 433. That's roughly 7,300 reactions a week, the most of anyone in the set.
+
+What this means:
+→ Decide which number you care about before you change frequency. Reactions per post and reactions per week move in opposite directions.
+→ When you post more, expect each post to dip a little. That's dilution, not a sign the writing got worse.
+→ Give a launch or announcement room. Don't stack other posts around it.
+→ If LinkedIn is a pipeline channel for you, judge frequency on weekly totals.
+
+Limits: 25 creators, reactions only (impressions aren't public), and busy weeks may line up with launches or events. Observational, not a controlled test.
+
+If you've tracked impressions through a change in posting frequency, did reach per post drop the way reactions do?
+
+Method in the first comment.

@@ -1,0 +1,6 @@
+Method:
+• Same dataset: 25 B2B founders and marketers, 2,093 original posts, collected 2 Dec 2026.
+• Posts per week = posts ÷ weeks between each creator's oldest and newest post in the sample.
+• Groups: 7+ posts a week (6 creators) vs under 3 a week (10 creators). Figures are group medians.
+• Within-creator check: for each creator, weeks with more posts than their usual (above their median weekly count) vs their other weeks. Only weeks with at least one post; the current, unfinished week excluded. 23 creators had enough weeks.
+• Across all 25 creators: posts per week vs median reactions per post, Spearman ρ = −0.39. Vs reactions per week, ρ = +0.49.

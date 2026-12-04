@@ -1,4 +1,4 @@
-𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗻𝗼𝘄 𝘂𝘀𝗲𝘀 𝗮𝗻 𝗟𝗟𝗠 𝘁𝗼 𝗱𝗲𝗰𝗶𝗱𝗲 𝘄𝗵𝗶𝗰𝗵 𝘀𝘁𝗿𝗮𝗻𝗴𝗲𝗿𝘀 𝘀𝗲𝗲 𝘆𝗼𝘂𝗿 𝗽𝗼𝘀𝘁𝘀.
+𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻'𝘀 𝗻𝗲𝘄 𝗔𝗜 𝘄𝗼𝗻'𝘁 𝘀𝗵𝗼𝘄 𝘆𝗼𝘂𝗿 𝗽𝗼𝘀𝘁 𝘁𝗼 𝘀𝘁𝗿𝗮𝗻𝗴𝗲𝗿𝘀 𝘂𝗻𝘁𝗶𝗹 𝟭 𝘁𝗵𝗶𝗻𝗴 𝗵𝗮𝗽𝗽𝗲𝗻𝘀.
 
 Last month LinkedIn's engineering team published how one of its feed systems picks posts from people you aren't connected to. It's called Profile Relevance. I went through it line by line.
 

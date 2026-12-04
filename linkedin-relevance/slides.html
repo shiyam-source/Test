@@ -22,8 +22,8 @@ h1 em{font-style:normal;color:#EE6216}
 .mono{font-family:JB,monospace}
 
 /* ---------- slide 1 ---------- */
-.s1 h1{font-size:92px;letter-spacing:-3.4px;line-height:1.0;margin-top:22px}
-.s1 .sub{font-size:28px;margin-top:34px;max-width:900px}
+.s1 h1{font-size:96px;letter-spacing:-3.4px;line-height:1.0;margin-top:22px}
+.s1 .sub{font-size:28px;margin-top:34px;max-width:920px}
 .quote{margin-top:56px;border-left:4px solid #EE6216;padding:6px 0 6px 28px;max-width:900px}
 .quote p{font-size:30px;line-height:1.32;font-weight:500;letter-spacing:-.4px}
 .quote span{display:block;font-family:JB,monospace;font-size:14px;letter-spacing:1.4px;color:#8A8A92;margin-top:14px}
@@ -34,11 +34,12 @@ h1 em{font-style:normal;color:#EE6216}
 .stats b.o{color:#EE6216}
 .stats span{display:block;font-size:19.5px;line-height:1.38;color:#55555E;margin-top:10px}
 .s1 .stats{position:absolute;left:56px;right:56px;bottom:150px}
-.how{margin-top:72px}
+.how{margin-top:118px}
 .how .lab{font-family:JB,monospace;font-size:13.5px;letter-spacing:1.6px;color:#8A8A92}
 .how .row5{display:grid;grid-template-columns:1fr 22px 1fr 22px 1fr 22px 1.1fr 22px 1fr;align-items:stretch;margin-top:14px}
 .how .nd{border:1.4px solid #141414;border-radius:12px;padding:14px 14px;font-size:18.5px;font-weight:600;line-height:1.2;letter-spacing:-.2px;display:flex;align-items:center}
 .how .nd.o{border:2.2px solid #EE6216;background:#FFF4EC}
+.how .nd.q{flex-direction:column;align-items:flex-start;justify-content:center;color:#C94A0A}.how .nd.q span{font-family:JB,monospace;font-size:12px;font-weight:400;letter-spacing:1.2px;color:#C94A0A;opacity:.8;margin-top:4px;text-transform:uppercase}
 .how .ar{display:flex;align-items:center;justify-content:center;font-family:JB,monospace;color:#8A8A92;font-size:16px}
 .rule{margin-top:26px;background:#141414;color:#fff;border-radius:14px;padding:22px 28px;display:flex;gap:18px;align-items:baseline}
 .rule .mono{font-size:13.5px;letter-spacing:1.6px;color:#EE6216;flex:none}
@@ -124,14 +125,13 @@ h1 em{font-style:normal;color:#EE6216}
 <section class="slide s1" id="s1">
 <div class="top"><span class="logo"></span><span><b>SLATE LABS</b> / LINKEDIN FEED, DECODED · 01 / 04</span></div>
 <div class="kick">LINKEDIN ENGINEERING · “PROFILE RELEVANCE” · NOV 2026</div>
-<h1>LinkedIn now uses an LLM to pick which <em>strangers</em> see your posts.</h1>
-<p class="sub">What the model reads, the one rule it enforces, and what to write (and stop writing) because of it.</p>
-<div class="quote"><p>“For creators, it means that compelling posts can reach relevant audiences beyond their immediate network.”</p><span>LINKEDIN ENGINEERING BLOG</span></div>
+<h1>LinkedIn’s new AI won’t show your post to strangers until <em>1&nbsp;thing</em> happens.</h1>
+<p class="sub">It’s in LinkedIn Engineering’s new write-up. Swipe for what the AI reads, the 1&nbsp;thing it waits for, and what to write (and stop writing).</p>
 <div class="how"><div class="lab">HOW A STRANGER ENDS UP SEEING YOUR POST</div>
-<div class="row5"><div class="nd">You post</div><div class="ar">→</div><div class="nd">An LLM reads it</div><div class="ar">→</div><div class="nd">It matches a stranger’s profile</div><div class="ar">→</div><div class="nd o">1 non-connection reacts</div><div class="ar">→</div><div class="nd">It shows up in their feed</div></div></div>
+<div class="row5"><div class="nd">You post</div><div class="ar">→</div><div class="nd">An LLM reads it</div><div class="ar">→</div><div class="nd">It matches a stranger’s profile</div><div class="ar">→</div><div class="nd o q">The 1 thing<span>slide 3</span></div><div class="ar">→</div><div class="nd">It shows up in their feed</div></div></div>
 <div class="stats">
 <div><b class="o">10</b><span>topics the LLM pulls from each member’s profile</span></div>
-<div><b>1</b><span>reaction from a non-connection needed first</span></div>
+<div><b>7</b><span>things its AI judge checks to call a post “relevant”</span></div>
 <div><b>−18.8%</b><span>hide rate vs. the feed source it was compared against</span></div>
 </div>
 <div class="ftr"><span class="me"><b>Shiyam Sunder</b> · CEO, Slate</span><span class="sw">swipe →</span></div>

@@ -1,0 +1,69 @@
+{
+ "slug": "f7-09-search-console",
+ "ok": true,
+ "url": "https://winbuzzer.com/2026/12/03/google-lets-publishers-track-clicks-from-ai-search-xcxwbn/",
+ "title": "Google Search Console Now Tracks Clicks From AI Overviews and AI Mode",
+ "clip": {
+  "x": 0,
+  "y": 893.125,
+  "width": 895,
+  "height": 1099.1875
+ },
+ "box": {
+  "x": 24,
+  "y": 230,
+  "w": 713.8125,
+  "h": 19,
+  "lines": [
+   {
+    "x": 24,
+    "y": 230,
+    "w": 713.8125,
+    "h": 19
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 195.375,
+   "y": 256,
+   "w": 210.546875,
+   "h": 19,
+   "lines": [
+    {
+     "x": 195.375,
+     "y": 256,
+     "w": 210.546875,
+     "h": 19
+    }
+   ]
+  },
+  {
+   "x": 270.4375,
+   "y": 820.1875,
+   "w": 194.546875,
+   "h": 19,
+   "lines": [
+    {
+     "x": 270.4375,
+     "y": 820.1875,
+     "w": 194.546875,
+     "h": 19
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "bPbHmXiktpfKtX7",
+  "url": "https://winbuzzer.com/2026/12/03/google-lets-publishers-track-clicks-from-ai-search-xcxwbn/",
+  "loadedUrl": "https://winbuzzer.com/2026/12/03/google-lets-publishers-track-clicks-from-ai-search-xcxwbn/",
+  "method": "GET",
+  "retryCount": 1,
+  "errorMessages": [
+   "page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://winbuzzer.com/2026/12/03/google-lets-publishers-track-clicks-from-ai-search-xcxwbn/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at gotoExtended (/home/myuser/node_modules/@crawlee/playwright/internals/utils/playwright-utils.js:168:17)\n    at PlaywrightCrawler._navigationHandler (/home/myuser/node_modules/@crawlee/playwright/internals/playwright-crawler.js:123:52)\n    at PlaywrightCrawler._handleNavigation (/home/myuser/node_modules/@crawlee/browser/internals/browser-crawler.js:345:52)\n    at async PlaywrightCrawler._runRequestHandler (/home/myuser/node_modules/@crawlee/browser/internals/browser-crawler.js:269:13)\n    at async PlaywrightCrawler._runRequestHandler (/home/myuser/node_modules/@crawlee/playwright/internals/playwright-crawler.js:120:9)\n    at async wrap (/home/myuser/node_modules/@apify/timeout/cjs/index.cjs:56:21)"
+  ],
+  "statusCode": 200
+ }
+}

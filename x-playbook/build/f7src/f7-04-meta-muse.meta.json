@@ -1,0 +1,79 @@
+{
+ "slug": "f7-04-meta-muse",
+ "ok": true,
+ "url": "https://menafn.com/1112061515/Profound-Unveils-Personal-Agent-Experience-To-Track-AI-Shoppers-As-Business-To-Agent-Commerce-Takes-Off",
+ "title": "Profound Unveils Personal Agent Experience To Track AI Shoppers As Business-To-Agent Commerce Takes Off",
+ "clip": {
+  "x": 76,
+  "y": 1297.703125,
+  "width": 1028,
+  "height": 1000
+ },
+ "box": {
+  "x": 44,
+  "y": 230,
+  "w": 915,
+  "h": 57.328125,
+  "lines": [
+   {
+    "x": 753,
+    "y": 230,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 263.328125,
+    "w": 697,
+    "h": 24
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 513,
+   "y": 354.984375,
+   "w": 259,
+   "h": 24,
+   "lines": [
+    {
+     "x": 513,
+     "y": 354.984375,
+     "w": 259,
+     "h": 24
+    }
+   ]
+  },
+  {
+   "x": 44,
+   "y": 388.3125,
+   "w": 904,
+   "h": 57.328125,
+   "lines": [
+    {
+     "x": 929,
+     "y": 388.3125,
+     "w": 19,
+     "h": 24
+    },
+    {
+     "x": 44,
+     "y": 421.640625,
+     "w": 400,
+     "h": 24
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "AIstsmdU43VXX7G",
+  "url": "https://menafn.com/1112061515/Profound-Unveils-Personal-Agent-Experience-To-Track-AI-Shoppers-As-Business-To-Agent-Commerce-Takes-Off",
+  "loadedUrl": "https://menafn.com/1112061515/Profound-Unveils-Personal-Agent-Experience-To-Track-AI-Shoppers-As-Business-To-Agent-Commerce-Takes-Off",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

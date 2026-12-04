@@ -1,0 +1,73 @@
+{
+ "slug": "f7-07-loop-earplugs",
+ "ok": true,
+ "url": "https://news.sulat.com/2026/12/04/chatgpt-ads-site/",
+ "title": "OpenAI\u2019s ChatGPT Ads site publishes advertiser results - Sulat AI & Tech News",
+ "clip": {
+  "x": 0,
+  "y": 2471.671875,
+  "width": 840,
+  "height": 1000
+ },
+ "box": {
+  "x": 42.59375,
+  "y": 230,
+  "w": 719,
+  "h": 64,
+  "lines": [
+   {
+    "x": 688.59375,
+    "y": 230,
+    "w": 71,
+    "h": 30
+   },
+   {
+    "x": 42.59375,
+    "y": 264,
+    "w": 719,
+    "h": 30
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 472.59375,
+   "y": 298,
+   "w": 151,
+   "h": 30,
+   "lines": [
+    {
+     "x": 472.59375,
+     "y": 298,
+     "w": 151,
+     "h": 30
+    }
+   ]
+  },
+  {
+   "x": 385.59375,
+   "y": 332,
+   "w": 231,
+   "h": 30,
+   "lines": [
+    {
+     "x": 385.59375,
+     "y": 332,
+     "w": 231,
+     "h": 30
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "qOozG0HtpmsnSPu",
+  "url": "https://news.sulat.com/2026/12/04/chatgpt-ads-site/",
+  "loadedUrl": "https://news.sulat.com/2026/12/04/chatgpt-ads-site/",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

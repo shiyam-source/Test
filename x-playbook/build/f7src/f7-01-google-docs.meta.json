@@ -1,0 +1,87 @@
+{
+ "slug": "f7-01-google-docs",
+ "ok": true,
+ "url": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents",
+ "title": "Rebuilding the Gemini API docs for agents",
+ "clip": {
+  "x": 0,
+  "y": 511.625,
+  "width": 808,
+  "height": 1257.203125
+ },
+ "box": {
+  "x": 30,
+  "y": 230,
+  "w": 695,
+  "h": 46.390625,
+  "lines": [
+   {
+    "x": 488,
+    "y": 230,
+    "w": 237,
+    "h": 20
+   },
+   {
+    "x": 30,
+    "y": 256.390625,
+    "w": 296,
+    "h": 20
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 239,
+   "y": 977.203125,
+   "w": 31,
+   "h": 20,
+   "lines": [
+    {
+     "x": 239,
+     "y": 977.203125,
+     "w": 31,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "x": 607,
+   "y": 977.203125,
+   "w": 138,
+   "h": 20,
+   "lines": [
+    {
+     "x": 607,
+     "y": 977.203125,
+     "w": 138,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "x": 368,
+   "y": 2965.890625,
+   "w": 231,
+   "h": 20,
+   "lines": [
+    {
+     "x": 368,
+     "y": 2965.890625,
+     "w": 231,
+     "h": 20
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "0vS5zQ2X8nuRyOU",
+  "url": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents",
+  "loadedUrl": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

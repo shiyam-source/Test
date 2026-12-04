@@ -1,0 +1,67 @@
+{
+ "slug": "f7-08-moonshot",
+ "ok": true,
+ "url": "https://x.com/kidpakerot/status/2126451146709729301",
+ "title": "Kid Pak on X: \"can confirm. our yc startup's marketing literally runs on grok bot. 3 ultra accounts, rotated all week. it helped us: - hit 1.4m views on our launch video in 72hrs - cross $70k on kickstarter in 7 days - run meta ads & create 800+ ads - handle a 1,000+ kickstarter waitlist - find ou\u2026 / X",
+ "clip": {
+  "x": 0,
+  "y": 0,
+  "width": 700,
+  "height": 1000
+ },
+ "box": {
+  "x": 71.5,
+  "y": 138,
+  "w": 330,
+  "h": 20,
+  "lines": [
+   {
+    "x": 71.5,
+    "y": 138,
+    "w": 330,
+    "h": 20
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 71.5,
+   "y": 162,
+   "w": 270,
+   "h": 20,
+   "lines": [
+    {
+     "x": 71.5,
+     "y": 162,
+     "w": 270,
+     "h": 20
+    }
+   ]
+  },
+  {
+   "x": 71.5,
+   "y": 234,
+   "w": 243,
+   "h": 20,
+   "lines": [
+    {
+     "x": 71.5,
+     "y": 234,
+     "w": 243,
+     "h": 20
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "CsUeMbiMxaUi92Q",
+  "url": "https://x.com/kidpakerot/status/2126451146709729301",
+  "loadedUrl": "https://x.com/kidpakerot/status/2126451146709729301",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

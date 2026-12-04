@@ -1,0 +1,79 @@
+{
+ "slug": "f7-05-salesforce-cyber-week",
+ "ok": true,
+ "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+ "title": "The First Agentic Holiday Season: How Shoppers and Brands Teamed Up with AI Agents to Drive Record Cyber Week - Salesforce",
+ "clip": {
+  "x": 124,
+  "y": 2302.3125,
+  "width": 728,
+  "height": 1453.390625
+ },
+ "box": {
+  "x": 44,
+  "y": 860.390625,
+  "w": 610,
+  "h": 45,
+  "lines": [
+   {
+    "x": 619,
+    "y": 860.390625,
+    "w": 35,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 884.390625,
+    "w": 525,
+    "h": 21
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 44,
+   "y": 1148.390625,
+   "w": 599,
+   "h": 45,
+   "lines": [
+    {
+     "x": 567,
+     "y": 1148.390625,
+     "w": 76,
+     "h": 21
+    },
+    {
+     "x": 44,
+     "y": 1172.390625,
+     "w": 86,
+     "h": 21
+    }
+   ]
+  },
+  {
+   "x": 121,
+   "y": 230,
+   "w": 94,
+   "h": 21,
+   "lines": [
+    {
+     "x": 121,
+     "y": 230,
+     "w": 94,
+     "h": 21
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "VZbBQXdPs1ml1jO",
+  "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+  "loadedUrl": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

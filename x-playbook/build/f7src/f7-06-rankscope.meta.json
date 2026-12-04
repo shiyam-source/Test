@@ -1,0 +1,59 @@
+{
+ "slug": "f7-06-rankscope",
+ "ok": true,
+ "url": "https://rankscope.ai/blog/chatgpt-ads-study",
+ "title": "ChatGPT Ads Study (November 2026): 2 in 3 Answers Had an Ad, and 4 in 5 Advertisers Weren't in the Answer - RankScope",
+ "clip": {
+  "x": 130,
+  "y": 252.5,
+  "width": 920,
+  "height": 1000
+ },
+ "box": {
+  "x": 44,
+  "y": 230,
+  "w": 740,
+  "h": 56.5,
+  "lines": [
+   {
+    "x": 437,
+    "y": 230,
+    "w": 347,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 262.5,
+    "w": 352,
+    "h": 24
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 68,
+   "y": 356.5,
+   "w": 87,
+   "h": 17,
+   "lines": [
+    {
+     "x": 68,
+     "y": 356.5,
+     "w": 87,
+     "h": 17
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "jloR1j39q5WaEWe",
+  "url": "https://rankscope.ai/blog/chatgpt-ads-study",
+  "loadedUrl": "https://rankscope.ai/blog/chatgpt-ads-study",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

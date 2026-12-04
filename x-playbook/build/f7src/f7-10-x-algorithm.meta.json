@@ -1,0 +1,73 @@
+{
+ "slug": "f7-10-x-algorithm",
+ "ok": true,
+ "url": "https://espressio.ai/blog/x-algorithm/",
+ "title": "X Algorithm November 2026: How X Ranks Posts, From the Code",
+ "clip": {
+  "x": 0,
+  "y": 3790.59375,
+  "width": 788,
+  "height": 1229.890625
+ },
+ "box": {
+  "x": 40,
+  "y": 918.65625,
+  "w": 673,
+  "h": 51.234375,
+  "lines": [
+   {
+    "x": 362,
+    "y": 918.65625,
+    "w": 351,
+    "h": 21
+   },
+   {
+    "x": 40,
+    "y": 948.890625,
+    "w": 385,
+    "h": 21
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 215,
+   "y": 230,
+   "w": 136,
+   "h": 18,
+   "lines": [
+    {
+     "x": 215,
+     "y": 230,
+     "w": 136,
+     "h": 18
+    }
+   ]
+  },
+  {
+   "x": 673.140625,
+   "y": 136.5,
+   "w": 25,
+   "h": 18,
+   "lines": [
+    {
+     "x": 673.140625,
+     "y": 136.5,
+     "w": 25,
+     "h": 18
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "hYPtLxAUDSiKbFt",
+  "url": "https://espressio.ai/blog/x-algorithm/",
+  "loadedUrl": "https://espressio.ai/blog/x-algorithm/",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

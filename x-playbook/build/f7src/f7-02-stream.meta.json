@@ -1,0 +1,73 @@
+{
+ "slug": "f7-02-stream",
+ "ok": true,
+ "url": "https://ads.openai.com/customers/stream",
+ "title": "Stream turns developer questions into qualified pipeline",
+ "clip": {
+  "x": 234,
+  "y": 3264,
+  "width": 712,
+  "height": 1000
+ },
+ "box": {
+  "x": 44,
+  "y": 230,
+  "w": 622.328125,
+  "h": 50,
+  "lines": [
+   {
+    "x": 522.1875,
+    "y": 230,
+    "w": 144.140625,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 259,
+    "w": 366.453125,
+    "h": 21
+   }
+  ]
+ },
+ "arrows": [
+  {
+   "x": 465.265625,
+   "y": 337,
+   "w": 174.25,
+   "h": 21,
+   "lines": [
+    {
+     "x": 465.265625,
+     "y": 337,
+     "w": 174.25,
+     "h": 21
+    }
+   ]
+  },
+  {
+   "x": 229,
+   "y": -602,
+   "w": 193.6875,
+   "h": 19,
+   "lines": [
+    {
+     "x": 229,
+     "y": -602,
+     "w": 193.6875,
+     "h": 19
+    }
+   ]
+  }
+ ],
+ "img": null,
+ "#error": false,
+ "#debug": {
+  "requestId": "OTxZQVWyTdGlTlN",
+  "url": "https://ads.openai.com/customers/stream",
+  "loadedUrl": "https://ads.openai.com/customers/stream",
+  "method": "GET",
+  "retryCount": 0,
+  "errorMessages": [],
+  "statusCode": 200
+ }
+}

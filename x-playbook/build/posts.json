@@ -1,0 +1,1920 @@
+{
+ "formats": [
+  {
+   "id": "F1",
+   "name": "The 2-4 page doc",
+   "origin": "@irabukht",
+   "kind": "Short post + 2 to 4 page document as images",
+   "how": "Post the line, attach the pages as images in order (X shows up to 4). Documents get copied into Slack and DMs, and copy-link is weighted 28x a like in X's ranking code."
+  },
+  {
+   "id": "F2",
+   "name": "The swipe file",
+   "origin": "@ryangrowthh",
+   "kind": "Short post + one dense swipe-file image",
+   "how": "One image people screenshot and save. Bookmarks aren't in X's ranking formula today, but DM shares (weighted 7.1x a like) and copy-link (28x) are, and a swipe file gets both."
+  },
+  {
+   "id": "F3",
+   "name": "The countdown thread",
+   "origin": "@ryangrowthh",
+   "kind": "Thread: hook + hero image, tip + follow line, items counted down, bonus image",
+   "how": "Tweet 1 carries the hero image. Each numbered tweet gets a screenshot you capture yourself (the shot list says what). Bonus image closes the thread."
+  },
+  {
+   "id": "F4",
+   "name": "The two-beat line",
+   "origin": "@bencera",
+   "kind": "Text only, one to three lines",
+   "how": "No image. Post it between bigger posts. These earn replies: a reply is weighted 7.1x a like, and 28x when it comes from a mutual follow on your original post."
+  },
+  {
+   "id": "F5",
+   "name": "If I had to start over",
+   "origin": "@bencera",
+   "kind": "Text only, long numbered list",
+   "how": "No image, no thread. One long post (Premium). Put the strongest point at 1 and the most surprising at 4 or 5, where people decide to keep reading."
+  },
+  {
+   "id": "F6",
+   "name": "The two-page case study",
+   "origin": "@spreadjam",
+   "kind": "Short post + 2-page clean doc",
+   "how": "Attach both pages. One company or person, what they did, what happened, sourced on the page."
+  },
+  {
+   "id": "F7",
+   "name": "The annotated breakdown",
+   "origin": "@spreadjam",
+   "kind": "Long post with /1 /2 sections + one annotated screenshot",
+   "how": "Real screenshot of the source with a red box and arrows. The post ends with a reply-keyword CTA. Each one is tied to a real asset in this playbook, and an ungated line is included if you'd rather not gate."
+  }
+ ],
+ "posts": [
+  {
+   "fmt": "F1",
+   "slug": "f1-01-chatgpt-ads",
+   "title": "How to win at ChatGPT Ads in 2027",
+   "tweets": [
+    {
+     "text": "How to win at ChatGPT Ads in 2027",
+     "attach": [
+      "assets/f1/f1-01-chatgpt-ads-1.png",
+      "assets/f1/f1-01-chatgpt-ads-2.png",
+      "assets/f1/f1-01-chatgpt-ads-3.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-02-google-ai-mode",
+   "title": "How to win in Google AI Mode",
+   "tweets": [
+    {
+     "text": "How to win in Google AI Mode before 2027 starts",
+     "attach": [
+      "assets/f1/f1-02-google-ai-mode-1.png",
+      "assets/f1/f1-02-google-ai-mode-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-03-x-2027",
+   "title": "How to win on X in 2027",
+   "tweets": [
+    {
+     "text": "How to win on X in 2027 (read from the actual ranking code)",
+     "attach": [
+      "assets/f1/f1-03-x-2027-1.png",
+      "assets/f1/f1-03-x-2027-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-04-agent-readable-site",
+   "title": "How to make your site readable by AI agents",
+   "tweets": [
+    {
+     "text": "How to make your website readable by AI agents",
+     "attach": [
+      "assets/f1/f1-04-agent-readable-site-1.png",
+      "assets/f1/f1-04-agent-readable-site-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-05-sell-to-agents",
+   "title": "How to sell to AI agents",
+   "tweets": [
+    {
+     "text": "How to sell to AI agents (the B2A checklist)",
+     "attach": [
+      "assets/f1/f1-05-sell-to-agents-1.png",
+      "assets/f1/f1-05-sell-to-agents-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-06-b2b-deals-2027",
+   "title": "How to win B2B deals when buyers use AI",
+   "tweets": [
+    {
+     "text": "How to win B2B deals in 2027, when the buyer's AI does the research",
+     "attach": [
+      "assets/f1/f1-06-b2b-deals-2027-1.png",
+      "assets/f1/f1-06-b2b-deals-2027-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-07-every-engine",
+   "title": "How to win citations in every AI engine",
+   "tweets": [
+    {
+     "text": "How to win citations in every AI engine (they don't play the same game)",
+     "attach": [
+      "assets/f1/f1-07-every-engine-1.png",
+      "assets/f1/f1-07-every-engine-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-08-measure-ai-search",
+   "title": "How to measure AI search in 2027",
+   "tweets": [
+    {
+     "text": "How to measure AI search in 2027 (without fooling yourself)",
+     "attach": [
+      "assets/f1/f1-08-measure-ai-search-1.png",
+      "assets/f1/f1-08-measure-ai-search-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-09-agent-team",
+   "title": "How to run a marketing team of AI agents",
+   "tweets": [
+    {
+     "text": "How to run a marketing team of AI agents in 2027",
+     "attach": [
+      "assets/f1/f1-09-agent-team-1.png",
+      "assets/f1/f1-09-agent-team-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F1",
+   "slug": "f1-10-2027-budget",
+   "title": "How to plan a 2027 B2B marketing budget",
+   "tweets": [
+    {
+     "text": "How to plan a B2B marketing budget for 2027",
+     "attach": [
+      "assets/f1/f1-10-2027-budget-1.png",
+      "assets/f1/f1-10-2027-budget-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-01-b2b-hooks",
+   "title": "40 X hooks for B2B founders",
+   "tweets": [
+    {
+     "text": "40 X hooks for B2B founders who'd rather not sound like a guru (steal):",
+     "attach": [
+      "assets/f2/f2-01-b2b-hooks.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-02-buyer-prompts",
+   "title": "40 buyer prompts to track in AI search",
+   "tweets": [
+    {
+     "text": "40 buyer prompts every B2B company should track in ChatGPT, Gemini, Perplexity and Claude (steal):",
+     "attach": [
+      "assets/f2/f2-02-buyer-prompts.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-03-reply-openers",
+   "title": "30 reply openers that turn strangers into mutuals",
+   "tweets": [
+    {
+     "text": "30 reply openers that turn strangers into mutuals on X (steal):",
+     "attach": [
+      "assets/f2/f2-03-reply-openers.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-04-grok-bot-jobs",
+   "title": "30 Grok Bot jobs for a B2B content team",
+   "tweets": [
+    {
+     "text": "30 Grok Bot jobs for a B2B content team (and 5 you should never automate):",
+     "attach": [
+      "assets/f2/f2-04-grok-bot-jobs.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-05-page-templates",
+   "title": "30 page templates AI engines cite",
+   "tweets": [
+    {
+     "text": "30 page templates AI engines love to cite (steal):",
+     "attach": [
+      "assets/f2/f2-05-page-templates.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-06-before-dec-31",
+   "title": "30 things to do before 31 December",
+   "tweets": [
+    {
+     "text": "30 things B2B marketers should do before 31 December so 2027 doesn't start from zero:",
+     "attach": [
+      "assets/f2/f2-06-before-dec-31.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-07-chatgpt-ad-copy",
+   "title": "30 ChatGPT Ads headline templates",
+   "tweets": [
+    {
+     "text": "30 ChatGPT Ads headline templates, written as the next step in the chat (steal):",
+     "attach": [
+      "assets/f2/f2-07-chatgpt-ad-copy.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-08-ai-visibility-tool-questions",
+   "title": "30 questions to ask an AI visibility tool",
+   "tweets": [
+    {
+     "text": "30 questions to ask before you buy an AI visibility tool (I run one of these companies, so ask us too):",
+     "attach": [
+      "assets/f2/f2-08-ai-visibility-tool-questions.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-09-2027-metrics",
+   "title": "25 metrics for 2027, and 10 to retire",
+   "tweets": [
+    {
+     "text": "25 marketing metrics to report in 2027 (and 10 to retire):",
+     "attach": [
+      "assets/f2/f2-09-2027-metrics.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F2",
+   "slug": "f2-10-linkedin-to-x",
+   "title": "30 rules for moving from LinkedIn to X",
+   "tweets": [
+    {
+     "text": "30 rules for moving from LinkedIn to X (I'm doing it live, so hold me to them):",
+     "attach": [
+      "assets/f2/f2-10-linkedin-to-x.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-01-bot-team",
+   "title": "A content team that lives inside X: 9 Grok Bots, 1 manager, 0 automated replies.",
+   "tweets": [
+    {
+     "text": "A content team that lives inside X: 9 Grok Bots, 1 manager, 0 automated replies.\n\nIf I were starting a B2B account from zero today, this is exactly the team I'd set up.\n\n🧵: the 9 bots, one job each (tag @bot to install) 👇",
+     "attach": [
+      "assets/f3/f3-01-bot-team-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip before you start: give every bot one job you can write in two lines.\n\nElon said the same on 27 Nov: bots with specialized roles, like a human company, with a manager bot coordinating them.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "9. Weekly Coach\n\nEvery Monday it sends 3 numbers: replies, follows and profile visits per 100 views.\n\nPlus one thing to change this week. Only one.",
+     "attach": [],
+     "shot": "The Monday message from the bot, numbers visible",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "8. Post Scorer\n\nChecks every post at 30 min, 1h, 2h and 3h against your last 10.\n\nduck says runs the same check. 800,000 impressions in 2 weeks with a 2-bot team.",
+     "attach": [],
+     "shot": "The bot's score reply on one of your posts",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "7. Doc Builder\n\nTurns a long post into a 2 to 4 page document draft.\n\nDocuments are what people paste into Slack, and copy-link is weighted 28x a like in X's ranking code.",
+     "attach": [],
+     "shot": "Side by side: your long post and the draft pages",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "6. Data Desk\n\nGive it a dataset. It returns 3 post angles and a chart spec.\n\nThe best B2B posts start with a number nobody else has.",
+     "attach": [],
+     "shot": "The dataset in, the 3 angles out",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "5. Hook Lab\n\nWrites 10 hooks per idea, trained on your last 30 posts that worked.\n\nPick one, rewrite it, bin the rest.",
+     "attach": [],
+     "shot": "The 10 hooks list with your pick highlighted",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "4. Prompt Tracker\n\nRuns your 40 buyer prompts in ChatGPT, Gemini, Perplexity and Claude every week. Logs who gets named.\n\nThe gaps are where the best post ideas hide.",
+     "attach": [],
+     "shot": "The weekly table: prompt, engine, brands named",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "3. Rival Radar\n\nWhat 7 competitors posted, launched and priced this week.\n\nArrives Friday so you can plan Monday.",
+     "attach": [],
+     "shot": "The Friday digest",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "2. Morning Briefer\n\nOne brief at 8am: 3 fresh posts worth replying to, 1 idea to post, 1 thing to ignore.\n\nThe replies stay handwritten. Every fast grower I studied wrote their own.",
+     "attach": [],
+     "shot": "This morning's brief",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "1. Head of Content\n\nThe manager.\n\nRoutes work between the other 8, keeps a rules page every bot re-reads, and sends you one message a day instead of eight.",
+     "attach": [],
+     "shot": "The bot team view with the manager on top",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "Bonus: the rules page every bot re-reads before a task (copy it)",
+     "attach": [
+      "assets/f3/f3-01-bot-team-bonus.png"
+     ],
+     "note": "Tweet 12"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-02-agents-2027",
+   "title": "Forrester expects AI agents to influence 75% of B2B purchase decisions in 2027.",
+   "tweets": [
+    {
+     "text": "Forrester expects AI agents to influence 75% of B2B purchase decisions in 2027.\n\nThe marketing teams selling into that will run on agents too.\n\n🧵: 11 agents I expect every B2B marketing team to run by the end of 2027 👇",
+     "attach": [
+      "assets/f3/f3-02-agents-2027-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: none of these should send, spend or publish without a human.\n\nEY surveyed 1,754 leaders this week. 41% let agents make or approve material decisions. Only 6% have full control.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "11. Event Follow-up Agent\n\nTurns badge scans and booth notes into personal follow-up drafts.\n\nA human sends them.",
+     "attach": [],
+     "shot": "A draft follow-up next to the raw notes",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "10. Partner Content Agent\n\nFinds sites AI already cites for your category that don't mention you yet, then drafts the pitch.\n\nHubSpot ran this play with hundreds of partners and ~1,000 pages.",
+     "attach": [],
+     "shot": "The list of cited sites missing your brand",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "9. Review Agent\n\nWatches the G2 pages and Reddit threads AI cites for your category. Flags where you're missing or misdescribed.",
+     "attach": [],
+     "shot": "A flagged thread with the AI answer that cites it",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "8. Ads Agent\n\nRuns ChatGPT Ads and AI Mode campaigns: bids, creative, negatives. Proposes changes, a human approves spend.\n\nJotform made 100+ optimisations since April.",
+     "attach": [],
+     "shot": "The weekly change log awaiting approval",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "7. Agent-Traffic Analyst\n\nSplits agent and human visits from server logs. Reports conversion with the bots removed.",
+     "attach": [],
+     "shot": "Logs grouped by user agent",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "6. Pricing Page Agent\n\nKeeps prices, limits and plans in sync across the site, Markdown copies and docs.\n\nGoogle now publishes its Gemini docs to humans and agents from one source.",
+     "attach": [],
+     "shot": "The diff it caught between site and docs",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "5. Comparison Page Agent\n\nUpdates your \"[you] vs [rival]\" pages when a rival changes pricing or ships a feature.",
+     "attach": [],
+     "shot": "The rival change and the proposed edit",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "4. Prompt Tracker\n\nRuns your buyer prompts across engines every week. Flags drops before the quarter ends.",
+     "attach": [],
+     "shot": "Week-over-week mention rate per engine",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "3. Shopper Agent on your site\n\nAnswers buyer questions on your own site.\n\nSalesforce: retailers with shopper agents grew sales 69% faster in Cyber Week. Shoppers who used one spent 54% more per order.",
+     "attach": [],
+     "shot": "Your site agent answering a pricing question",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "2. Research Agent\n\nReads calls, CRM notes and reviews. Tells you what buyers asked this week, in their words.",
+     "attach": [],
+     "shot": "This week's top buyer questions with quotes",
+     "note": "Tweet 12"
+    },
+    {
+     "text": "1. Manager Agent\n\nRoutes the other ten, owns the approval queue, sends one daily brief.\n\nThe only agent you talk to every day.",
+     "attach": [],
+     "shot": "The daily brief",
+     "note": "Tweet 13"
+    },
+    {
+     "text": "Bonus: who can stop each agent (save this before you hire one)",
+     "attach": [
+      "assets/f3/f3-02-agents-2027-bonus.png"
+     ],
+     "note": "Tweet 14"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-03-reading-list",
+   "title": "Most AI search advice is 6 months old by the time it reaches your feed.",
+   "tweets": [
+    {
+     "text": "Most AI search advice is 6 months old by the time it reaches your feed.\n\nThese are the 10 free sources I check every week instead. Primary data, dated, with methods.\n\n🧵👇",
+     "attach": [
+      "assets/f3/f3-03-reading-list-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: read the method before the headline. Sample size, dates, logged in or out, app or API.\n\nHalf the AI search \"studies\" in your feed fall apart right there.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "10. Statcounter AI chatbot share\n\nMonthly market share. October: ChatGPT 51.58%, Gemini 28.86%, Perplexity 15.04%, Claude 2.3%.\n\nUse it to weight your effort per engine.",
+     "attach": [],
+     "shot": "The October chart",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "9. Salesforce newsroom\n\nBest shopping data each season. Cyber Week 2026: AI and agents influenced $77.5B of $352.4B in sales.",
+     "attach": [],
+     "shot": "The Cyber Week release",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "8. Ahrefs blog\n\nThe largest public datasets. Their llms.txt study checked 137K domains and found 97% of the files got zero requests.",
+     "attach": [],
+     "shot": "The llms.txt study chart",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "7. Mintlify blog\n\nWhat agents do inside docs. Agents were 66% of measured docs traffic in July, up from 15.2% at the start of the year.",
+     "attach": [],
+     "shot": "The agents vs humans chart",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "6. Evil Martians chronicles\n\nReal server logs from a real site. ~62,000 agent requests vs 84,000 human pageviews over two months.",
+     "attach": [],
+     "shot": "The agent breakdown table",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "5. RankScope blog\n\nThe best independent study of ads inside ChatGPT. 66 of 100 buying answers carried an ad.",
+     "attach": [],
+     "shot": "The study's headline numbers",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "4. OpenAI Ads customer stories\n\n14 advertiser stories with numbers. Read the small print: dates, spend per test group, who measured it.",
+     "attach": [],
+     "shot": "A story footnote, e.g. Stream's ~$10K per test group",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "3. Espressio's X algorithm breakdown\n\nReads X's open-source ranking code and lists every weight. Updated 23 Nov.",
+     "attach": [],
+     "shot": "The weights table",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "2. Google Search Central + Search Console\n\nSince 1 Dec the AI report shows clicks and CTR for AI Overviews and AI Mode. Open your own.",
+     "attach": [],
+     "shot": "Your Search Console AI report (blur numbers if needed)",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "1. Momentic's AI updates log\n\nEvery model release, search change and AI ads update, dated. If I could keep one page, it's this one.",
+     "attach": [],
+     "shot": "This week's entries",
+     "note": "Tweet 12"
+    },
+    {
+     "text": "Bonus: my 30-minute Monday reading routine",
+     "attach": [
+      "assets/f3/f3-03-reading-list-bonus.png"
+     ],
+     "note": "Tweet 13"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-04-chatgpt-ads-2026",
+   "title": "ChatGPT Ads went from a test to $1B in annualised revenue in under 200 days.",
+   "tweets": [
+    {
+     "text": "ChatGPT Ads went from a test to $1B in annualised revenue in under 200 days.\n\nMost B2B teams still haven't run a single campaign.\n\n🧵: 9 changes from 2026 that decide how you'll buy ads in 2027 👇",
+     "attach": [
+      "assets/f3/f3-04-chatgpt-ads-2026-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: ads only show to people on ChatGPT Free and Go. Plus, Pro, Business and Enterprise users see none.\n\nYour enterprise buyers on paid seats are outside the auction.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "9. Testing started on 9 Feb\n\nUS only, a handful of advertisers. Ten months later it's a self-serve channel in 60+ countries.",
+     "attach": [],
+     "shot": "OpenAI's original announcement",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "8. Self-serve arrived on 5 May\n\nAds Manager beta. No sales rep needed. This is when small B2B teams could start.",
+     "attach": [],
+     "shot": "The Ads Manager sign-up page",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "7. HubSpot and Shopify integrations\n\nSince September conversions flow back without a developer. There's also a plugin to build campaigns by prompting inside ChatGPT.",
+     "attach": [],
+     "shot": "The integrations screen",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "6. Product feeds\n\nUpload a catalogue and ChatGPT builds the ads. Newegg: 3x ROAS over 28 days. Loop Earplugs: 5.1x across five feed campaigns.",
+     "attach": [],
+     "shot": "The feed setup page",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "5. Target CPA and Target CPC (9 Nov)\n\nThey replaced Max Bid and Max CPC. Jotform's move from reach to clicks cut its CPC 4 to 5x.",
+     "attach": [],
+     "shot": "The bidding options in Ads Manager",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "4. 100,000+ advertisers (12 Nov)\n\nThe auction is getting crowded. Early cheap clicks won't last into 2027.",
+     "attach": [],
+     "shot": "OpenAI's announcement",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "3. Reach and frequency (25 Nov)\n\nYou can finally see how many different people saw your ads. Cap frequency on small B2B audiences.",
+     "attach": [],
+     "shot": "The new reporting columns",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "2. Sponsored Agents (testing)\n\nClick an ad, start a conversation with the advertiser's own agent. Live with select US advertisers. This is the 2027 format to watch.",
+     "attach": [],
+     "shot": "OpenAI's Sponsored Agents note",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "1. The ad doesn't put you in the answer\n\nRankScope checked 136 ads. The advertiser was named in the answer for only 29.\n\nBuying the slot and earning the answer are two separate jobs.",
+     "attach": [],
+     "shot": "RankScope's chart",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "Bonus: the 2026 ChatGPT Ads timeline on one page (save it)",
+     "attach": [
+      "assets/f3/f3-04-chatgpt-ads-2026-bonus.png"
+     ],
+     "note": "Tweet 12"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-05-agents-on-your-site",
+   "title": "Salesforce says nearly a third of brand site visits in Cyber Week weren't human.",
+   "tweets": [
+    {
+     "text": "Salesforce says nearly a third of brand site visits in Cyber Week weren't human.\n\nMost dashboards still count them as people.\n\n🧵: 8 signs AI agents are already reading your website, and what to check 👇",
+     "attach": [
+      "assets/f3/f3-05-agents-on-your-site-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: pull 30 days of raw server logs before you buy any tool. Group by user agent.\n\nIt takes an hour and it'll change how you read every other chart.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "8. Docs traffic up, signups flat\n\nMintlify measured agents at 66% of docs traffic in July, up from 15.2% in January. Your \"readers\" may be coding agents.",
+     "attach": [],
+     "shot": "Your docs traffic vs signups chart",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "7. Pricing page spikes with ~0 time on page\n\nOn Google's Gemini API docs, the pricing page alone took 23% of coding-agent fetches.",
+     "attach": [],
+     "shot": "Pricing page sessions with time on page",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "6. Requests asking for Markdown\n\nClaude Code asked for Markdown 88% of the time on Evil Martians' site. Look at the Accept header in your logs.",
+     "attach": [],
+     "shot": "Log lines with Accept: text/markdown",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "5. Named user agents in your logs\n\nChatGPT-User, Claude-User, Perplexity-User. These fetch pages because a person asked a question right then.",
+     "attach": [],
+     "shot": "A filtered log view by user agent",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "4. Fast sessions from home IPs\n\nProfound started tracking Meta Muse, Instinct and Grok Bot on brand sites on 3 Dec. These agents can browse from residential IPs and look human.",
+     "attach": [],
+     "shot": "Sessions hitting pricing, compare, checkout in seconds",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "3. Weekend dips\n\nMintlify saw Claude-User traffic fall ~60% on weekends. Agents follow the workweek of the people using them.",
+     "attach": [],
+     "shot": "Weekday vs weekend agent requests",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "2. Conversion rate falling while orders hold\n\nIf a third of visits are software, your human conversion rate is higher than your dashboard says.",
+     "attach": [],
+     "shot": "Your conversion rate trend vs orders",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "1. Server logs disagree with GA\n\nEvil Martians logged ~62,000 agent requests vs 84,000 human pageviews in two months. Most never showed up in client-side analytics.",
+     "attach": [],
+     "shot": "Server log count vs GA sessions, same period",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "Bonus: the user agents to look for in your logs (save this)",
+     "attach": [
+      "assets/f3/f3-05-agents-on-your-site-bonus.png"
+     ],
+     "note": "Tweet 11"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-06-bot-prompts",
+   "title": "Most Grok Bot setups fail on the first prompt: one bot, ten jobs, no rules.",
+   "tweets": [
+    {
+     "text": "Most Grok Bot setups fail on the first prompt: one bot, ten jobs, no rules.\n\nHere are 10 copy-paste setup prompts for a B2B content team. One bot, one job each.\n\n🧵👇",
+     "attach": [
+      "assets/f3/f3-06-bot-prompts-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: before writing prompts, ask the AI you already use to package your best workflow as a .md file. Then load that into the bot.\n\nEric Siu's trick. You've already taught your AI how you work.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "10. Idea Bank\n\n\"When I text you an idea, file it under one of: data, opinion, case study, how-to. Reply with the tag only.\"",
+     "attach": [],
+     "shot": "The bot confirming a tag",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "9. Rewrite Coach\n\n\"Flag any line in my draft with em dashes, 'not X but Y', or words like delve, robust, seamless. Suggest a plainer line. Don't touch the rest.\"",
+     "attach": [],
+     "shot": "A flagged draft",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "8. Weekly Coach\n\n\"Every Monday at 9am, send replies, follows and profile visits per 100 views for last week vs the week before. Suggest one change. Only one.\"",
+     "attach": [],
+     "shot": "The Monday report",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "7. Post Scorer\n\n\"For each post I publish, check views and replies at 30m, 1h, 2h and 3h. Compare with my last 10. Say 'quote it tomorrow' if it's in my top 2.\"",
+     "attach": [],
+     "shot": "A score reply",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "6. Algo Watcher\n\n\"Every Monday, check github.com/xai-org/x-algorithm for changes to ranking weights. Explain changes in plain words. If nothing changed, say so in one line.\"",
+     "attach": [],
+     "shot": "The weekly check",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "5. Rival Radar\n\n\"Every Friday, list what [competitor handles] posted, launched or priced this week. Max 10 bullets. Link each one.\"",
+     "attach": [],
+     "shot": "The Friday digest",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "4. Prompt Tracker\n\n\"Every Monday run these 40 prompts: [list]. For each, note which brands are named, in what order, and which sources are cited. Flag changes vs last week.\"",
+     "attach": [],
+     "shot": "The tracker table",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "3. Hook Lab\n\n\"Here are my 30 best posts. For each idea I send, write 10 first lines in my voice. Put a number in line one. No questions as hooks.\"",
+     "attach": [],
+     "shot": "10 hooks for one idea",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "2. Morning Briefer\n\n\"Every day at 8am, find 3 posts under 1 hour old from accounts with 5K to 100K followers about [topics]. One line on why each deserves a reply. Never reply for me.\"",
+     "attach": [],
+     "shot": "This morning's brief",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "1. Head of Content\n\n\"You manage these bots: [list]. Keep a rules page and re-read it before every task. Send me one daily brief. Nothing gets posted without my approval.\"",
+     "attach": [],
+     "shot": "The manager's first reply",
+     "note": "Tweet 12"
+    },
+    {
+     "text": "Bonus: a 7-day plan to set the whole team up",
+     "attach": [
+      "assets/f3/f3-06-bot-prompts-bonus.png"
+     ],
+     "note": "Tweet 13"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-07-experiments",
+   "title": "Everyone has an opinion on AI search. Almost nobody runs a test.",
+   "tweets": [
+    {
+     "text": "Everyone has an opinion on AI search. Almost nobody runs a test.\n\n🧵: 7 experiments any B2B team can start before Q1 2027, with the metric for each 👇",
+     "attach": [
+      "assets/f3/f3-07-experiments-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: change one thing per page set and keep a control group of similar pages you don't touch.\n\nOtherwise a model update will take credit for your work, or blame.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "7. Markdown for agents\n\nServe Markdown on 10 key URLs when an agent asks. Google did this for its Gemini docs: ~70% smaller responses, 3x+ fewer tokens.\n\nMetric: agent fetches and errors.",
+     "attach": [],
+     "shot": "Before/after response for one URL",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "6. Definition-first intros\n\nRewrite the first two sentences of 10 top-of-funnel pages as a plain definition. Definitions were a top-two cited format in our 1,000-query study.\n\nMetric: AI Overview citations, Search Console AI clicks.",
+     "attach": [],
+     "shot": "Old intro vs new intro",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "5. Pricing in plain HTML\n\nMove your pricing table out of JavaScript. ChatGPT's fetcher read HTML 99%+ of the time on Evil Martians' site.\n\nMetric: ChatGPT links to your pricing page.",
+     "attach": [],
+     "shot": "View-source of the pricing page",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "4. One comparison page\n\nPublish one \"best [category] for [industry]\" page that's honest about where rivals fit. HubSpot saw +642% citations on this format.\n\nMetric: mention rate on that prompt set.",
+     "attach": [],
+     "shot": "The page and the prompt set",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "3. Reddit answers\n\nAnswer 10 real threads AI already cites for your category, as a named employee. Perplexity cited Reddit 1,051 times in our study.\n\nMetric: Perplexity mentions.",
+     "attach": [],
+     "shot": "One thread with your answer",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "2. ChatGPT Ads holdout\n\nRun use-case campaigns on half your prompts, hold out the other half.\n\nMetric: cost per signup vs paid search, plus lift.",
+     "attach": [],
+     "shot": "Campaign setup with the holdout noted",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "1. Run-to-run baseline\n\nRun 40 prompts 3x each for two weeks before changing anything. RankScope saw the advertiser change in 21 of 30 repeats.\n\nWithout this baseline every other test is noise.",
+     "attach": [],
+     "shot": "The variance chart",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "Bonus: the experiment tracker I use (copy it)",
+     "attach": [
+      "assets/f3/f3-07-experiments-bonus.png"
+     ],
+     "note": "Tweet 10"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-08-12-numbers",
+   "title": "I read every major marketing data drop from the last two weeks.",
+   "tweets": [
+    {
+     "text": "I read every major marketing data drop from the last two weeks.\n\n12 numbers stood out. Most point the same way: your next buyer shows up through an AI.\n\n🧵👇",
+     "attach": [
+      "assets/f3/f3-08-12-numbers-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: several of these are vendor numbers. I've marked the source on each. Read them as direction, not gospel.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "12. 32%\n\nCMOs who feel well equipped by their budget, down from 50%. (Conference Board, 3 Dec. Small sample: 28 CMOs.)",
+     "attach": [],
+     "shot": "The Conference Board chart",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "11. 6%\n\nOrganisations with a full chain of control over their agents. (EY, 3 Dec, 1,754 leaders.)",
+     "attach": [],
+     "shot": "EY's headline chart",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "10. 99%\n\nOrganisations using agents that reported an agent issue or near miss. (EY.)",
+     "attach": [],
+     "shot": "EY's incident stat",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "9. 10.2M\n\nMeta Muse US downloads in its first 40 days. (Sensor Tower, via Profound.)",
+     "attach": [],
+     "shot": "Profound's release",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "8. 28%\n\nMuse conversation turns with commercial intent, vs 17% for ChatGPT, across 83,000 turns. (Profound, vendor.)",
+     "attach": [],
+     "shot": "Profound's comparison chart",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "7. 100,000+\n\nAdvertisers on ChatGPT Ads. (OpenAI, 12 Nov.)",
+     "attach": [],
+     "shot": "OpenAI's announcement",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "6. 66 of 100\n\nChatGPT answers to buying questions that carried an ad. (RankScope, 14 Nov.)",
+     "attach": [],
+     "shot": "RankScope's chart",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "5. 29 of 136\n\nAds whose advertiser was also named in the answer. The rest paid to sit under someone else's recommendation.",
+     "attach": [],
+     "shot": "RankScope's in-answer chart",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "4. +93%\n\nAI referral traffic to retail sites in Cyber Week. (Salesforce.)",
+     "attach": [],
+     "shot": "Salesforce's release",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "3. 69%\n\nFaster sales growth for retailers with shopper agents live. Shoppers using them spent 54% more per order. (Salesforce.)",
+     "attach": [],
+     "shot": "Salesforce's agent stat",
+     "note": "Tweet 12"
+    },
+    {
+     "text": "2. ~1/3\n\nShare of brand site visits that weren't human during Cyber Week. (Salesforce.)",
+     "attach": [],
+     "shot": "Salesforce's traffic stat",
+     "note": "Tweet 13"
+    },
+    {
+     "text": "1. $77.5B\n\nCyber Week sales influenced by AI and agents, about $1 in every $4 of $352.4B. (Salesforce, 3 Dec.)",
+     "attach": [],
+     "shot": "The headline chart",
+     "note": "Tweet 14"
+    },
+    {
+     "text": "Bonus: all 12 numbers on one page (save it)",
+     "attach": [
+      "assets/f3/f3-08-12-numbers-bonus.png"
+     ],
+     "note": "Tweet 15"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-09-x-growth-lessons",
+   "title": "Tony Chan went from 39 to 3,308 followers in 34 days. Miguel went from 67 to 1,000 in 5.",
+   "tweets": [
+    {
+     "text": "Tony Chan went from 39 to 3,308 followers in 34 days. Miguel went from 67 to 1,000 in 5.\n\nI read their posts, their Articles and 24 other Grok Bot growth cases.\n\n🧵: 10 lessons I'm using on my own account 👇",
+     "attach": [
+      "assets/f3/f3-09-x-growth-lessons-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: most of these numbers are self-reported. I checked them against the founders' public posts where I could.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "10. Reach isn't growth\n\nMiguel's GitHub launch post got 663,478 impressions, 36 likes, 6 replies and almost no follows.",
+     "attach": [],
+     "shot": "Miguel's post with its stats",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "9. Bots don't fix a flat account\n\n5 of the 26 cases went flat or missed their goal. More bot posts was never the fix.",
+     "attach": [],
+     "shot": "Your notes or a case summary",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "8. Approve everything\n\n18 of 26 founders approve every post before it goes live.",
+     "attach": [],
+     "shot": "An approval queue",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "7. Quote yourself on day two\n\nTony quoted the Article the next day. That day beat the day Elon reposted Tony: 116,465 vs 72,448 verified impressions.",
+     "attach": [],
+     "shot": "Tony's analytics post",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "6. Fewer posts, more views\n\nTony cut from 11 posts a day to 6. Views per post went from ~750 to ~980.",
+     "attach": [],
+     "shot": "Tony's cadence post",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "5. Share real numbers\n\nMiguel's \"716 new followers in 4 days\" got 126 replies. Tony's \"39 to 1,559 in 18 days\" got 41,502 views.",
+     "attach": [],
+     "shot": "Both posts",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "4. Start with an intro\n\nTony's \"I'm 37 / Solo founder / If you are in tech let's connect\" got 243 replies. 50 to 226 followers overnight.",
+     "attach": [],
+     "shot": "Tony's intro post",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "3. Boost what's already working\n\nMiguel only paid to boost a post after it had ~80 replies. The conversation came first.",
+     "attach": [],
+     "shot": "Miguel's note",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "2. Keep a scoreboard\n\nMiguel's bots refreshed a Google Sheet 3x a day and sent a 21:00 report every night.",
+     "attach": [],
+     "shot": "A sheet like Miguel's",
+     "note": "Tweet 11"
+    },
+    {
+     "text": "1. Replies did the lifting\n\nTony wrote ~57 to 94 replies a day. Miguel wrote 163 to 272, all by hand.",
+     "attach": [],
+     "shot": "Your own reply count for today",
+     "note": "Tweet 12"
+    },
+    {
+     "text": "Bonus: the daily schedule these founders converged on",
+     "attach": [
+      "assets/f3/f3-09-x-growth-lessons-bonus.png"
+     ],
+     "note": "Tweet 13"
+    }
+   ]
+  },
+  {
+   "fmt": "F3",
+   "slug": "f3-10-agent-pages",
+   "title": "On Google's Gemini API docs, 23% of AI coding-agent page fetches went to one page: pricing. Intro pages got under 0.5%.",
+   "tweets": [
+    {
+     "text": "On Google's Gemini API docs, 23% of AI coding-agent page fetches went to one page: pricing. Intro pages got under 0.5%.\n\nAgents don't read your homepage. They go straight to a handful of pages.\n\n🧵: 8 pages to fix before agents become your buyers 👇",
+     "attach": [
+      "assets/f3/f3-10-agent-pages-hero.png"
+     ],
+     "note": "Tweet 1"
+    },
+    {
+     "text": "Tip: view source on each page. If the facts aren't in the HTML, many agents never see them.\n\n(I'm taking this account from ~200 followers to 10K in 60 days, in public. Follow @shiyam_sj for the weekly numbers.)",
+     "attach": [],
+     "note": "Tweet 2"
+    },
+    {
+     "text": "8. Changelog\n\nOne of the five pages that took 39% of coding-agent fetches on Google's Gemini docs. Agents check what changed before they recommend.",
+     "attach": [],
+     "shot": "Your changelog, dated entries visible",
+     "note": "Tweet 3"
+    },
+    {
+     "text": "7. Security and compliance\n\nThe page a procurement agent checks first. SOC 2, GDPR, data location, in plain text.",
+     "attach": [],
+     "shot": "Your security page",
+     "note": "Tweet 4"
+    },
+    {
+     "text": "6. Integrations\n\nEvery integration, with setup time. Agents filter shortlists on it.",
+     "attach": [],
+     "shot": "Your integrations list",
+     "note": "Tweet 5"
+    },
+    {
+     "text": "5. Industry pages\n\nHubSpot built industry pages from its own case studies. 92% got cited and AI visibility rose 49%.",
+     "attach": [],
+     "shot": "One industry page",
+     "note": "Tweet 6"
+    },
+    {
+     "text": "4. Comparison pages\n\nHubSpot's \"best CRM for [industry]\" posts saw +642% citations. Be honest about where rivals fit.",
+     "attach": [],
+     "shot": "One comparison page",
+     "note": "Tweet 7"
+    },
+    {
+     "text": "3. Limits\n\nPlan limits, rate limits, quotas. Another top-five page for agents on Google's docs.",
+     "attach": [],
+     "shot": "Your limits table",
+     "note": "Tweet 8"
+    },
+    {
+     "text": "2. FAQ\n\nOne question per heading, answer in the first sentence. Easy for an agent to lift.",
+     "attach": [],
+     "shot": "Your FAQ",
+     "note": "Tweet 9"
+    },
+    {
+     "text": "1. Pricing\n\n23% of coding-agent fetches on Google's docs. 33.4% of the URLs ChatGPT showed in our study sat on pricing paths.\n\nIf it says \"contact us\" on every tier, an agent just picked someone else.",
+     "attach": [],
+     "shot": "Your pricing page, view-source next to it",
+     "note": "Tweet 10"
+    },
+    {
+     "text": "Bonus: the agent-readiness check for each page",
+     "attach": [
+      "assets/f3/f3-10-agent-pages-bonus.png"
+     ],
+     "note": "Tweet 11"
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-01",
+   "title": "Nobody is going to copy your AI search strategy.",
+   "tweets": [
+    {
+     "text": "Nobody is going to copy your AI search strategy.\n\nThey'd have to survive six months of ChatGPT recommending your competitor first.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-02",
+   "title": "Your next best customer may never visit your website.",
+   "tweets": [
+    {
+     "text": "Your next best customer may never visit your website.\n\nTheir agent will. It reads your pricing page in two seconds and leaves.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-03",
+   "title": "LinkedIn taught me to write for people who already know me.",
+   "tweets": [
+    {
+     "text": "LinkedIn taught me to write for people who already know me.\n\nX is teaching me to write for people who don't.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-04",
+   "title": "Everyone wants AI to replace their marketing team.",
+   "tweets": [
+    {
+     "text": "Everyone wants AI to replace their marketing team.\n\nNobody wants to be the person approving 400 agent drafts a week.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-05",
+   "title": "If your pricing page says \"contact us\" on every plan, an AI agent just shortlisted your competitor.",
+   "tweets": [
+    {
+     "text": "If your pricing page says \"contact us\" on every plan, an AI agent just shortlisted your competitor.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-06",
+   "title": "Nobody cares about your launch post.",
+   "tweets": [
+    {
+     "text": "Nobody cares about your launch post.\n\nThey care about post number 50, when you're still showing up.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-07",
+   "title": "Every company says it's AI-first now.",
+   "tweets": [
+    {
+     "text": "Every company says it's AI-first now.\n\nAsk who can switch the agents off. Most can't answer.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-08",
+   "title": "For ten years we fought for the click.",
+   "tweets": [
+    {
+     "text": "For ten years we fought for the click.\n\nThe next ten are about being named when nobody clicks.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-09",
+   "title": "Hiring your first marketer won't fix distribution.",
+   "tweets": [
+    {
+     "text": "Hiring your first marketer won't fix distribution.\n\nYou posting every day for a year will.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F4",
+   "slug": "f4-10",
+   "title": "Ads are coming to every AI answer.",
+   "tweets": [
+    {
+     "text": "Ads are coming to every AI answer.\n\nThe spot that still matters is the one inside the answer, and you can't buy it.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-01-x-from-zero",
+   "title": "If I had to grow on X from zero today, with no audience anywhere",
+   "tweets": [
+    {
+     "text": "If I had to grow on X from zero today, with no audience anywhere\n\nThis is exactly what I'd do in 2027:\n\n1. Write a 3-line intro and pin it. Who you are, what you're building, who you want to meet. Tony Chan's version got 243 replies and took the account from 50 to 226 followers overnight.\n\n2. Pick one topic you can teach better than 95% of people. In a 63-account study I read, 15 of 17 tutorial breakouts crossed 10K. Teaching one thing beat everything else.\n\n3. Reply before you post. 40 to 60 handwritten replies a day on posts under an hour old, from mid-size accounts in your niche. Every fast grower I studied did this. Miguel wrote 163 to 272 a day.\n\n4. Post 3 to 6 times a day, 2 to 3 hours apart. More than that and you start competing with yourself. Tony cut from 11 to 6 a day and views per post went up.\n\n5. End every post with a real question. In X's ranking code a reply is weighted about 7x a like.\n\n6. Build mutuals on purpose. A reply from someone you both follow is weighted 28x on your original post. Ten real mutuals in your niche beat a thousand random followers.\n\n7. Stay for the first two hours after you post. Small accounts get one fresh post lifted while it's under two hours old and under 200 views.\n\n8. Quote your best post the next day with one new number. Posts drop out of For You after 48 hours.\n\n9. Share your numbers every week, the flat weeks too. People follow a journey.\n\n10. Use bots to track and draft. Never to post, reply or DM. 18 of 26 founders growing with Grok Bot approve every single post.\n\n11. Don't wait for a viral post. Only 15 of the 63 accounts grew off one post. The rest stacked small wins.\n\n12. Give it 60 days before you judge it. The first 30 feel like shouting into a void. That's when everyone else quits.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-02-first-100-customers",
+   "title": "If I had to start a B2B SaaS today with $0 for marketing",
+   "tweets": [
+    {
+     "text": "If I had to start a B2B SaaS today with $0 for marketing\n\nThis is how I'd get the first 100 customers in 2027:\n\n1. Write down the 40 questions buyers ask before they'd pay for a product like mine. From real calls, not keyword tools.\n\n2. Run those 40 questions in ChatGPT, Gemini, Perplexity and Claude. Write down who gets recommended and which pages get cited. That's your competition, and your content plan.\n\n3. Make the pricing page the best page on the site. Plain numbers, limits, what's included. On Google's own docs, the pricing page took 23% of coding-agent fetches.\n\n4. Publish one honest comparison page: \"best [category] for [industry]\". Say where rivals fit better. HubSpot saw citations rise 642% on that format.\n\n5. Answer 10 Reddit threads that AI already cites for your category, as yourself, with your name. Perplexity cited Reddit 1,051 times in our 1,000-query study.\n\n6. Post on X every day as the founder. Show the build, the numbers, the mistakes. Moonshot, a YC startup, found its first 10 customers on X.\n\n7. Close the first 20 customers yourself. Calls, DMs, demos. You'll learn what to put on the pricing page.\n\n8. Ask every customer where they heard about you, with ChatGPT, Gemini, Perplexity and Claude as options. Self-reported answers catch what referrer data misses.\n\n9. Turn every customer into a public page with real numbers. In 2027, Forrester expects two-thirds of providers to lose deals because buyers can't verify their claims.\n\n10. Test ChatGPT Ads only once you know which use case converts. Jotform got its cost per signup about 30% below paid search, but only after 100+ optimisations.\n\n11. Put a human on every deal that asks for one. Forrester expects buyers to double their human interactions to check what the AI told them.\n\n12. Don't hire a marketer until you've done all of the above yourself for 90 days. You can't hand over a playbook you haven't run.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-03-cmo-flat-budget",
+   "title": "If I were a B2B CMO walking into 2027 with a flat budget",
+   "tweets": [
+    {
+     "text": "If I were a B2B CMO walking into 2027 with a flat budget\n\nThis is what I'd do in the first 90 days:\n\n1. Freeze role cuts for one quarter. Forrester expects CMOs to cut up to 25% of roles for AI gains that don't arrive, then cut programs to recover. Prove the savings first.\n\n2. Pull 30 days of server logs. Salesforce saw nearly a third of brand site visits come from software during Cyber Week. I'd want to know my own number before I trust any conversion rate.\n\n3. Move one dashboard tile from \"organic sessions\" to \"times we're named in AI answers\". Track it per engine, on a fixed set of 40 buyer prompts.\n\n4. Open Search Console's AI report. Since 1 December it shows clicks and CTR for AI Overviews and AI Mode. Free, and most teams haven't looked.\n\n5. Fund a small ChatGPT Ads test with a holdout. 5 to 10% of search budget, use-case campaigns only. Judge it on cost per signup, never on CTR.\n\n6. Audit Google Ads for AI Mode placements. Existing campaigns join automatically, with no separate opt-out. Your search terms report will have conversations in it you never wrote ads for.\n\n7. Put every claim in the sales deck on a public page, with a date and a source. Buyers' AI will check.\n\n8. Fund customer proof over awareness. Forrester expects buyers to double human interactions to validate AI recommendations. References and expert demos earn their budget back.\n\n9. Name one owner for AI search. Without one, it lives in five teams and moves nowhere.\n\n10. Let agents read and draft. Gate anything that sends, spends or publishes. EY found only 6% of companies have full control over their agents.\n\n11. Write down who can stop each agent. If I can't answer that in a board meeting, the agent isn't ready.\n\n12. Report one number to the CEO every month: pipeline that touched an AI answer. Everything else is supporting detail.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-04-website-for-agents",
+   "title": "If I had to rebuild a B2B website for AI agents from scratch",
+   "tweets": [
+    {
+     "text": "If I had to rebuild a B2B website for AI agents from scratch\n\nThis is the order I'd do it in:\n\n1. Read 30 days of server logs first. List the top 10 user agents and what they fetched. Coding agents and chat assistants want opposite things.\n\n2. Rebuild the pricing page before anything else. Plain HTML, real numbers, plan limits. Pricing alone was 23% of coding-agent fetches on Google's Gemini docs.\n\n3. Put every fact a buyer compares into text, not images or tabs. ChatGPT's fetcher read HTML on 99%+ of requests on one site that measured it.\n\n4. Serve Markdown on the same URL when an agent asks for it. Google now does this for its docs: about 70% smaller responses, 3x+ fewer tokens.\n\n5. Publish one source for humans and agents. Separate copies drift, and a wrong price served to an agent is worse than no price.\n\n6. Write the five reference pages agents actually read: pricing, limits, integrations, security, changelog. Intro and \"get started\" pages were under 0.5% of agent fetches on Google's docs.\n\n7. Add llms.txt to your docs, then forget about it as an SEO project. Ahrefs found 97% of llms.txt files got zero requests. It helps coding agents in docs, not AI search.\n\n8. Give agents a way to search. On Mintlify's hosted MCP servers, 56.6% of calls were searches.\n\n9. Make checkout and booking work without a human. Gemini can already check out with Google Pay in Tasks. Agents will skip any form that needs a phone call.\n\n10. Split agent traffic from human traffic in every report. Your human conversion rate is better than you think.\n\n11. Track wasted work: 404s, wrong URLs, dead ends. Mintlify points out that better docs get fewer agent requests, not more.\n\n12. Re-check every quarter. GPT-6.2 and Gemini 4 Neon shipped a day apart in November, and each release changes how pages get read.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-05-agency-2027",
+   "title": "I built TripleDart, a B2B marketing agency, before agents could do half the work.",
+   "tweets": [
+    {
+     "text": "I built TripleDart, a B2B marketing agency, before agents could do half the work.\n\nIf I had to start one again today, this is how I'd build it for 2027:\n\n1. Sell outcomes AI can't fake. \"Named in ChatGPT for 40 buyer prompts\" and \"pipeline from AI answers\" over \"4 blogs a month\".\n\n2. Pick one niche and one buyer. Generalist agencies will lose to software. Specialists who know an industry's buyers won't.\n\n3. Run every client on a fixed prompt set from week one. 40 prompts, 4 engines, 3 runs each. It's the only honest baseline.\n\n4. Price on work, not hours. Agents will cut the hours. If you bill by the hour, you'll bill less every quarter.\n\n5. Build an internal team of agents with one job each, and a human reviewer for each one. The reviewers are your real product.\n\n6. Write down who can stop each agent, per client. EY found 99% of companies running agents had an issue or near miss. You don't want yours to be the one in the client's inbox.\n\n7. Hire editors and analysts before writers. Drafts are cheap now. Judgment isn't.\n\n8. Get good at earned coverage: reviews, comparisons, community answers, partner content. Perplexity has no ads and Claude has pledged to stay ad-free, so earning the mention is the only way in.\n\n9. Offer ChatGPT Ads as a service, carefully. 100,000+ advertisers are already in. Most don't know the advertiser was named in the answer for only 29 of 136 ads in one study.\n\n10. Publish your own data every quarter. An agency with original numbers gets cited. One that repackages others' doesn't.\n\n11. Grow the founder's audience as the agency's main channel. It's the cheapest pipeline an agency will ever have.\n\n12. Say no to clients who want rankings reports. That's a 2019 deliverable, and they'll churn when it stops looking good.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-06-90-days-chatgpt",
+   "title": "If I had 90 days to get a B2B brand recommended by ChatGPT",
+   "tweets": [
+    {
+     "text": "If I had 90 days to get a B2B brand recommended by ChatGPT\n\nThis is the plan I'd run:\n\n1. Days 1 to 7: write 40 buyer prompts from sales calls. Run each 3 times in ChatGPT, Gemini, Perplexity and Claude. Save every answer. That's your baseline.\n\n2. Note which vendors get named, not just which pages get cited. In our study, engines agreed on 29 of 31,128 citations, but any two shared 35 to 42% of the vendors they named.\n\n3. Days 8 to 20: fix the pricing page. In our data, 33.4% of the URLs ChatGPT showed sat on pricing or plans paths. Plain HTML, real numbers.\n\n4. Rewrite your product and feature pages around buyer questions. HubSpot added FAQs, question headlines and tables. Citations rose 56%.\n\n5. Days 21 to 45: publish one \"best [category] for [industry]\" page for your top 3 industries. Honest about rivals.\n\n6. Build industry pages from your own case studies. HubSpot did this and 92% of those pages got cited.\n\n7. Days 46 to 75: find the third-party pages AI already cites for your category that don't mention you. Reviews, comparisons, partner blogs. Earn a mention on each.\n\n8. Don't expect ads to do this job. RankScope found the advertiser was named in the answer for only 29 of 136 ChatGPT ads.\n\n9. Days 76 to 90: re-run all 40 prompts, 3 times each. Compare mention rate per engine, not a blended score.\n\n10. Add ChatGPT to \"how did you hear about us\". Merge saw demo requests from AI search rise 7x. You'll want to know your own number.\n\n11. Expect noise. Answers move between runs with nothing changed on your side. Use four-week averages.\n\n12. Keep going after day 90. The models changed twice in November alone. Getting recommended is a habit you keep up.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-07-first-marketer",
+   "title": "If I had to hire my first marketer in 2027",
+   "tweets": [
+    {
+     "text": "If I had to hire my first marketer in 2027\n\nThis is what I'd look for:\n\n1. They've grown something in public. A newsletter, an X account, a community. Anyone can claim distribution. Few can show it.\n\n2. They can read a server log. A third of website visits may be software now. A marketer who only reads GA is reading half the story.\n\n3. They write their own first drafts, then use AI to check them. Not the other way round.\n\n4. They know the difference between being cited and being named. Ask them how they'd measure AI search. If the answer is one blended score, keep looking.\n\n5. They've run a holdout test. Anyone can show a dashboard going up. Few can show what would have happened without the spend.\n\n6. They'll tell you a channel isn't working. ChatGPT Ads, AI Mode, X, whatever. The data is mixed on all of them, and you need someone who'll say so.\n\n7. They can run agents without being run by them. One job per agent, an approval queue, a rules page.\n\n8. They talk to customers every week. The best prompts to track and the best posts to write come from calls, not tools.\n\n9. They understand pricing pages. On Google's own docs it's the page agents read most, and buyers check it first.\n\n10. They're comfortable being the face of the brand. Founder-led content scales further with a second voice.\n\n11. They ship something in week one. A comparison page, a post, a prompt baseline. Speed matters more than polish now.\n\n12. They ask what the CEO reports to the board, and work backwards from it.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-08-junior-marketer",
+   "title": "If I were a junior marketer today, worried about AI taking my job",
+   "tweets": [
+    {
+     "text": "If I were a junior marketer today, worried about AI taking my job\n\nThis is how I'd make myself hard to replace by 2027:\n\n1. Learn to read raw data. Server logs, Search Console exports, CRM fields. AI can summarise data. Someone still has to know which data to pull.\n\n2. Own one prompt set. 40 buyer questions, 4 engines, run every week. Become the person who knows what ChatGPT says about your company.\n\n3. Build in public on one platform. A junior with 5,000 real followers gets interviews a senior with none doesn't.\n\n4. Get good at the work agents can't do yet: interviews, customer calls, partner deals, events.\n\n5. Learn to review agent output fast. The approval queue is a real job now, and most companies don't have anyone good at it.\n\n6. Write with numbers. Every claim with a source and a date. Forrester expects two-thirds of providers to lose deals in 2027 over claims buyers can't verify.\n\n7. Run one experiment a month and write it up. Hypothesis, metric, result. Even the failures.\n\n8. Read primary sources. The study, not the LinkedIn post about the study. Half the numbers in your feed are wrong by the third repost.\n\n9. Learn one tool deeply rather than ten tools a little.\n\n10. Ask to sit in on sales calls. You'll learn what buyers ask AI before they ever talk to you.\n\n11. Don't fight the tools. Use them all day, and keep the judgment for yourself.\n\n12. Be the person who can explain AI search to the CEO in five minutes. That person won't be cut.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-09-chatgpt-ads-5k",
+   "title": "If I had $5,000 to test ChatGPT Ads for a B2B product",
+   "tweets": [
+    {
+     "text": "If I had $5,000 to test ChatGPT Ads for a B2B product\n\nThis is exactly how I'd spend it:\n\n1. Before spending a dollar, run my top 20 buying prompts logged out. Note three things: am I in the answer, is there an ad, whose ad.\n\n2. Skip prompts where ChatGPT already recommends me. RankScope found the advertiser was named in the answer for only 29 of 136 ads. I'd rather pay where I'm missing.\n\n3. Split $5,000 into three campaigns: use case, comparison, brand. Jotform runs a similar split, and its use-case landing pages lifted signups 2.5x.\n\n4. Build one landing page per use case. Never the homepage.\n\n5. Write the ad as the next step in the conversation. Stream's ad was \"Words don't scale. APIs do.\" and more than 70% of its clicks became site sessions.\n\n6. Start on clicks, not reach. Jotform cut its cost per click 4 to 5x moving from reach to click campaigns. Target CPA has been available since 9 November.\n\n7. Spend the first $500 before 31 December. OpenAI gives $500 in credit when you spend $500, so the test is effectively $5,500.\n\n8. Connect HubSpot so signups flow back without a developer.\n\n9. Cap frequency. Reach and frequency reporting arrived on 25 November. Small B2B audiences burn out fast.\n\n10. Change one thing a week: bid, creative, landing page. Jotform made 100+ changes. Week one is never the answer.\n\n11. Hold out a matched set of prompts with no ads. An independent paper found $0.89 revenue per paid ChatGPT visit vs $2.45 for Google paid search. I'd want my own number before I believe either side.\n\n12. Judge on cost per signup against paid search and paid social. If it's not within 30% after six weeks, stop and move the budget to earned coverage.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F5",
+   "slug": "f5-10-one-person-team",
+   "title": "If I had to run B2B marketing as a team of one in 2027",
+   "tweets": [
+    {
+     "text": "If I had to run B2B marketing as a team of one in 2027\n\nThis is the setup I'd build:\n\n1. One manager agent that sends me a single brief every morning. Elon described the same structure on 27 November: specialised bots, one manager bot coordinating them.\n\n2. A research agent that reads sales calls, reviews and support tickets, and tells me what buyers asked this week.\n\n3. A prompt tracker running 40 buyer prompts across ChatGPT, Gemini, Perplexity and Claude every Monday.\n\n4. A drafting agent that turns research into first drafts. I rewrite every one. Readers can tell.\n\n5. A post scorer that checks each post at 30 min, 1h, 2h and 3h against my last 10.\n\n6. An ads agent that proposes bid and creative changes. I approve every change that spends money.\n\n7. A logs agent that splits agent and human traffic, so I know my real conversion rate.\n\n8. One rules page that every agent re-reads before every task. Agents forget. Rules pages don't.\n\n9. Read and draft run free. Send, spend and publish need my approval. That's Eric Siu's split and I haven't found a better one.\n\n10. A written answer to \"who can stop this agent?\" for each one. EY found only 65% of companies can halt an agent immediately.\n\n11. Two hours a day that no agent touches: customer calls, handwritten replies, the posts I write myself.\n\n12. A monthly review where I cut any agent whose output I didn't read. If I'm not reading it, it's not helping.",
+     "attach": []
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-01-hubspot",
+   "title": "HubSpot on winning AI search",
+   "tweets": [
+    {
+     "text": "HubSpot on how they grew qualified leads from AI search by 1,850% (their AEO case study, updated last month)",
+     "attach": [
+      "assets/f6/f6-01-hubspot-1.png",
+      "assets/f6/f6-01-hubspot-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-02-jotform",
+   "title": "Jotform on winning ChatGPT Ads",
+   "tweets": [
+    {
+     "text": "Jotform, a 40M-user company, on how they got ChatGPT Ads signups ~30% cheaper than paid search",
+     "attach": [
+      "assets/f6/f6-02-jotform-1.png",
+      "assets/f6/f6-02-jotform-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-03-merge",
+   "title": "Merge on owning AI search",
+   "tweets": [
+    {
+     "text": "Merge on how they drove a 7x increase in demo requests from AI search, in one of the most crowded markets in SaaS",
+     "attach": [
+      "assets/f6/f6-03-merge-1.png",
+      "assets/f6/f6-03-merge-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-04-mintlify",
+   "title": "Mintlify on docs that agents read",
+   "tweets": [
+    {
+     "text": "Mintlify on what AI agents actually do in your docs (agents were 66% of their docs traffic by July, up from 15% in January)",
+     "attach": [
+      "assets/f6/f6-04-mintlify-1.png",
+      "assets/f6/f6-04-mintlify-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-05-evil-martians",
+   "title": "Evil Martians on which AI reads your site",
+   "tweets": [
+    {
+     "text": "Evil Martians measured two months of AI traffic on their own site: 3 agent reads for every 4 human ones",
+     "attach": [
+      "assets/f6/f6-05-evil-martians-1.png",
+      "assets/f6/f6-05-evil-martians-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-06-tony-chan",
+   "title": "Tony Chan on growing on X from zero",
+   "tweets": [
+    {
+     "text": "Tony Chan, a solo founder, on going from 39 to 3,308 followers on X in 34 days",
+     "attach": [
+      "assets/f6/f6-06-tony-chan-1.png",
+      "assets/f6/f6-06-tony-chan-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-07-miguel",
+   "title": "Miguel Rodriguez on 1,000 followers in 5 days",
+   "tweets": [
+    {
+     "text": "Miguel Rodriguez on going from 67 to 1,000 followers on X in 5 days, with every reply written by hand",
+     "attach": [
+      "assets/f6/f6-07-miguel-1.png",
+      "assets/f6/f6-07-miguel-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-08-duck-says",
+   "title": "duck says on a two-bot content team",
+   "tweets": [
+    {
+     "text": "duck says on getting 800,000 impressions in 2 weeks with a team of just 2 Grok Bots (while still posting everything by hand)",
+     "attach": [
+      "assets/f6/f6-08-duck-says-1.png",
+      "assets/f6/f6-08-duck-says-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-09-eric-siu",
+   "title": "Eric Siu on setting up Grok Bot for a company",
+   "tweets": [
+    {
+     "text": "Eric Siu, founder of Single Grain, on how to set up Grok Bot for a company (the setup most teams skip)",
+     "attach": [
+      "assets/f6/f6-09-eric-siu-1.png",
+      "assets/f6/f6-09-eric-siu-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F6",
+   "slug": "f6-10-slate-citation-lab",
+   "title": "Slate on how AI engines pick sources",
+   "tweets": [
+    {
+     "text": "We sent 1,000 B2B SaaS buying questions to ChatGPT, Perplexity, Claude and Gemini. Here's how each one picks what to cite.",
+     "attach": [
+      "assets/f6/f6-10-slate-citation-lab-1.png",
+      "assets/f6/f6-10-slate-citation-lab-2.png"
+     ]
+    }
+   ]
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-01-google-docs",
+   "title": "Google rebuilt its Gemini API docs for a reader that isn't human.",
+   "tweets": [
+    {
+     "text": "Google rebuilt its Gemini API docs for a reader that isn't human.\n\nmore than half of all requests to its docs now come from AI agents, CLIs and automated tools, not browsers.\n\nhere's what they changed, and what it means for your website in 2027:\n\n/1 They looked at what agents actually read\n\n-> over one week, 39% of coding-agent page fetches went to just five pages: pricing, models, rate limits, changelog and deprecations.\n\n-> pricing alone was 23%.\n\n-> intro pages, Get Started and quickstarts? under 0.5%.\n\nagents skip your tutorials and go straight to the facts.\n\n/2 They built one pipeline for humans and agents\n\n-> before, Markdown for agents lived in a separate pipeline that drifted from the website.\n\n-> now one publish updates the website, every Markdown URL, llms.txt, llms-full.txt and Google's internal knowledge API at once.\n\n-> when Gemini 4 Neon launched, a single publish updated all of it.\n\n/3 They stopped waiting for agents to ask for Markdown\n\n-> ~97% of agent CLI fetches and two-thirds of curl requests hit normal URLs, without .md.\n\n-> so the server now returns Markdown automatically to agents, CLIs and code libraries.\n\n-> browsers and Googlebot still get the full HTML page. same URL.\n\n/4 They signposted everything\n\n-> every Markdown page starts with a short header pointing to llms.txt, the MCP server and the agent setup guide.\n\n-> every HTML page has link tags in the head pointing to its .md version.\n\n/5 The results from week one\n\n-> 57% of all docs responses went out as Markdown or llms.txt.\n\n-> average response size dropped ~70%, more than 3x fewer tokens per page.\n\n/6 They let agents search, not just fetch\n\n-> a Gemini Docs MCP server gives agents live search and page reads.\n\n-> official skills stop models from writing code from stale training data.\n\nthis is the part most companies will miss in 2027.\n\nyour pricing page, limits and changelog are now read more by software than by people. if those pages are slow, scripted or out of date, the agent picks whoever's pages it can read.\n\nGoogle's own advice: start treating your documentation like an API.\n\nif you want the checklist to make your site readable by AI agents,\n\nreply \"AGENT\"",
+     "attach": [
+      "assets/f7/f7-01-google-docs.jpg"
+     ]
+    }
+   ],
+   "source": "https://aistudio.google.com/learn/rebuilding-the-gemini-api-docs-for-agents",
+   "keyword": "AGENT",
+   "cta_asset": "F1-04 agent-readiness doc",
+   "cta_open": "I put the full agent-readiness checklist in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-02-stream",
+   "title": "Stream, the API company behind chat and video in 4,000+ apps, tested ChatGPT Ads against its other paid channels.",
+   "tweets": [
+    {
+     "text": "Stream, the API company behind chat and video in 4,000+ apps, tested ChatGPT Ads against its other paid channels.\n\nmore than 70% of its ChatGPT Ads clicks became real website sessions.\n\non the other channels in the test? below 10%.\n\nhere's how they did it:\n\n/1 They noticed developers stopped searching like before\n\n-> developers bring working briefs to AI assistants: \"how do I add chat to my app\", \"how do I build a video calling proof of concept\".\n\n-> those prompts read nothing like keywords.\n\n-> so audience targeting based on job titles and interests was losing its edge.\n\n/2 They ran the same campaign on every channel\n\n-> one goal across platforms: help developers get started fast.\n\n-> same concept everywhere, adapted per channel.\n\n-> that made the comparison fair: ~$10,000 of media per test group, 5 June to 5 August.\n\n/3 They wrote the ChatGPT version as the next step\n\n-> copy built around the questions developers already ask, like adding chat or video calling to an app.\n\n-> the ad: \"Words don't scale. APIs do. Chat, video, feeds & moderation trusted by 4,000+ apps. Start free.\"\n\n-> in their words: \"We wanted the message to feel like a natural next step: start building.\"\n\n/4 They measured past the click\n\n-> did the click become a session? did the visitor take a next step? did it become pipeline?\n\n-> most teams stop at CTR. Stream didn't.\n\n/5 The results\n\n-> 70%+ of clicks became sessions vs below 10% on other channels.\n\n-> roughly 2x return on ad spend.\n\n-> ChatGPT Ads was the only channel in the test with a solid return.\n\nand this last point matters for 2027.\n\npeople in ChatGPT are mid-task. they're not browsing, they're building. an ad that offers the next step gets treated like part of the answer.\n\nan ad that shouts a slogan gets ignored.\n\none caveat: this is OpenAI's own customer story, with Stream's internal data. run your own holdout before you move budget.\n\nif you want the full ChatGPT Ads playbook for 2027,\n\nreply \"ADS\"",
+     "attach": [
+      "assets/f7/f7-02-stream.jpg"
+     ]
+    }
+   ],
+   "source": "https://ads.openai.com/customers/stream",
+   "keyword": "ADS",
+   "cta_asset": "F1-01 ChatGPT Ads doc",
+   "cta_open": "Full ChatGPT Ads playbook in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-03-openai-1b",
+   "title": "OpenAI built a $1B ad business inside ChatGPT in under 200 days.",
+   "tweets": [
+    {
+     "text": "OpenAI built a $1B ad business inside ChatGPT in under 200 days.\n\nit started testing ads on 9 February. by October it hit a $1B annualised run rate. by 12 November it had 100,000+ advertisers.\n\nmost B2B teams still haven't run a single campaign.\n\nhere's how it happened, and what changes in 2027:\n\n/1 They went from test to self-serve in three months\n\n-> 9 Feb: ads testing starts in the US.\n\n-> 5 May: self-serve Ads Manager beta. no sales rep needed.\n\n-> 23 Sep: 60+ countries.\n\n/2 They made it easy to plug in\n\n-> HubSpot and Shopify integrations in September, so conversions flow back without a developer.\n\n-> a plugin to build and review campaigns by prompting inside ChatGPT.\n\n-> agencies like dentsu, Omnicom, Publicis and WPP now sell it.\n\n/3 They added product feeds\n\n-> upload a catalogue with names, prices, images and availability. ChatGPT builds the ads.\n\n-> Newegg: 3x return on ad spend over 28 days, 7x during a two-week sale.\n\n-> Loop Earplugs: 5.1x across five feed campaigns.\n\n/4 They rebuilt bidding in November\n\n-> 9 Nov: Target CPA and Target CPC replaced Max Bid.\n\n-> 25 Nov: reach and frequency reporting.\n\n-> OpenAI's site now has 14 advertiser stories and a holiday playbook.\n\n/5 They're testing the next format\n\n-> Sponsored Agents: click an ad and start a conversation with the advertiser's own agent.\n\n-> live with select US advertisers today.\n\n/6 The catch\n\n-> ads only show on ChatGPT Free and Go. Plus, Pro, Business and Enterprise users see none.\n\n-> an independent paper found $0.89 revenue per paid ChatGPT visit vs $2.45 for Google paid search.\n\n-> RankScope found the advertiser was named in the answer for only 29 of 136 ads.\n\nmy read for 2027:\n\nChatGPT Ads will be a real line in SMB and self-serve budgets. enterprise buyers on paid seats sit outside the auction, so for them you still win inside the answer or not at all.\n\nand cheap early clicks won't last. 100,000 advertisers in, the auction is filling up.\n\nif you want my 2027 budget split across search, ChatGPT Ads and AI search,\n\nreply \"2027\"",
+     "attach": [
+      "assets/f7/f7-03-openai-1b.jpg"
+     ]
+    }
+   ],
+   "source": "https://news.sulat.com/2026/12/04/chatgpt-ads-site/",
+   "keyword": "2027",
+   "cta_asset": "F1-10 2027 budget doc",
+   "cta_open": "My 2027 budget split is in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-04-meta-muse",
+   "title": "Meta's new personal agent, Muse, hit 10.2 million US downloads in its first 40 days.",
+   "tweets": [
+    {
+     "text": "Meta's new personal agent, Muse, hit 10.2 million US downloads in its first 40 days.\n\nand people use it to shop far more than they use ChatGPT to shop.\n\n28% of Muse conversation turns have commercial intent. for ChatGPT it's 17%.\n\nhere's what's happening, and why your website needs to get ready:\n\n/1 Personal agents went mainstream this quarter\n\n-> Muse: 10.2M US downloads in 40 days (Sensor Tower).\n\n-> Instinct reportedly passed $1B in annualised transaction volume, about half of it travel.\n\n-> Salesforce: 31% of Cyber Week shoppers tried a personal agent like Muse or OpenAI Dots.\n\n/2 These agents shop on your site, not just in chat\n\n-> they research, compare and evaluate products on brand websites, on someone's behalf.\n\n-> they can browse from residential IP addresses.\n\n-> to your analytics, many of them look like a normal visitor.\n\n/3 Profound launched a way to see them\n\n-> on 3 Dec, Profound launched tracking for Muse, Instinct and Grok Bot on brand sites.\n\n-> in tests on its own site it reported 97.7% to 100% detection, with zero false positives.\n\n-> the research behind it: 83,000+ conversation turns.\n\n/4 The intent gap is the real story\n\n-> 28% vs 17% commercial intent means people open Muse to get something done.\n\n-> that's a buyer showing up with a shortlist and a card.\n\n-> an agent visit is much closer to a buyer than a browser.\n\n/5 What changes for brands\n\n-> your site now has two customers: the person and the agent acting for them.\n\n-> the agent wants prices, stock, delivery and returns it can read in one pass.\n\n-> if it can't find them, it moves to the next brand on its list.\n\nmy read:\n\n2027 is the year \"B2A\" stops being a slide in a strategy deck. personal agents already shop, and most brands can't even tell them apart from humans.\n\nstart with three things: plain-text pricing, readable policies, and splitting agent traffic from human traffic in your reports.\n\ncaveat: these are vendor numbers from a launch announcement. directionally right, worth checking against your own logs.\n\nif you want the B2A checklist I use with B2B teams,\n\nreply \"B2A\"",
+     "attach": [
+      "assets/f7/f7-04-meta-muse.jpg"
+     ]
+    }
+   ],
+   "source": "https://menafn.com/1112061515/Profound-Unveils-Personal-Agent-Experience-To-Track-AI-Shoppers-As-Business-To-Agent-Commerce-Takes-Off",
+   "keyword": "B2A",
+   "cta_asset": "F1-05 B2A checklist doc",
+   "cta_open": "The B2A checklist is in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-05-salesforce-cyber-week",
+   "title": "Salesforce just published Cyber Week data from 1.5 billion shoppers.",
+   "tweets": [
+    {
+     "text": "Salesforce just published Cyber Week data from 1.5 billion shoppers.\n\nnearly a third of all brand website visits weren't human.\n\nand retailers that put their own AI agent on their site grew sales 69% faster than the ones that didn't.\n\nhere's what the winners did:\n\n/1 They knew shoppers would start in AI\n\n-> 1 in 5 shoppers started their Cyber Week shopping inside an AI tool.\n\n-> 31% tried a personal agent like Meta Muse or OpenAI Dots.\n\n-> AI referral traffic to brand sites rose 93%.\n\n/2 They made their catalogues readable by agents\n\n-> retailers made catalogues discoverable and shoppable inside AI tools.\n\n-> because a third of visitors were software, a page only a human could read lost a third of its audience.\n\n/3 They put their own agent on the site\n\n-> 1 in 3 retailers had AI shopper agents live.\n\n-> SharkNinja, L'Oreal, Crocs, Hibbett Sports and Kogan among them.\n\n-> agents answered product questions, compared options and helped with orders.\n\n/4 The agents paid for themselves\n\n-> brands with shopper agents grew sales 69% faster.\n\n-> shoppers who talked to a brand's agent spent 54% more per order and bought 3% more merchandise.\n\n/5 The total\n\n-> $352.4B in global online sales, up 4.7%.\n\n-> AI and agents influenced $77.5B of it, about $1 in every $4.\n\nthis matters for B2B too.\n\nmy read: B2B buying follows consumer habits, just slower. Forrester already expects AI agents to influence 75% of B2B purchase decisions in 2027.\n\nso the question for every B2B site going into next year:\n\n-> do you know what share of your visitors are software?\n\n-> is your conversion rate calculated with them in it?\n\n-> can an agent read your pricing, limits and integrations without a login?\n\ncaveat: this is Salesforce data from its own platform, and Salesforce sells shopper agents. the direction matches every other source I've read this month.\n\nif you want the list of AI user agents to look for in your server logs,\n\nreply \"LOGS\"",
+     "attach": [
+      "assets/f7/f7-05-salesforce-cyber-week.jpg"
+     ]
+    }
+   ],
+   "source": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+   "keyword": "LOGS",
+   "cta_asset": "F3-05 bonus: AI user agents list",
+   "cta_open": "The list of AI user agents to look for is in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-06-rankscope",
+   "title": "RankScope asked ChatGPT 100 buying questions on 14 November.",
+   "tweets": [
+    {
+     "text": "RankScope asked ChatGPT 100 buying questions on 14 November.\n\n66 of the answers carried an ad.\n\nbut in 107 of 136 ads, the answer above never mentioned the advertiser. they were paying to sit under someone else's recommendation.\n\nhere's what the study found:\n\n/1 Ads are already everywhere in buying questions\n\n-> 66 of the first 100 \"best X for Y\" answers had an ad under them.\n\n-> 53 different advertisers across 66 ads in round one.\n\n-> finance and health weren't ad-free: 9 of 10 finance questions and 6 of 10 health questions had an ad.\n\n/2 Most advertisers aren't in the answer\n\n-> across 136 ads, ChatGPT named the advertiser in its own answer 29 times.\n\n-> Clover ran under an answer recommending Square, Zoho and Lightspeed.\n\n-> the advertiser was the answer's first pick only 3 times.\n\n/3 B2B software is the exception\n\n-> in B2B software, the advertiser was in the answer for 10 of 19 ads.\n\n-> Bill.com, Bitwarden, Pipedrive and QuickBooks bought the slot under answers that already named them.\n\n-> category leaders are defending, not discovering.\n\n/4 A quarter of ads come from middlemen\n\n-> 37 of 136 ads were from publishers, comparison sites, directories, lead-gen and booking sites.\n\n-> Forbes and Expedia ran 9 each.\n\n/5 Ads move within the hour\n\n-> they asked 40 questions three times in one afternoon.\n\n-> 21 always had an ad, 13 sometimes, 6 never.\n\n-> where an ad showed at least twice, the advertiser changed in 21 of 30.\n\n-> B2B software went from 5 of 10 with ads to 14 of 14 an hour later.\n\nwhat this means for 2027:\n\n-> buying the ad and earning the answer are two separate jobs. you probably need both.\n\n-> if you're already the answer, the ad may buy a click you'd get anyway. test it.\n\n-> if a comparison site keeps winning your queries, getting listed there may be cheaper than outbidding it.\n\n-> never trust one run. track every prompt three times.\n\ncaveat from the authors: one afternoon, one US location, logged out. all 192 answers are in a free CSV.\n\nif you want the 40 buyer prompts I'd track for any B2B company,\n\nreply \"PROMPTS\"",
+     "attach": [
+      "assets/f7/f7-06-rankscope.jpg"
+     ]
+    }
+   ],
+   "source": "https://rankscope.ai/blog/chatgpt-ads-study",
+   "keyword": "PROMPTS",
+   "cta_asset": "F2-02 40 buyer prompts swipe",
+   "cta_open": "The 40 prompts are in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-07-loop-earplugs",
+   "title": "Loop Earplugs launched its first ChatGPT Ads campaign in June.",
+   "tweets": [
+    {
+     "text": "Loop Earplugs launched its first ChatGPT Ads campaign in June.\n\nfive product-feed campaigns are now running at a 5.1x return on ad spend, with 3.7% of clicks converting.\n\nhere's how they set it up:\n\n/1 They let ChatGPT build the ads from a feed\n\n-> instead of writing every ad, they uploaded a product catalogue: names, prices, images, availability.\n\n-> ChatGPT builds ads for the products they pick.\n\n-> Newegg uses the same setup: 3x ROAS over 28 days, 7x during a two-week sale.\n\n/2 They aimed at concrete uses, not broad intent\n\n-> a campaign for a specific job, like festival earplugs, returned more than one aimed at broad intent.\n\n-> people in ChatGPT describe a situation, not a keyword.\n\n-> \"earplugs for a festival next weekend\" is a buyer. \"earplugs\" is a browser.\n\n/3 They kept a non-feed campaign as a comparison\n\n-> a concerts and music campaign in the EU, without a feed, ran at 1.8x.\n\n-> the feed campaigns ran at 5.1x.\n\n/4 They watched conversion, not just clicks\n\n-> 3.7% post-click conversion rate across the feed campaigns.\n\n-> for a consumer product bought on the spot, that's the number that pays for the channel.\n\n/5 What it says about 2027\n\n-> product feeds are how both big retail wins on ChatGPT happened.\n\n-> OpenAI is now testing Sponsored Agents, where a click starts a conversation with the brand's own agent.\n\n-> the brands with clean feeds today will be ready for that.\n\nfor B2B, the takeaway is the same with different nouns.\n\nyour \"feed\" is one landing page per use case, with price and limits on the page. Jotform did exactly that and lifted signups 2.5x.\n\ncaveat: these are advertiser stories published by OpenAI. strong signal, small sample, run a holdout.\n\nif you want 30 ChatGPT Ads headline templates written as the next step in the chat,\n\nreply \"COPY\"",
+     "attach": [
+      "assets/f7/f7-07-loop-earplugs.jpg"
+     ]
+    }
+   ],
+   "source": "https://news.sulat.com/2026/12/04/chatgpt-ads-site/",
+   "keyword": "COPY",
+   "cta_asset": "F2-07 30 ChatGPT ad templates swipe",
+   "cta_open": "The 30 ad templates are in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-08-moonshot",
+   "title": "Moonshot, a YC S26 startup, says its marketing runs on Grok Bot.",
+   "tweets": [
+    {
+     "text": "Moonshot, a YC S26 startup, says its marketing runs on Grok Bot.\n\n1.4M views on its launch video in 72 hours. $70K on Kickstarter in 7 days.\n\nand its first 10 customers came from X.\n\nhere's what they shared about the setup:\n\n/1 They ran three accounts, not one\n\n-> three Ultra accounts, rotated all week.\n\n-> one company, several bots working in parallel.\n\n/2 They used bots to launch, not to post randomly\n\n-> the launch video hit 1.4M views in 72 hours.\n\n-> the launch was the moment everything else pointed at.\n\n/3 They turned attention into a waitlist\n\n-> the bots helped handle a 1,000+ person Kickstarter waitlist.\n\n-> Kickstarter crossed $70K in 7 days.\n\n/4 They scaled ad creative\n\n-> 800+ Meta ads created and run with the bots' help.\n\n-> volume testing that a small team couldn't do by hand.\n\n/5 They found customers in public\n\n-> the first 10 customers came from X.\n\n-> not from ads. from posting and talking to people.\n\nmy read:\n\nthis lines up with what Elon posted on 27 Nov: bots with specialised roles, like a human company, with a manager bot on top.\n\nbut notice what's missing from the list. there's no \"the bots replied to people for us\". the first 10 customers came from conversations.\n\nin my review of 26 founders growing with Grok Bot, 18 approve every post and 15 make handwritten replies the core of the plan.\n\nbots handle the volume work: ad variants, waitlists, tracking, research. the founder handles the relationships.\n\nthat's the setup I'd copy in 2027.\n\ncaveat: this is one founder's short public summary. the numbers are self-reported.\n\nif you want the 30 Grok Bot jobs I'd give a B2B content team (and the 5 I never would),\n\nreply \"BOTS\"",
+     "attach": [
+      "assets/f7/f7-08-moonshot.jpg"
+     ]
+    }
+   ],
+   "source": "https://x.com/kidpakerot/status/2126451146709729301",
+   "keyword": "BOTS",
+   "cta_asset": "F2-04 30 Grok Bot jobs swipe",
+   "cta_open": "The 30 bot jobs are in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-09-search-console",
+   "title": "Google just started showing how many clicks your site gets from AI Overviews and AI Mode.",
+   "tweets": [
+    {
+     "text": "Google just started showing how many clicks your site gets from AI Overviews and AI Mode.\n\nfor two years we've guessed. since 1 December it's in Search Console, worldwide.\n\nhere's what's in the new report, what's missing, and what to do with it:\n\n/1 Clicks and CTR, next to impressions\n\n-> the AI reports used to show how often your links appeared in AI answers.\n\n-> clicks from those links were buried inside the normal Search totals.\n\n-> now you get clicks, impressions and click-through rate for AI answers on their own.\n\n/2 Query groups are coming next\n\n-> in the weeks after 1 Dec, Google is rolling out query groups.\n\n-> they show the topics people asked about when your site showed up in an AI answer.\n\n-> groups with 100+ impressions also show impression share, in broad ranges.\n\n/3 It covers more than your website\n\n-> you can see AI search performance for verified accounts on YouTube, Instagram, TikTok and X.\n\n-> one dashboard brings a brand's sites and accounts together.\n\n/4 Google's own claim\n\n-> nearly a third of AI search clicks go to sites the user hadn't visited through Search in the previous year.\n\n-> treat that as Google's number, not yours. check your own.\n\n/5 What's still missing\n\n-> AI Overviews and AI Mode are grouped together, not split.\n\n-> no prompt-level data. query groups are topics, not the exact questions.\n\n-> nothing about ChatGPT, Gemini app, Perplexity or Claude. Google only shows Google.\n\nwhat I'd do this week:\n\n-> pull AI clicks and CTR by page. find the pages that get shown a lot and clicked rarely.\n\n-> rewrite their first two sentences as a plain answer to the question.\n\n-> put AI clicks next to blue-link clicks in your monthly report, as two lines.\n\n-> when query groups land, use them as your content map.\n\nin 2027 this becomes the baseline every SEO report starts with. better to have three months of history by the time your CEO asks.\n\nif you want the 25 metrics I'd report in 2027 (and the 10 I'd retire),\n\nreply \"METRICS\"",
+     "attach": [
+      "assets/f7/f7-09-search-console.jpg"
+     ]
+    }
+   ],
+   "source": "https://winbuzzer.com/2026/12/03/google-lets-publishers-track-clicks-from-ai-search-xcxwbn/",
+   "keyword": "METRICS",
+   "cta_asset": "F2-09 2027 metrics swipe",
+   "cta_open": "The metrics I'd report in 2027 are in the reply below."
+  },
+  {
+   "fmt": "F7",
+   "slug": "f7-10-x-algorithm",
+   "title": "X put the code that ranks your For You feed on GitHub.",
+   "tweets": [
+    {
+     "text": "X put the code that ranks your For You feed on GitHub.\n\nmost people are reading it wrong.\n\nmost guides still quote Twitter's 2023 weights (reply 13.5, report -369). those come from an older system. the current weights are different, and they don't mean what most people think.\n\nhere's what the current code actually says:\n\n/1 Your post gets a score from about 20 predicted actions\n\n-> a model predicts how likely each viewer is to like, reply, repost, quote, share, follow, mute or report.\n\n-> each prediction is multiplied by a weight and added up.\n\n-> that sum decides if, and where, your post shows in their feed.\n\n/2 The weights, relative to a like (0.708)\n\n-> reply, quote, DM share: ~7.1x.\n\n-> follow: 5.6x. repost: only 1.4x.\n\n-> a reply on an original post from someone you both follow: 28x.\n\n-> copying the link: 28x.\n\n/3 The weights apply to predictions, not counts\n\n-> X's own code comment says reading \"one report cancels 468 likes\" is wrong, \"because the weights apply to the predicted probabilities rather than raw counts\".\n\n-> a mutual's reply isn't worth 28 likes. it's weighted high because it's rare.\n\n-> so you can't game it with volume. you have to make the rare action likely.\n\n/4 Negatives weigh much more\n\n-> report: -330x. mute: -83x. \"not interested\": -75x. block: -44x.\n\n-> bookmarks have no weight at all.\n\n/5 Time and reach limits\n\n-> posts older than 48 hours are dropped before scoring.\n\n-> posts from accounts the viewer doesn't follow are multiplied by 0.75.\n\n-> accounts with 50K followers or fewer can get one fresh post lifted to ~16th place while it's under 2 hours old and under 200 views.\n\n/6 The weights change, in public\n\n-> X set copy-link to 0 on 13 Nov and put it back to 20 on 18 Nov.\n\n-> a \"Grok analyze\" action was added on 4 Nov, at weight 0.\n\nwhat I'm doing with this going into 2027:\n\n-> every post ends with a question I actually want answered.\n\n-> I build mutuals in my niche on purpose.\n\n-> I write things people paste into Slack: data, checklists, frameworks.\n\n-> I stay for the first two hours after posting.\n\n-> I re-check the repo every Monday.\n\nif you want my full \"how to win on X in 2027\" doc, built from the code,\n\nreply \"X\"",
+     "attach": [
+      "assets/f7/f7-10-x-algorithm.jpg"
+     ]
+    }
+   ],
+   "source": "https://espressio.ai/blog/x-algorithm/",
+   "keyword": "X",
+   "cta_asset": "F1-03 How to win on X doc",
+   "cta_open": "The full X playbook doc is in the reply below."
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-07",
+   "day": "Mon 7 Dec",
+   "slots": [
+    "f7-05-salesforce-cyber-week",
+    "f1-03-x-2027",
+    "f4-03"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue 8 Dec",
+   "slots": [
+    "f3-01-bot-team",
+    "f6-06-tony-chan",
+    "f2-06-before-dec-31"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed 9 Dec",
+   "slots": [
+    "f7-09-search-console",
+    "f5-01-x-from-zero",
+    "f4-01"
+   ],
+   "note": "Your weekly Article goes out"
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu 10 Dec",
+   "slots": [
+    "f3-08-12-numbers",
+    "f1-01-chatgpt-ads",
+    "f2-01-b2b-hooks"
+   ],
+   "note": "Quote yesterday's Article"
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri 11 Dec",
+   "slots": [
+    "f7-03-openai-1b",
+    "f6-01-hubspot",
+    "f4-02"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat 12 Dec",
+   "slots": [
+    "f1-10-2027-budget",
+    "f5-03-cmo-flat-budget",
+    "f2-03-reply-openers"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-13",
+   "day": "Sun 13 Dec",
+   "slots": [
+    "f3-05-agents-on-your-site",
+    "f6-09-eric-siu",
+    "f4-06"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon 14 Dec",
+   "slots": [
+    "f7-08-moonshot",
+    "f1-02-google-ai-mode",
+    "f5-02-first-100-customers"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-15",
+   "day": "Tue 15 Dec",
+   "slots": [
+    "f3-04-chatgpt-ads-2026",
+    "f2-04-grok-bot-jobs",
+    "f4-04"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-16",
+   "day": "Wed 16 Dec",
+   "slots": [
+    "f7-01-google-docs",
+    "f6-04-mintlify",
+    "f5-06-90-days-chatgpt"
+   ],
+   "note": "Your weekly Article goes out"
+  },
+  {
+   "date": "2026-12-17",
+   "day": "Thu 17 Dec",
+   "slots": [
+    "f3-09-x-growth-lessons",
+    "f1-04-agent-readable-site",
+    "f4-09"
+   ],
+   "note": "Quote yesterday's Article"
+  },
+  {
+   "date": "2026-12-18",
+   "day": "Fri 18 Dec",
+   "slots": [
+    "f6-02-jotform",
+    "f2-02-buyer-prompts",
+    "f5-09-chatgpt-ads-5k"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-19",
+   "day": "Sat 19 Dec",
+   "slots": [
+    "f7-02-stream",
+    "f1-08-measure-ai-search",
+    "f4-05"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun 20 Dec",
+   "slots": [
+    "f3-06-bot-prompts",
+    "f6-07-miguel",
+    "f2-07-chatgpt-ad-copy"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-21",
+   "day": "Mon 21 Dec",
+   "slots": [
+    "f7-04-meta-muse",
+    "f5-04-website-for-agents",
+    "f4-07"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-22",
+   "day": "Tue 22 Dec",
+   "slots": [
+    "f3-02-agents-2027",
+    "f1-05-sell-to-agents",
+    "f2-05-page-templates"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-23",
+   "day": "Wed 23 Dec",
+   "slots": [
+    "f7-06-rankscope",
+    "f6-05-evil-martians",
+    "f4-08"
+   ],
+   "note": "Your weekly Article goes out"
+  },
+  {
+   "date": "2026-12-24",
+   "day": "Thu 24 Dec",
+   "slots": [
+    "f1-06-b2b-deals-2027",
+    "f5-07-first-marketer"
+   ],
+   "note": "Quote yesterday's Article"
+  },
+  {
+   "date": "2026-12-26",
+   "day": "Sat 26 Dec",
+   "slots": [
+    "f3-07-experiments",
+    "f6-08-duck-says"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-27",
+   "day": "Sun 27 Dec",
+   "slots": [
+    "f7-07-loop-earplugs",
+    "f1-07-every-engine",
+    "f2-08-ai-visibility-tool-questions"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-28",
+   "day": "Mon 28 Dec",
+   "slots": [
+    "f3-03-reading-list",
+    "f5-08-junior-marketer",
+    "f4-10"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-29",
+   "day": "Tue 29 Dec",
+   "slots": [
+    "f7-10-x-algorithm",
+    "f6-03-merge",
+    "f2-09-2027-metrics"
+   ],
+   "note": ""
+  },
+  {
+   "date": "2026-12-30",
+   "day": "Wed 30 Dec",
+   "slots": [
+    "f3-10-agent-pages",
+    "f1-09-agent-team",
+    "f5-05-agency-2027"
+   ],
+   "note": "Your weekly Article goes out"
+  },
+  {
+   "date": "2026-12-31",
+   "day": "Thu 31 Dec",
+   "slots": [
+    "f6-10-slate-citation-lab",
+    "f2-10-linkedin-to-x",
+    "f5-10-one-person-team"
+   ],
+   "note": "Quote yesterday's Article"
+  }
+ ]
+}

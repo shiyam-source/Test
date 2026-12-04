@@ -1,0 +1,4 @@
+Source: LinkedIn Engineering, "Profile Relevance: Boosting Feed Relevance with LLMs at LinkedIn" (Nov 9, 2026)
+https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin
+
+Numbers from the write-up, for the winning version (Geo + Engagement) vs. their supervised MemberEBR source: hide rate -18.8%, viral rate +0.94%, feed updates viewed +0.54%. For members with little activity history: viral engagement +17.7%, daily active users +1.8%.

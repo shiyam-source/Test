@@ -1,0 +1,39 @@
+X THREAD (attach slide-01..04 to tweets 1-4, one image each; or all four on tweet 1 as a single post)
+
+--- 1/5 (263/280) ---
+LinkedIn now uses an LLM to decide which strangers see your posts.
+
+It boils every profile down to 10 topics, matches posts to them, then waits for 1 reaction from outside your network before recommending you.
+
+What it reads, and what to write (and stop writing):
+
+--- 2/5 (199/280) ---
+What it reads from profiles: headline, About, skills, work history, education, country. Not your name or gender.
+
+From posts: text, titles, transcripts, the author's country.
+
+Close together = match.
+
+--- 3/5 (196/280) ---
+The catch, in LinkedIn's words: "semantic relevance alone does not create a great Feed experience."
+
+A match needs one like, comment or share from a non-connection first.
+
+Hide rate dropped 18.8%.
+
+--- 4/5 (220/280) ---
+So:
+
+Do: name your reader (role, industry, market). One topic per post. A first line for strangers. Say the topic out loud in videos.
+
+Don't: write for everyone. "Grateful for the journey." Inside jokes. Engagement bait.
+
+--- 5/5 (94/280) ---
+Source: LinkedIn Engineering's "Profile Relevance" write-up (Nov 2026)
+https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin
+
+ALT TEXT
+slide-01: Slate infographic: LinkedIn now uses an LLM to pick which strangers see your posts. Flow: you post, an LLM reads it, it matches a stranger's profile, one non-connection reacts, it shows up in their feed. Stats: 10 topics per profile, 1 reaction needed, -18.8% hide rate.
+slide-02: What LinkedIn's AI reads. From the viewer's profile: headline, About, key skills, work history, education, country; name and gender are not used; condensed into top 10 topics. From your post: text, titles, transcripts, author country. Close together means a match. Its LLM judge checks topic, job title, industry, seniority, company, location, education.
+slide-03: The one rule: a topic match still needs one like, comment or share from someone outside the author's network before the post is recommended. Quote: semantic relevance alone does not create a great Feed experience. Results: -18.8% hide rate, +17.7% viral engagement and +1.8% daily active users for members with little activity history.
+slide-04: Do and don't. Do: name your reader, one clear topic per post, hook people who don't know you, say the topic out loud in videos, make it worth sharing, plain-words headline and skills. Don't: write for everyone, 'grateful for the journey', inside jokes, music-only videos, engagement bait, vague headlines. Rule of thumb: write for one specific stranger, about one clear topic.

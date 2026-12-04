@@ -1,0 +1,248 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IT;font-weight:400;src:url(../citation-halflife/assets/fonts/inter-tight-latin-400-normal.woff2)}
+@font-face{font-family:IT;font-weight:500;src:url(../citation-halflife/assets/fonts/inter-tight-latin-500-normal.woff2)}
+@font-face{font-family:IT;font-weight:600;src:url(../citation-halflife/assets/fonts/inter-tight-latin-600-normal.woff2)}
+@font-face{font-family:JB;font-weight:400;src:url(../citation-halflife/assets/fonts/jetbrains-mono-latin-400-normal.woff2)}
+@font-face{font-family:JB;font-weight:500;src:url(../citation-halflife/assets/fonts/jetbrains-mono-latin-500-normal.woff2)}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:#141414;font-family:IT,sans-serif}
+.slide{position:relative;width:1080px;height:1350px;padding:60px 56px;background:#fff;overflow:hidden;break-after:page}
+.top{display:flex;justify-content:space-between;align-items:center;font-family:JB,monospace;font-size:13px;letter-spacing:1.6px;color:#8A8A92}
+.logo svg{height:28px;width:auto;color:#141414;display:block}
+.top b{color:#EE6216;font-weight:500}
+.kick{font-family:JB,monospace;font-size:15px;letter-spacing:2.4px;color:#EE6216;margin-top:62px}
+h1{font-size:66px;font-weight:600;letter-spacing:-2.2px;line-height:1.04;margin-top:18px}
+h1 em{font-style:normal;color:#EE6216}
+.sub{font-size:25px;line-height:1.42;color:#55555E;margin-top:22px;max-width:930px}
+.sub b{color:#141414;font-weight:600}
+.ftr{position:absolute;left:56px;right:56px;bottom:46px;display:flex;justify-content:space-between;align-items:center;font-family:JB,monospace;font-size:12.5px;color:#8A8A92}
+.ftr .me{font-family:IT;font-size:20px;color:#55555E}.ftr .me b{color:#141414;font-weight:600}
+.ftr .sw{font-size:17px;color:#141414;letter-spacing:1px}
+.mono{font-family:JB,monospace}
+
+/* ---------- slide 1 ---------- */
+.s1 h1{font-size:92px;letter-spacing:-3.4px;line-height:1.0;margin-top:22px}
+.s1 .sub{font-size:28px;margin-top:34px;max-width:900px}
+.quote{margin-top:56px;border-left:4px solid #EE6216;padding:6px 0 6px 28px;max-width:900px}
+.quote p{font-size:30px;line-height:1.32;font-weight:500;letter-spacing:-.4px}
+.quote span{display:block;font-family:JB,monospace;font-size:14px;letter-spacing:1.4px;color:#8A8A92;margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #141414}
+.stats div{padding:22px 22px 0 0}
+.stats div+div{padding-left:24px;border-left:1px solid #E4E2DF}
+.stats b{display:block;font-family:JB,monospace;font-size:46px;font-weight:500;letter-spacing:-1.5px;color:#141414}
+.stats b.o{color:#EE6216}
+.stats span{display:block;font-size:19.5px;line-height:1.38;color:#55555E;margin-top:10px}
+.s1 .stats{position:absolute;left:56px;right:56px;bottom:150px}
+.how{margin-top:72px}
+.how .lab{font-family:JB,monospace;font-size:13.5px;letter-spacing:1.6px;color:#8A8A92}
+.how .row5{display:grid;grid-template-columns:1fr 22px 1fr 22px 1fr 22px 1.1fr 22px 1fr;align-items:stretch;margin-top:14px}
+.how .nd{border:1.4px solid #141414;border-radius:12px;padding:14px 14px;font-size:18.5px;font-weight:600;line-height:1.2;letter-spacing:-.2px;display:flex;align-items:center}
+.how .nd.o{border:2.2px solid #EE6216;background:#FFF4EC}
+.how .ar{display:flex;align-items:center;justify-content:center;font-family:JB,monospace;color:#8A8A92;font-size:16px}
+.rule{margin-top:26px;background:#141414;color:#fff;border-radius:14px;padding:22px 28px;display:flex;gap:18px;align-items:baseline}
+.rule .mono{font-size:13.5px;letter-spacing:1.6px;color:#EE6216;flex:none}
+.rule b{font-size:27px;font-weight:600;letter-spacing:-.5px}
+
+/* ---------- slide 2 ---------- */
+.io{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.card{border:1.5px solid #141414;border-radius:14px;padding:22px 24px 20px;display:flex;flex-direction:column}
+.card.post{border-color:#EE6216}
+.ch{font-family:JB,monospace;font-size:14px;letter-spacing:1.8px;color:#141414;font-weight:500;display:flex;justify-content:space-between}
+.card.post .ch{color:#C94A0A}
+.ch i{font-style:normal;color:#9A9AA2;font-weight:400}
+.card ul{list-style:none;margin-top:14px;flex:1}
+.card li{font-size:21px;font-weight:600;padding:9px 0;border-top:1px solid #EEECE9;display:flex;gap:12px;align-items:baseline}
+.card li:first-child{border-top:none}
+.card li .n{font-family:JB,monospace;font-size:13px;color:#9A9AA2;font-weight:400;width:18px;flex:none}
+.card li span.d{display:block;font-size:16px;font-weight:400;color:#6E6E78;margin-top:2px}
+.card li.no{color:#A6A6AE;font-weight:500;border:1.2px dashed #C9C9CE;border-radius:9px;padding:9px 12px;margin-top:8px;background:#FAFAF9;font-size:17px}
+.card li.no .n{color:#B8B8BE}
+.out{margin-top:14px;border-radius:10px;padding:14px 16px;background:#F3F2F0;font-size:20px;display:flex;justify-content:space-between;align-items:center}
+.out .mono{font-size:13px;color:#8A8A92;letter-spacing:1px}
+.out b{font-weight:600}
+.card.post .out{background:#FFF1E8}
+.merge{display:block;margin:0 auto}
+.match{margin:0 auto;width:640px;text-align:center;border-radius:14px;background:#141414;color:#fff;padding:20px 26px}
+.match b{display:block;font-size:26px;font-weight:600;letter-spacing:-.4px}
+.match span{display:block;font-size:18px;color:#C9C9CE;margin-top:6px}
+.judge{margin-top:34px}
+.judge .lab{font-family:JB,monospace;font-size:13.5px;letter-spacing:1.6px;color:#8A8A92}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.chips span{font-family:JB,monospace;font-size:17px;border:1.3px solid #141414;border-radius:999px;padding:7px 16px}
+.chips span.o{border-color:#EE6216;color:#C94A0A;background:#FFF4EC}
+
+/* ---------- slide 3 ---------- */
+.s3 h1{font-size:72px}
+.flow{display:grid;grid-template-columns:1fr 40px 1.18fr 40px 1fr;align-items:stretch;margin-top:56px}
+.step{border:1.5px solid #141414;border-radius:14px;padding:22px 20px;display:flex;flex-direction:column}
+.step .k{font-family:JB,monospace;font-size:13px;letter-spacing:1.6px;color:#8A8A92}
+.step .t{font-size:27px;font-weight:600;letter-spacing:-.6px;line-height:1.12;margin-top:14px}
+.step .d{font-size:18px;line-height:1.4;color:#55555E;margin-top:10px}
+.step.gate{border:2.5px solid #EE6216;background:#FFF4EC;position:relative}
+.step.gate .k{color:#C94A0A;font-weight:500}
+.step.gate .t{color:#141414}
+.step .ico{margin-top:auto;padding-top:16px;display:flex;gap:8px}
+.step .ico span{font-family:JB,monospace;font-size:14px;border:1.2px solid #EE6216;color:#C94A0A;border-radius:999px;padding:4px 11px;background:#fff}
+.step .ico span.g{border-color:#141414;color:#141414}
+.arr{display:flex;align-items:center;justify-content:center}
+.big-q{margin-top:48px;padding:34px 36px;border-radius:16px;background:#F7F6F4;position:relative}
+.big-q p{font-size:38px;font-weight:600;letter-spacing:-1px;line-height:1.18}
+.big-q p em{font-style:normal;color:#EE6216}
+.big-q span{display:block;font-family:JB,monospace;font-size:14px;letter-spacing:1.4px;color:#8A8A92;margin-top:16px}
+.s3 .stats{margin-top:46px}
+.s3 .stats span{font-size:18.5px}
+.s3 .stats b{font-size:50px}
+.cap{font-family:JB,monospace;font-size:12.5px;color:#8A8A92;margin-top:18px;letter-spacing:.3px}
+
+/* ---------- slide 4 ---------- */
+.s4 h1{font-size:68px}
+.dd{margin-top:38px}
+.dd .hd{display:grid;grid-template-columns:1fr 1fr;gap:20px;font-family:JB,monospace;font-size:16px;letter-spacing:2.4px;font-weight:500;padding-bottom:12px;border-bottom:1.5px solid #141414}
+.dd .hd .y{color:#141414}.dd .hd .x{color:#EE6216}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:21px 0;border-bottom:1px solid #E4E2DF}
+.cell{display:flex;gap:14px;align-items:flex-start}
+.badge{flex:none;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.badge.y{background:#141414}
+.badge.x{background:#fff;border:2px solid #EE6216}
+.cell b{display:block;font-size:24px;font-weight:600;letter-spacing:-.4px;line-height:1.18}
+.cell span{display:block;font-size:17.5px;line-height:1.36;color:#6E6E78;margin-top:5px}
+.cell.no b{color:#55555E}
+.foot{font-size:15px;line-height:1.45;color:#8A8A92;margin-top:20px;max-width:940px}
+</style></head><body>
+
+<template id="logo"><svg viewBox="0 0 98 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.4524 16.5475H38.6368C38.6975 17.402 38.9503 18.1649 39.3953 18.8363C39.8403 19.5076 40.4471 20.0366 41.2157 20.4231C42.0045 20.8097 42.9248 21.0029 43.9766 21.0029C44.8868 21.0029 45.6453 20.8707 46.252 20.6062C46.8791 20.3214 47.3443 19.9349 47.6477 19.4466C47.9713 18.9583 48.1331 18.3887 48.1331 17.7377C48.1331 17.0663 47.9713 16.5272 47.6477 16.1203C47.324 15.7134 46.8588 15.3676 46.252 15.0827C45.6453 14.7979 44.9272 14.5233 44.0979 14.2588C43.3091 14.0147 42.5102 13.7298 41.7011 13.4043C40.8921 13.0788 40.1336 12.6821 39.4256 12.2142C38.738 11.7463 38.1817 11.1868 37.757 10.5358C37.3322 9.86444 37.1198 9.06084 37.1198 8.125C37.1198 7.20951 37.3626 6.35505 37.848 5.56162C38.3537 4.74785 39.0818 4.09683 40.0324 3.60857C41.0033 3.09996 42.1663 2.84566 43.5215 2.84566C45.6453 2.84566 47.233 3.42547 48.2848 4.58509C49.3366 5.74472 49.8422 7.28071 49.8018 9.19307H47.6173C47.5769 7.74863 47.1723 6.71107 46.4037 6.0804C45.6351 5.44973 44.6339 5.13439 43.4001 5.13439C42.3686 5.13439 41.4685 5.37852 40.6999 5.86678C39.9313 6.3347 39.547 7.07727 39.547 8.09448C39.547 8.54206 39.6279 8.93877 39.7897 9.28462C39.9718 9.61013 40.2549 9.91529 40.6392 10.2001C41.0438 10.4849 41.5798 10.7698 42.2472 11.0546C42.9349 11.3191 43.7743 11.614 44.7654 11.9396C45.4126 12.143 46.07 12.3871 46.7375 12.6719C47.4252 12.9568 48.0522 13.3128 48.6185 13.74C49.2051 14.1672 49.6703 14.7165 50.0141 15.3879C50.3782 16.0389 50.5603 16.8629 50.5603 17.8597C50.5603 18.8159 50.3277 19.7111 49.8624 20.5452C49.4175 21.359 48.7095 22.0201 47.7387 22.5288C46.788 23.0374 45.5542 23.2917 44.0373 23.2917C42.7428 23.2917 41.6303 23.1187 40.6999 22.7729C39.7897 22.4067 39.0413 21.9388 38.4548 21.3691C37.8682 20.7995 37.4131 20.2095 37.0895 19.5992C36.7861 18.9685 36.5838 18.3785 36.4827 17.8292C36.3816 17.2799 36.3715 16.8527 36.4524 16.5475Z" fill="currentColor"/>
+<path d="M53.1396 1.625H55.5668V22.9865H53.1396V1.625Z" fill="currentColor"/>
+<path d="M64.6525 23.2917C63.4591 23.2917 62.3568 22.956 61.3455 22.2846C60.3544 21.5929 59.5555 20.6571 58.9487 19.4771C58.3621 18.2768 58.0688 16.9137 58.0688 15.3879C58.0688 13.8621 58.3722 12.499 58.979 11.2987C59.5858 10.0984 60.405 9.15238 61.4365 8.46068C62.4883 7.76897 63.6614 7.42312 64.9559 7.42312C66.3717 7.42312 67.4437 7.78932 68.1719 8.52171C68.9203 9.23376 69.4259 10.1899 69.6889 11.3903C69.972 12.5906 70.1136 13.9231 70.1136 15.3879C70.1136 16.161 70.0327 17.0053 69.8709 17.9208C69.7091 18.8159 69.4259 19.6805 69.0214 20.5147C68.6371 21.3284 68.091 21.9998 67.383 22.5288C66.6751 23.0374 65.7649 23.2917 64.6525 23.2917ZM65.2593 20.9724C66.2908 20.9724 67.1403 20.7181 67.8078 20.2095C68.4955 19.7009 69.0012 19.0295 69.3248 18.1954C69.6484 17.341 69.8102 16.4051 69.8102 15.3879C69.8102 14.269 69.6383 13.2924 69.2944 12.4583C68.9708 11.6039 68.4652 10.9427 67.7775 10.4748C67.11 9.9865 66.2706 9.74237 65.2593 9.74237C63.7423 9.74237 62.5692 10.2815 61.7399 11.3597C60.9106 12.4176 60.496 13.7604 60.496 15.3879C60.496 16.4662 60.6982 17.4325 61.1028 18.287C61.5275 19.1211 62.0939 19.7823 62.8018 20.2705C63.5299 20.7385 64.3491 20.9724 65.2593 20.9724ZM69.8102 7.72829H72.2374V22.9865H70.0226C70.0226 22.9865 70.0024 22.8034 69.9619 22.4372C69.9417 22.071 69.9113 21.6438 69.8709 21.1555C69.8304 20.6672 69.8102 20.2604 69.8102 19.9349V7.72829Z" fill="currentColor"/>
+<path d="M74.2196 7.72829H83.1395V10.017H74.2196V7.72829ZM77.466 3.76115H79.8931V22.9865H77.466V3.76115Z" fill="currentColor"/>
+<path d="M95.5407 18.0734H97.8162C97.6544 19.0702 97.2903 19.9654 96.724 20.7588C96.1779 21.5319 95.4497 22.1524 94.5395 22.6203C93.6496 23.0679 92.618 23.2917 91.4449 23.2917C90.0291 23.2917 88.7548 22.956 87.6221 22.2846C86.4894 21.5929 85.5894 20.6571 84.9219 19.4771C84.2747 18.2768 83.951 16.9137 83.951 15.3879C83.951 13.8621 84.2645 12.499 84.8916 11.2987C85.5388 10.0984 86.4187 9.15238 87.5311 8.46068C88.6436 7.76897 89.8976 7.42312 91.2932 7.42312C92.7697 7.42312 94.0136 7.7588 95.025 8.43016C96.0565 9.08118 96.815 10.0475 97.3004 11.3292C97.8061 12.5906 98.0084 14.1469 97.9072 15.9982H86.3782C86.4793 16.9951 86.7524 17.8699 87.1974 18.6227C87.6423 19.3754 88.2289 19.9654 88.9571 20.3926C89.6852 20.7995 90.5145 21.0029 91.4449 21.0029C92.4764 21.0029 93.3462 20.7385 94.0541 20.2095C94.7822 19.6602 95.2778 18.9482 95.5407 18.0734ZM91.3842 9.71185C90.1302 9.71185 89.0784 10.078 88.2289 10.8104C87.3794 11.5428 86.8131 12.5397 86.5299 13.8011H95.4194C95.3385 12.4583 94.9036 11.4411 94.1148 10.7494C93.3462 10.0577 92.436 9.71185 91.3842 9.71185Z" fill="currentColor"/>
+<path d="M25.9539 11.8973C25.9844 12.2608 26.0003 12.6286 26.0003 13C26.0003 20.1797 20.1799 26 13.0002 26C10.9098 26 8.9348 25.5065 7.185 24.6299L12.5706 13.0805L25.9539 11.8973ZM13.0002 0C14.838 0 16.5867 0.381571 18.1716 1.06947L12.5706 13.0805L0.0535326 14.1871C0.0181407 13.7962 0 13.4002 0 13C1.21899e-05 5.82031 5.82038 0 13.0002 0Z" fill="currentColor"/>
+</svg></template>
+
+<!-- ===================== 01 COVER ===================== -->
+<section class="slide s1" id="s1">
+<div class="top"><span class="logo"></span><span><b>SLATE LABS</b> / LINKEDIN FEED, DECODED · 01 / 04</span></div>
+<div class="kick">LINKEDIN ENGINEERING · “PROFILE RELEVANCE” · NOV 2026</div>
+<h1>LinkedIn now uses an LLM to pick which <em>strangers</em> see your posts.</h1>
+<p class="sub">What the model reads, the one rule it enforces, and what to write (and stop writing) because of it.</p>
+<div class="quote"><p>“For creators, it means that compelling posts can reach relevant audiences beyond their immediate network.”</p><span>LINKEDIN ENGINEERING BLOG</span></div>
+<div class="how"><div class="lab">HOW A STRANGER ENDS UP SEEING YOUR POST</div>
+<div class="row5"><div class="nd">You post</div><div class="ar">→</div><div class="nd">An LLM reads it</div><div class="ar">→</div><div class="nd">It matches a stranger’s profile</div><div class="ar">→</div><div class="nd o">1 non-connection reacts</div><div class="ar">→</div><div class="nd">It shows up in their feed</div></div></div>
+<div class="stats">
+<div><b class="o">10</b><span>topics the LLM pulls from each member’s profile</span></div>
+<div><b>1</b><span>reaction from a non-connection needed first</span></div>
+<div><b>−18.8%</b><span>hide rate vs. the feed source it was compared against</span></div>
+</div>
+<div class="ftr"><span class="me"><b>Shiyam Sunder</b> · CEO, Slate</span><span class="sw">swipe →</span></div>
+</section>
+
+<!-- ===================== 02 WHAT IT READS ===================== -->
+<section class="slide s2" id="s2">
+<div class="top"><span class="logo"></span><span><b>SLATE LABS</b> / LINKEDIN FEED, DECODED · 02 / 04</span></div>
+<div class="kick">01 · WHAT THE AI READS</div>
+<h1>It boils every profile<br>down to <em>10 topics.</em></h1>
+<p class="sub">Then it reads your post the same way. If the two land close together, your post can show up for that person, even if they’ve never heard of you.</p>
+<div class="io">
+ <div class="card">
+  <div class="ch"><span>THE VIEWER’S PROFILE</span><i>who sees it</i></div>
+  <ul>
+   <li><span class="n">01</span><div>Headline</div></li>
+   <li><span class="n">02</span><div>About summary</div></li>
+   <li><span class="n">03</span><div>Key skills</div></li>
+   <li><span class="n">04</span><div>Work history<span class="d">companies, titles, durations, role descriptions</span></div></li>
+   <li><span class="n">05</span><div>Education<span class="d">schools, fields of study, degrees</span></div></li>
+   <li><span class="n">06</span><div>Country</div></li>
+   <li class="no"><span class="n">✕</span><div>Name and gender: not used</div></li>
+  </ul>
+  <div class="out"><span>LLM → <b>top 10 topics</b></span><span class="mono">PROFILE</span></div>
+ </div>
+ <div class="card post">
+  <div class="ch"><span>YOUR POST</span><i>what gets shown</i></div>
+  <ul>
+   <li><span class="n">01</span><div>Post text</div></li>
+   <li><span class="n">02</span><div>Titles</div></li>
+   <li><span class="n">03</span><div>Transcripts<span class="d">what’s said, not just what’s written</span></div></li>
+   <li><span class="n">04</span><div>Your country<span class="d">author location, when available</span></div></li>
+   <li class="no"><span class="n">!</span><div>Your headline or skills: not named as a post input. The post has to explain itself.</div></li>
+  </ul>
+  <div class="out"><span>LLM → <b>key topics</b></span><span class="mono">POST</span></div>
+ </div>
+</div>
+<svg class="merge" width="968" height="58" viewBox="0 0 968 58"><path d="M242 0 C242 34 484 22 484 50" fill="none" stroke="#141414" stroke-width="2"/><path d="M726 0 C726 34 484 22 484 50" fill="none" stroke="#EE6216" stroke-width="2.4"/><path d="M477 44 L484 56 L491 44" fill="none" stroke="#141414" stroke-width="2"/></svg>
+<div class="match"><b>Close together = match</b><span>Profiles and posts share one embedding space.</span></div>
+<div class="judge"><div class="lab">WHAT LINKEDIN COUNTS AS “RELEVANT”: ITS LLM JUDGE CHECKS 7 THINGS</div>
+<div class="chips"><span class="o">topic</span><span>job title</span><span>industry</span><span>seniority</span><span>company</span><span>location</span><span>education</span></div></div>
+<div class="ftr"><span>Source: LinkedIn Engineering, “Profile Relevance” (Nov 2026)</span><span>slatehq.com</span></div>
+</section>
+
+<!-- ===================== 03 THE ONE RULE ===================== -->
+<section class="slide s3" id="s3">
+<div class="top"><span class="logo"></span><span><b>SLATE LABS</b> / LINKEDIN FEED, DECODED · 03 / 04</span></div>
+<div class="kick">02 · THE ONE RULE</div>
+<h1>A perfect match still needs <em>one stranger</em> to react.</h1>
+<p class="sub">Before Profile Relevance recommends a post, someone <b>outside the author’s network</b> has to like, comment on or share it.</p>
+<div class="flow">
+ <div class="step"><div class="k">STEP 1</div><div class="t">Topic match</div><div class="d">Your post lands close to a viewer’s profile.</div><div class="ico"><span class="g">relevant</span></div></div>
+ <div class="arr"><svg width="30" height="20" viewBox="0 0 30 20"><path d="M2 10H26M19 3L27 10L19 17" fill="none" stroke="#141414" stroke-width="2"/></svg></div>
+ <div class="step gate"><div class="k">STEP 2 · THE GATE</div><div class="t">1 reaction from outside your network</div><div class="d">Not enough on its own: a match needs proof that people find it valuable.</div><div class="ico"><span>like</span><span>comment</span><span>share</span></div></div>
+ <div class="arr"><svg width="30" height="20" viewBox="0 0 30 20"><path d="M2 10H26M19 3L27 10L19 17" fill="none" stroke="#EE6216" stroke-width="2.4"/></svg></div>
+ <div class="step"><div class="k">STEP 3</div><div class="t">Shown beyond your network</div><div class="d">Recommended to people it matches who don’t follow you.</div><div class="ico"><span class="g">reach</span></div></div>
+</div>
+<div class="big-q"><p>“Semantic relevance <em>alone</em> does not create a great Feed experience.”</p><span>LINKEDIN ENGINEERING BLOG</span></div>
+<div class="stats">
+<div><b class="o">−18.8%</b><span>hide rate</span></div>
+<div><b>+17.7%</b><span>viral engagement for members with little activity history</span></div>
+<div><b>+1.8%</b><span>daily active users in that group</span></div>
+</div>
+<div class="cap">Online results for the winning version (Geo + Engagement), compared with LinkedIn’s supervised MemberEBR source.</div>
+<div class="ftr"><span>Source: LinkedIn Engineering, “Profile Relevance” (Nov 2026)</span><span>slatehq.com</span></div>
+</section>
+
+<!-- ===================== 04 DO / DON'T ===================== -->
+<section class="slide s4" id="s4">
+<div class="top"><span class="logo"></span><span><b>SLATE LABS</b> / LINKEDIN FEED, DECODED · 04 / 04</span></div>
+<div class="kick">03 · WHAT TO DO ABOUT IT</div>
+<h1>What to write. What to <em>stop</em> writing.</h1>
+<div class="dd">
+ <div class="hd"><span class="y">✓ DO</span><span class="x">✕ DON’T</span></div>
+
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>Name your reader: role, industry, market.</b><span>The judge checks job title, industry, seniority and location.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>Write for “everyone”.</b><span>No role, no industry. Nothing to match a profile against.</span></div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>One clear topic per post.</b><span>The LLM condenses every post into key topics. Make yours obvious.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>“Grateful for the journey 🙏”</b><span>LinkedIn measures “generic content”: posts relevant on no dimension at all.</span></div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>Hook people who don’t know you.</b><span>A non-connection has to react before it’s recommended.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>Inside jokes for your network.</b><span>Strangers can’t react to context they don’t have.</span></div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>Say the topic out loud in videos.</b><span>Transcripts are read, not just the caption.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>Music-only video, vague caption.</b><span>Nothing for the model to read.</span></div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>Make it worth sharing.</b><span>Likes, comments and shares all count as the reaction it waits for.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>Engagement bait.</b><span>Hide rate is a metric LinkedIn tracks. The new system cut it 18.8%.</span></div></div>
+ </div>
+ <div class="row">
+  <div class="cell"><i class="badge y"></i><div><b>Plain-words headline, About and skills.</b><span>That’s what the LLM condenses into your 10 topics.</span></div></div>
+  <div class="cell no"><i class="badge x"></i><div><b>“Helping people grow 🚀”</b><span>Vague profile in, vague topics out.</span></div></div>
+ </div>
+</div>
+<div class="rule"><span class="mono">RULE OF THUMB</span><b>Write for one specific stranger, about one clear topic.</b></div>
+<p class="foot">Our read of LinkedIn Engineering’s “Profile Relevance” write-up. LinkedIn gave no creator advice; these follow from what the system reads and the rule it enforces.</p>
+<div class="ftr"><span>Save this · share it with your team</span><span>slatehq.com</span></div>
+</section>
+
+<script>
+const t=document.getElementById('logo').innerHTML;
+document.querySelectorAll('.logo').forEach(e=>e.innerHTML=t);
+const Y='<svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5L6.5 12L13 4.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const X='<svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 3L11 11M11 3L3 11" fill="none" stroke="#EE6216" stroke-width="2.4" stroke-linecap="round"/></svg>';
+document.querySelectorAll('.badge.y').forEach(e=>e.innerHTML=Y);
+document.querySelectorAll('.badge.x').forEach(e=>e.innerHTML=X);
+</script>
+</body></html>

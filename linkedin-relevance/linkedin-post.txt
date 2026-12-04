@@ -1,0 +1,26 @@
+𝗟𝗶𝗻𝗸𝗲𝗱𝗜𝗻 𝗻𝗼𝘄 𝘂𝘀𝗲𝘀 𝗮𝗻 𝗟𝗟𝗠 𝘁𝗼 𝗱𝗲𝗰𝗶𝗱𝗲 𝘄𝗵𝗶𝗰𝗵 𝘀𝘁𝗿𝗮𝗻𝗴𝗲𝗿𝘀 𝘀𝗲𝗲 𝘆𝗼𝘂𝗿 𝗽𝗼𝘀𝘁𝘀.
+
+Last month LinkedIn's engineering team published how one of its feed systems picks posts from people you aren't connected to. It's called Profile Relevance. I went through it line by line.
+
+𝟭. 𝗜𝘁 𝗰𝗼𝗻𝗱𝗲𝗻𝘀𝗲𝘀 𝗲𝘃𝗲𝗿𝘆 𝗽𝗿𝗼𝗳𝗶𝗹𝗲 𝗶𝗻𝘁𝗼 𝟭𝟬 𝘁𝗼𝗽𝗶𝗰𝘀.
+An LLM reads your headline, About, skills, work history (titles, companies, role descriptions), education and country. It doesn't use your name or gender.
+
+𝟮. 𝗜𝘁 𝗿𝗲𝗮𝗱𝘀 𝗽𝗼𝘀𝘁𝘀 𝘁𝗵𝗲 𝘀𝗮𝗺𝗲 𝘄𝗮𝘆.
+Post text, titles, transcripts and the author's country. When a post's topics sit close to your profile's topics, the post becomes a candidate for your feed.
+
+𝟯. 𝗔 𝗺𝗮𝘁𝗰𝗵 𝗶𝘀𝗻'𝘁 𝗲𝗻𝗼𝘂𝗴𝗵.
+Before Profile Relevance recommends a post, someone outside the author's network has to like, comment on or share it. LinkedIn's own line: "semantic relevance alone does not create a great Feed experience."
+Hide rate fell 18.8% against the source they compared it with.
+
+𝗪𝗵𝗮𝘁 𝗜'𝗱 𝗰𝗵𝗮𝗻𝗴𝗲 𝗯𝗲𝗰𝗮𝘂𝘀𝗲 𝗼𝗳 𝘁𝗵𝗶𝘀:
+→ Name your reader in the post. Role, industry, seniority, market. Those are the dimensions LinkedIn's LLM judge checks when it grades relevance.
+→ One topic per post. "Grateful for the journey 🙏" gives the model nothing to match.
+→ Write the first line for someone who has never heard of you. A stranger has to react before the post travels.
+→ In videos, say the topic out loud. Transcripts get read too.
+→ Rewrite your headline and About in plain words. That's the text the LLM turns into your 10 topics.
+
+LinkedIn didn't publish advice for creators. This is my read of what the system reads and the one rule it enforces.
+
+Which of these do you already do? And which one surprised you?
+
+Source in the first comment.

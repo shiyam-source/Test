@@ -115,3 +115,42 @@ ARR isn't a scam. It's just very forward-looking.
 - Every number and claim comes from the video you shared. Check the four big ones against the original sources: OpenAI's $3B ads run rate (Cyber Monday), Tencent WorkBuddy's $500M, Anthropic's prospectus formula ($4.6B vs $9B), and Emergent's $8.3M March revenue.
 - "About $8M on Cyber Monday" is my math ($3B ÷ 365 ≈ $8.2M). It isn't from the video.
 - If this is repurposed from a creator's video, credit them in the first comment (LinkedIn) or the first reply (X).
+
+---
+
+## X: final version with the new opening. Attach `arr-visual/arr-theater-slate.png`
+
+OpenAI took one day of ad revenue (Cyber Monday) × 365 and called it $3B ARR.
+
+Welcome to the ARR glow-up. Or creative ARR math. Or just an ARR scam 🤷‍♂️
+
+ARR used to mean annual recurring revenue.
+10 customers × $10 a month = $1,200 ARR.
+The key word was recurring.
+
+Now it often means annualized run rate. Take recent revenue and multiply. No recurring customers needed.
+
+And the window keeps shrinking:
+
+1 month × 12
+Emergent made $8.3M in March → "$100M ARR". Vinod Khosla defended it.
+
+28 days × 13
+Anthropic's SEC prospectus: last 28 days of usage × 13 + subscriptions × 12. Actual revenue $4.6B. Run rate $9B.
+
+7 days × 52
+Tencent's WorkBuddy → "$500M annualized pace" from one week.
+
+1 day × 365
+ChatGPT ads → "$3B run rate" from Cyber Monday.
+
+Next up: someone annualizes a really good hour.
+
+Run rate measures speed.
+ARR was supposed to measure staying power.
+
+Same 3 letters. Very different businesses.
+
+Next time you see "$100M ARR in 8 months", ask:
+
+Recurring, or run rate?

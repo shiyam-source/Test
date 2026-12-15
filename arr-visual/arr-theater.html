@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"NeuSans Trial";font-weight:700;src:url(assets/NeuSansTrial-Bold.otf)}
+@font-face{font-family:"NeuSans Trial";font-weight:500;src:url(assets/NeuSansTrial-Medium.otf)}
+@font-face{font-family:Rubik;font-weight:300 900;src:url(assets/Rubik-VariableFont_wght.ttf)}
+:root{--black:#0B0B0B;--carbon:#1A1A1A;--lime:#D0FF00;--ink:#FFFFFF;--ink2:#A3A3A3;--muted:#727272;--border:#272727;--border2:#404040;--blue:#7C9CFD}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black)}
+.slide{position:relative;width:1080px;height:1350px;padding:56px 64px 0;background:var(--black);color:var(--ink);font-family:Rubik,system-ui,sans-serif;overflow:hidden}
+.tex{position:absolute;inset:0;background:url(assets/texture-grid-dark.svg) center/cover;opacity:.9}
+.glow{position:absolute;left:-10%;right:-10%;bottom:-260px;height:620px;background:radial-gradient(closest-side,rgba(208,255,0,.15),rgba(208,255,0,0))}
+.in{position:relative}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:30px}
+.eb{display:flex;align-items:center;gap:12px;font-family:"NeuSans Trial",Rubik,sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;color:var(--lime)}
+.eb i{width:22px;height:3px;background:var(--lime);display:block}
+h1{font-family:"NeuSans Trial",Rubik,sans-serif;font-weight:700;font-size:70px;line-height:1.02;letter-spacing:-.025em;margin-top:46px}
+h1 em{font-style:normal;color:var(--lime)}
+.sub{font-size:23px;line-height:1.45;color:var(--ink2);margin-top:18px;max-width:900px}
+.sub b{color:var(--ink);font-weight:500}
+.yr{display:flex;justify-content:space-between;margin-top:40px;font-size:14px;color:var(--muted);letter-spacing:.04em}
+.rows{margin-top:10px;display:grid;gap:12px}
+.row{background:var(--carbon);border:1px solid var(--border);border-radius:16px;padding:20px 24px 20px}
+.row.hot{border:2px solid var(--lime)}
+.rh{display:flex;justify-content:space-between;align-items:baseline}
+.f{font-size:34px;font-weight:700;letter-spacing:-.02em}
+.row.hot .f{color:var(--lime)}
+.co{font-size:17px;color:var(--ink2)}
+.co b{color:var(--ink);font-weight:500}
+.track{position:relative;height:12px;border-radius:2px;background:#2E2E2E;margin-top:14px;overflow:hidden}
+.track span{position:absolute;left:0;top:0;bottom:0;background:var(--lime);border-radius:2px}
+.rf{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px}
+.claim{font-size:21px;font-weight:600}
+.claim small{font-weight:400;color:var(--ink2);font-size:17px;margin-left:8px}
+.note{font-size:16px;color:var(--ink2)}
+.note b{color:var(--ink);font-weight:500}
+.bt{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.bt div{border:1px solid var(--border2);border-radius:16px;padding:16px 20px}
+.bt em{display:block;font-style:normal;font-family:"NeuSans Trial",Rubik,sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;color:var(--ink2)}
+.bt div:first-child em{color:var(--lime)}
+.bt p{font-size:19px;line-height:1.38;margin-top:6px}
+.q{display:flex;justify-content:space-between;align-items:center;margin-top:26px;padding-top:22px;border-top:1px solid var(--border)}
+.q b{display:inline-block;background:var(--lime);color:var(--black);font-size:30px;font-weight:700;letter-spacing:-.01em;padding:10px 20px;border-radius:8px}
+.q span{text-align:right;font-size:17px;color:var(--ink2);line-height:1.4}
+.q span strong{display:block;color:var(--ink);font-weight:500;font-size:19px}
+</style></head><body><section class="slide" id="cap">
+<div class="tex"></div><div class="glow"></div>
+<div class="in">
+ <div class="top"><img src="assets/tripledart-logo-light.svg" alt="TripleDart"><div class="eb"><i></i>ARR THEATER</div></div>
+ <h1>The ARR window<br>keeps <em>shrinking.</em></h1>
+ <p class="sub">ARR used to mean <b>annual recurring revenue</b>. Now it often means a short burst of revenue, multiplied into a year.</p>
+ <div class="yr"><span>JAN</span><span>the lime part is all the revenue used · the grey track is one full year</span><span>DEC</span></div>
+ <div class="rows" id="rows"></div>
+ <div class="bt">
+  <div><em>RECURRING REVENUE</em><p>Customers who pay you again. Measures staying power.</p></div>
+  <div><em>RUN RATE</em><p>Your best stretch, × 12, × 13, × 52 or × 365. Measures speed.</p></div>
+ </div>
+ <div class="q"><b>Recurring, or run rate?</b><span><strong>Shiyam Sunder</strong>Founder, TripleDart · CEO, Slate</span></div>
+</div>
+</section>
+<script>
+const R=[
+ {f:'1 month × 12',co:'<b>Emergent</b> · vibe coding',d:31,claim:'“$100M ARR”',sm:'',note:'$8.3M in March, × 12'},
+ {f:'28 days × 13',co:'<b>Anthropic</b> · SEC prospectus',d:28,claim:'“$9B run rate”',sm:'',note:'Actual revenue: <b>$4.6B</b>'},
+ {f:'7 days × 52',co:'<b>Tencent</b> · WorkBuddy',d:7,claim:'“$500M pace”',sm:'',note:'One week of revenue'},
+ {f:'1 day × 365',co:'<b>OpenAI</b> · ChatGPT ads',d:1,claim:'“$3B run rate”',sm:'',note:'The day: <b>Cyber Monday</b>',hot:1}
+];
+document.getElementById('rows').innerHTML=R.map(r=>`<div class="row${r.hot?' hot':''}"><div class="rh"><span class="f">${r.f}</span><span class="co">${r.co}</span></div>
+<div class="track"><span style="width:${Math.max(0.45,r.d/365*100)}%"></span></div>
+<div class="rf"><span class="claim">${r.claim}</span><span class="note">${r.note}</span></div></div>`).join('');
+</script></body></html>

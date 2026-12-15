@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="slate.css">
+<style>
+.slide{position:relative;width:1080px;height:1350px;padding:58px 64px 0;background:#fff;overflow:hidden}
+.top{font-size:14px}
+h1{font-size:80px;font-weight:600;letter-spacing:-3px;line-height:1.0;margin-top:62px}
+h1 em{font-style:normal;color:var(--or)}
+.sub{font-size:24px;line-height:1.42;color:var(--mute);margin-top:20px;max-width:900px}
+.sub b{color:var(--ink);font-weight:600}
+.yr{display:flex;justify-content:space-between;margin-top:52px;padding-bottom:10px;border-bottom:2px solid var(--ink);font-family:JB,monospace;font-size:13px;letter-spacing:1.2px;color:var(--soft)}
+.row{display:grid;grid-template-columns:250px 1fr;gap:0 28px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.row .f{font-family:JB,monospace;font-size:31px;font-weight:500;letter-spacing:-1px;line-height:1.1}
+.row .co{font-size:17px;color:var(--mute);margin-top:6px}
+.row .co b{color:var(--ink);font-weight:600}
+.track{position:relative;height:18px;border-radius:3px;background:#ECEAE7;overflow:hidden}
+.track span{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:3px}
+.rf{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px}
+.claim{font-size:27px;font-weight:600;letter-spacing:-.5px}
+.note{font-family:JB,monospace;font-size:14.5px;color:var(--soft);letter-spacing:.2px}
+.note b{color:var(--ink);font-weight:500}
+.row.hot .f,.row.hot .claim{color:var(--or)}
+.row.hot .track span{background:var(--or)}
+.row.hot .note b{color:var(--ordk)}
+.bt{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+.bt div{border-radius:14px;padding:18px 20px}
+.bt .a{border:2px solid var(--ink)}
+.bt .b{background:var(--panel);border:1px solid var(--panelb)}
+.bt em{display:block;font-style:normal;font-family:JB,monospace;font-size:13px;letter-spacing:1.6px;color:var(--soft)}
+.bt .a em{color:var(--ink);font-weight:500}
+.bt p{font-size:20px;line-height:1.38;color:var(--ink2);margin-top:8px}
+.bt p b{color:var(--ink);font-weight:600}
+.ftr{position:absolute;left:64px;right:64px;bottom:0;height:104px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:14px}
+.av{width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:19px}
+.who b{display:block;font-size:21px;font-weight:600;letter-spacing:-.2px}
+.who span{display:block;font-family:JB,monospace;font-size:13px;color:var(--soft);margin-top:2px}
+.qq{font-size:28px;font-weight:600;letter-spacing:-.6px}
+.qq em{font-style:normal;color:var(--or)}
+</style></head><body><section class="slide" id="cap">
+<div class="top"><!--LOGO--><span><b>ARR THEATER</b> / RUN RATE VS RECURRING</span></div>
+<h1>The ARR window<br>keeps <em>shrinking.</em></h1>
+<p class="sub">ARR used to mean <b>annual recurring revenue</b>. Now it often means a short burst of revenue, multiplied into a year.</p>
+<div class="yr"><span>JAN</span><span>SHADED = REVENUE ACTUALLY USED · TRACK = ONE FULL YEAR</span><span>DEC</span></div>
+<div id="rows"></div>
+<div class="bt">
+ <div class="a"><em>RECURRING REVENUE</em><p>Customers who pay you again. <b>Measures staying power.</b></p></div>
+ <div class="b"><em>RUN RATE</em><p>Your best stretch × 12, 13, 52 or 365. <b>Measures speed.</b></p></div>
+</div>
+<div class="ftr"><div class="who"><div class="av">SS</div><div><b>Shiyam Sunder</b><span>ceo, slate · founder, tripledart</span></div></div><div class="qq">Recurring, or <em>run rate?</em></div></div>
+</section>
+<script>
+const R=[
+ {f:'1 month × 12',co:'<b>Emergent</b> · vibe coding',d:31,claim:'“$100M ARR”',note:'$8.3M IN MARCH × 12'},
+ {f:'28 days × 13',co:'<b>Anthropic</b> · SEC prospectus',d:28,claim:'“$9B run rate”',note:'ACTUAL REVENUE: <b>$4.6B</b>'},
+ {f:'7 days × 52',co:'<b>Tencent</b> · WorkBuddy',d:7,claim:'“$500M pace”',note:'ONE WEEK OF REVENUE'},
+ {f:'1 day × 365',co:'<b>OpenAI</b> · ChatGPT ads',d:1,claim:'“$3B run rate”',note:'THE DAY: <b>CYBER MONDAY</b>',hot:1}
+];
+document.getElementById('rows').innerHTML=R.map(r=>`<div class="row${r.hot?' hot':''}"><div><div class="f">${r.f}</div><div class="co">${r.co}</div></div>
+<div><div class="track"><span style="width:${Math.max(0.5,r.d/365*100)}%"></span></div><div class="rf"><span class="claim">${r.claim}</span><span class="note">${r.note}</span></div></div></div>`).join('');
+</script></body></html>

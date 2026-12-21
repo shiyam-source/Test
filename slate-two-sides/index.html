@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slate, two sides</title>
+<meta name="claude:search" content="Mock marketing website for Slate, built as one 3D slab with two faces. A toggle flips the whole site between a cobalt and pink night scene for self-serve signup at $99 a month, and a lime and black bridge scene for a done-for-you service from $499 a month. Visitors drag the moon, swipe approvals, draw an outcome line, and walk through mock signup and demo flows.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-side="self">
+
+<div id="stage">
+<div id="slab">
+
+<!-- ============ FACE ONE: I run Slate ============ -->
+<main class="face self" id="face-self">
+  <section class="hero" id="night">
+    <canvas id="c-night" aria-hidden="true"></canvas>
+    <header class="top"><span class="logo"><svg role="img" aria-label="Slate" height="26" width="98" viewBox="0 0 98 26" fill="none"><path d="M36.4524 16.5475H38.6368C38.6975 17.402 38.9503 18.1649 39.3953 18.8363C39.8403 19.5076 40.4471 20.0366 41.2157 20.4231C42.0045 20.8097 42.9248 21.0029 43.9766 21.0029C44.8868 21.0029 45.6453 20.8707 46.252 20.6062C46.8791 20.3214 47.3443 19.9349 47.6477 19.4466C47.9713 18.9583 48.1331 18.3887 48.1331 17.7377C48.1331 17.0663 47.9713 16.5272 47.6477 16.1203C47.324 15.7134 46.8588 15.3676 46.252 15.0827C45.6453 14.7979 44.9272 14.5233 44.0979 14.2588C43.3091 14.0147 42.5102 13.7298 41.7011 13.4043C40.8921 13.0788 40.1336 12.6821 39.4256 12.2142C38.738 11.7463 38.1817 11.1868 37.757 10.5358C37.3322 9.86444 37.1198 9.06084 37.1198 8.125C37.1198 7.20951 37.3626 6.35505 37.848 5.56162C38.3537 4.74785 39.0818 4.09683 40.0324 3.60857C41.0033 3.09996 42.1663 2.84566 43.5215 2.84566C45.6453 2.84566 47.233 3.42547 48.2848 4.58509C49.3366 5.74472 49.8422 7.28071 49.8018 9.19307H47.6173C47.5769 7.74863 47.1723 6.71107 46.4037 6.0804C45.6351 5.44973 44.6339 5.13439 43.4001 5.13439C42.3686 5.13439 41.4685 5.37852 40.6999 5.86678C39.9313 6.3347 39.547 7.07727 39.547 8.09448C39.547 8.54206 39.6279 8.93877 39.7897 9.28462C39.9718 9.61013 40.2549 9.91529 40.6392 10.2001C41.0438 10.4849 41.5798 10.7698 42.2472 11.0546C42.9349 11.3191 43.7743 11.614 44.7654 11.9396C45.4126 12.143 46.07 12.3871 46.7375 12.6719C47.4252 12.9568 48.0522 13.3128 48.6185 13.74C49.2051 14.1672 49.6703 14.7165 50.0141 15.3879C50.3782 16.0389 50.5603 16.8629 50.5603 17.8597C50.5603 18.8159 50.3277 19.7111 49.8624 20.5452C49.4175 21.359 48.7095 22.0201 47.7387 22.5288C46.788 23.0374 45.5542 23.2917 44.0373 23.2917C42.7428 23.2917 41.6303 23.1187 40.6999 22.7729C39.7897 22.4067 39.0413 21.9388 38.4548 21.3691C37.8682 20.7995 37.4131 20.2095 37.0895 19.5992C36.7861 18.9685 36.5838 18.3785 36.4827 17.8292C36.3816 17.2799 36.3715 16.8527 36.4524 16.5475Z" fill="currentColor"></path><path d="M53.1396 1.625H55.5668V22.9865H53.1396V1.625Z" fill="currentColor"></path><path d="M64.6525 23.2917C63.4591 23.2917 62.3568 22.956 61.3455 22.2846C60.3544 21.5929 59.5555 20.6571 58.9487 19.4771C58.3621 18.2768 58.0688 16.9137 58.0688 15.3879C58.0688 13.8621 58.3722 12.499 58.979 11.2987C59.5858 10.0984 60.405 9.15238 61.4365 8.46068C62.4883 7.76897 63.6614 7.42312 64.9559 7.42312C66.3717 7.42312 67.4437 7.78932 68.1719 8.52171C68.9203 9.23376 69.4259 10.1899 69.6889 11.3903C69.972 12.5906 70.1136 13.9231 70.1136 15.3879C70.1136 16.161 70.0327 17.0053 69.8709 17.9208C69.7091 18.8159 69.4259 19.6805 69.0214 20.5147C68.6371 21.3284 68.091 21.9998 67.383 22.5288C66.6751 23.0374 65.7649 23.2917 64.6525 23.2917ZM65.2593 20.9724C66.2908 20.9724 67.1403 20.7181 67.8078 20.2095C68.4955 19.7009 69.0012 19.0295 69.3248 18.1954C69.6484 17.341 69.8102 16.4051 69.8102 15.3879C69.8102 14.269 69.6383 13.2924 69.2944 12.4583C68.9708 11.6039 68.4652 10.9427 67.7775 10.4748C67.11 9.9865 66.2706 9.74237 65.2593 9.74237C63.7423 9.74237 62.5692 10.2815 61.7399 11.3597C60.9106 12.4176 60.496 13.7604 60.496 15.3879C60.496 16.4662 60.6982 17.4325 61.1028 18.287C61.5275 19.1211 62.0939 19.7823 62.8018 20.2705C63.5299 20.7385 64.3491 20.9724 65.2593 20.9724ZM69.8102 7.72829H72.2374V22.9865H70.0226C70.0226 22.9865 70.0024 22.8034 69.9619 22.4372C69.9417 22.071 69.9113 21.6438 69.8709 21.1555C69.8304 20.6672 69.8102 20.2604 69.8102 19.9349V7.72829Z" fill="currentColor"></path><path d="M74.2196 7.72829H83.1395V10.017H74.2196V7.72829ZM77.466 3.76115H79.8931V22.9865H77.466V3.76115Z" fill="currentColor"></path><path d="M95.5407 18.0734H97.8162C97.6544 19.0702 97.2903 19.9654 96.724 20.7588C96.1779 21.5319 95.4497 22.1524 94.5395 22.6203C93.6496 23.0679 92.618 23.2917 91.4449 23.2917C90.0291 23.2917 88.7548 22.956 87.6221 22.2846C86.4894 21.5929 85.5894 20.6571 84.9219 19.4771C84.2747 18.2768 83.951 16.9137 83.951 15.3879C83.951 13.8621 84.2645 12.499 84.8916 11.2987C85.5388 10.0984 86.4187 9.15238 87.5311 8.46068C88.6436 7.76897 89.8976 7.42312 91.2932 7.42312C92.7697 7.42312 94.0136 7.7588 95.025 8.43016C96.0565 9.08118 96.815 10.0475 97.3004 11.3292C97.8061 12.5906 98.0084 14.1469 97.9072 15.9982H86.3782C86.4793 16.9951 86.7524 17.8699 87.1974 18.6227C87.6423 19.3754 88.2289 19.9654 88.9571 20.3926C89.6852 20.7995 90.5145 21.0029 91.4449 21.0029C92.4764 21.0029 93.3462 20.7385 94.0541 20.2095C94.7822 19.6602 95.2778 18.9482 95.5407 18.0734ZM91.3842 9.71185C90.1302 9.71185 89.0784 10.078 88.2289 10.8104C87.3794 11.5428 86.8131 12.5397 86.5299 13.8011H95.4194C95.3385 12.4583 94.9036 11.4411 94.1148 10.7494C93.3462 10.0577 92.436 9.71185 91.3842 9.71185Z" fill="currentColor"></path><path d="M25.9539 11.8973C25.9844 12.2608 26.0003 12.6286 26.0003 13C26.0003 20.1797 20.1799 26 13.0002 26C10.9098 26 8.9348 25.5065 7.185 24.6299L12.5706 13.0805L25.9539 11.8973ZM13.0002 0C14.838 0 16.5867 0.381571 18.1716 1.06947L12.5706 13.0805L0.0535326 14.1871C0.0181407 13.7962 0 13.4002 0 13C1.21899e-05 5.82031 5.82038 0 13.0002 0Z" fill="currentColor"></path></svg></span>
+      <nav><a href="#desk">Your morning</a><a href="#quilt">Seven jobs</a><a href="#price99">Pricing</a></nav>
+      <button class="btn cta" data-open="signup">Start free</button></header>
+    <div class="copy">
+      <h1>Go to sleep. Slate does your marketing.</h1>
+      <p>While you dream, Slate finds what will grow your traffic and does the work. You wake up, say yes or no, and get on with your day.</p>
+      <form class="site" id="heroform" novalidate>
+        <label class="sr" for="site1">Your website</label>
+        <input id="site1" name="site" placeholder="yoursite.com" autocomplete="url" inputmode="url">
+        <button class="btn cta">Put Slate to work</button>
+      </form>
+      <small>14 days free, no card. Then $99 a month.</small>
+    </div>
+    <div class="clock">
+      <div class="time"><b id="clk">02:10</b><span id="log" aria-live="off">Slate is rewriting a page that lost clicks.</span></div>
+      <label class="sr" for="moon">Time of night</label>
+      <input type="range" id="moon" min="0" max="1000" value="380" aria-valuetext="02:10">
+      <span class="hint">Drag the moon. This is an example night.</span>
+    </div>
+  </section>
+
+  <section class="desk" id="desk">
+    <div class="deskcopy">
+      <h2>Then you wake up. This is your whole job.</h2>
+      <p>Nothing goes live without you. Fling a card right to say yes, left to send it back. Try it, these four are waiting.</p>
+      <div class="yn"><button class="btn ghost" id="no">Send it back</button><button class="btn cta" id="yes">Yes, ship it</button></div>
+      <p class="tally" id="tally" role="status">4 things on your desk.</p>
+    </div>
+    <div class="pile" id="pile"></div>
+  </section>
+
+  <section class="quilt" id="quilt">
+    <h2>Seven jobs, stitched into one.</h2>
+    <p class="lead">Most small teams have one person doing all of this, or nobody. Slate takes every patch and remembers your brand across all of them.</p>
+    <div class="patches" id="patches"></div>
+  </section>
+
+  <section class="versus" id="versus">
+    <h2>ChatGPT is brilliant. It also waits for you to wake up.</h2>
+    <div class="beds">
+      <article class="awake"><h3>You, plus a chatbot</h3><ul>
+        <li><b>Who finds the work?</b>You do, every time you open the tab.</li>
+        <li><b>What does it know on day one?</b>The public internet, and whatever you upload.</li>
+        <li><b>Which AI?</b>Models from one company.</li>
+        <li><b>What happens at 3am?</b>Nothing. You were asleep.</li></ul></article>
+      <article class="asleep"><h3>You, plus Slate</h3><ul>
+        <li><b>Who finds the work?</b>Slate does, every night.</li>
+        <li><b>What does it know on day one?</b>300+ playbooks from four years of real growth work.</li>
+        <li><b>Which AI?</b>Different models, picked for each job.</li>
+        <li><b>What happens at 3am?</b>Three pages get rewritten and staged.</li></ul></article>
+    </div>
+  </section>
+
+  <section class="price" id="price99">
+    <div class="pricecopy">
+      <h2>All of it, for less than one dinner out with the team.</h2>
+      <p>One plan to start. Made for people who are the marketing team.</p>
+      <ul class="who"><li><b>Founders</b> who market between customer calls</li><li><b>Solo runners</b> with a site and no spare evenings</li><li><b>Teams with one marketer</b> who is doing seven jobs</li></ul>
+    </div>
+    <div class="tag"><span>From</span><strong>$99</strong><span>a month, after 14 free days</span>
+      <button class="btn cta" data-open="signup">Start free</button><small>No card needed</small></div>
+  </section>
+  <footer><span class="logo"><svg role="img" aria-label="Slate" height="26" width="98" viewBox="0 0 98 26" fill="none"><path d="M36.4524 16.5475H38.6368C38.6975 17.402 38.9503 18.1649 39.3953 18.8363C39.8403 19.5076 40.4471 20.0366 41.2157 20.4231C42.0045 20.8097 42.9248 21.0029 43.9766 21.0029C44.8868 21.0029 45.6453 20.8707 46.252 20.6062C46.8791 20.3214 47.3443 19.9349 47.6477 19.4466C47.9713 18.9583 48.1331 18.3887 48.1331 17.7377C48.1331 17.0663 47.9713 16.5272 47.6477 16.1203C47.324 15.7134 46.8588 15.3676 46.252 15.0827C45.6453 14.7979 44.9272 14.5233 44.0979 14.2588C43.3091 14.0147 42.5102 13.7298 41.7011 13.4043C40.8921 13.0788 40.1336 12.6821 39.4256 12.2142C38.738 11.7463 38.1817 11.1868 37.757 10.5358C37.3322 9.86444 37.1198 9.06084 37.1198 8.125C37.1198 7.20951 37.3626 6.35505 37.848 5.56162C38.3537 4.74785 39.0818 4.09683 40.0324 3.60857C41.0033 3.09996 42.1663 2.84566 43.5215 2.84566C45.6453 2.84566 47.233 3.42547 48.2848 4.58509C49.3366 5.74472 49.8422 7.28071 49.8018 9.19307H47.6173C47.5769 7.74863 47.1723 6.71107 46.4037 6.0804C45.6351 5.44973 44.6339 5.13439 43.4001 5.13439C42.3686 5.13439 41.4685 5.37852 40.6999 5.86678C39.9313 6.3347 39.547 7.07727 39.547 8.09448C39.547 8.54206 39.6279 8.93877 39.7897 9.28462C39.9718 9.61013 40.2549 9.91529 40.6392 10.2001C41.0438 10.4849 41.5798 10.7698 42.2472 11.0546C42.9349 11.3191 43.7743 11.614 44.7654 11.9396C45.4126 12.143 46.07 12.3871 46.7375 12.6719C47.4252 12.9568 48.0522 13.3128 48.6185 13.74C49.2051 14.1672 49.6703 14.7165 50.0141 15.3879C50.3782 16.0389 50.5603 16.8629 50.5603 17.8597C50.5603 18.8159 50.3277 19.7111 49.8624 20.5452C49.4175 21.359 48.7095 22.0201 47.7387 22.5288C46.788 23.0374 45.5542 23.2917 44.0373 23.2917C42.7428 23.2917 41.6303 23.1187 40.6999 22.7729C39.7897 22.4067 39.0413 21.9388 38.4548 21.3691C37.8682 20.7995 37.4131 20.2095 37.0895 19.5992C36.7861 18.9685 36.5838 18.3785 36.4827 17.8292C36.3816 17.2799 36.3715 16.8527 36.4524 16.5475Z" fill="currentColor"></path><path d="M53.1396 1.625H55.5668V22.9865H53.1396V1.625Z" fill="currentColor"></path><path d="M64.6525 23.2917C63.4591 23.2917 62.3568 22.956 61.3455 22.2846C60.3544 21.5929 59.5555 20.6571 58.9487 19.4771C58.3621 18.2768 58.0688 16.9137 58.0688 15.3879C58.0688 13.8621 58.3722 12.499 58.979 11.2987C59.5858 10.0984 60.405 9.15238 61.4365 8.46068C62.4883 7.76897 63.6614 7.42312 64.9559 7.42312C66.3717 7.42312 67.4437 7.78932 68.1719 8.52171C68.9203 9.23376 69.4259 10.1899 69.6889 11.3903C69.972 12.5906 70.1136 13.9231 70.1136 15.3879C70.1136 16.161 70.0327 17.0053 69.8709 17.9208C69.7091 18.8159 69.4259 19.6805 69.0214 20.5147C68.6371 21.3284 68.091 21.9998 67.383 22.5288C66.6751 23.0374 65.7649 23.2917 64.6525 23.2917ZM65.2593 20.9724C66.2908 20.9724 67.1403 20.7181 67.8078 20.2095C68.4955 19.7009 69.0012 19.0295 69.3248 18.1954C69.6484 17.341 69.8102 16.4051 69.8102 15.3879C69.8102 14.269 69.6383 13.2924 69.2944 12.4583C68.9708 11.6039 68.4652 10.9427 67.7775 10.4748C67.11 9.9865 66.2706 9.74237 65.2593 9.74237C63.7423 9.74237 62.5692 10.2815 61.7399 11.3597C60.9106 12.4176 60.496 13.7604 60.496 15.3879C60.496 16.4662 60.6982 17.4325 61.1028 18.287C61.5275 19.1211 62.0939 19.7823 62.8018 20.2705C63.5299 20.7385 64.3491 20.9724 65.2593 20.9724ZM69.8102 7.72829H72.2374V22.9865H70.0226C70.0226 22.9865 70.0024 22.8034 69.9619 22.4372C69.9417 22.071 69.9113 21.6438 69.8709 21.1555C69.8304 20.6672 69.8102 20.2604 69.8102 19.9349V7.72829Z" fill="currentColor"></path><path d="M74.2196 7.72829H83.1395V10.017H74.2196V7.72829ZM77.466 3.76115H79.8931V22.9865H77.466V3.76115Z" fill="currentColor"></path><path d="M95.5407 18.0734H97.8162C97.6544 19.0702 97.2903 19.9654 96.724 20.7588C96.1779 21.5319 95.4497 22.1524 94.5395 22.6203C93.6496 23.0679 92.618 23.2917 91.4449 23.2917C90.0291 23.2917 88.7548 22.956 87.6221 22.2846C86.4894 21.5929 85.5894 20.6571 84.9219 19.4771C84.2747 18.2768 83.951 16.9137 83.951 15.3879C83.951 13.8621 84.2645 12.499 84.8916 11.2987C85.5388 10.0984 86.4187 9.15238 87.5311 8.46068C88.6436 7.76897 89.8976 7.42312 91.2932 7.42312C92.7697 7.42312 94.0136 7.7588 95.025 8.43016C96.0565 9.08118 96.815 10.0475 97.3004 11.3292C97.8061 12.5906 98.0084 14.1469 97.9072 15.9982H86.3782C86.4793 16.9951 86.7524 17.8699 87.1974 18.6227C87.6423 19.3754 88.2289 19.9654 88.9571 20.3926C89.6852 20.7995 90.5145 21.0029 91.4449 21.0029C92.4764 21.0029 93.3462 20.7385 94.0541 20.2095C94.7822 19.6602 95.2778 18.9482 95.5407 18.0734ZM91.3842 9.71185C90.1302 9.71185 89.0784 10.078 88.2289 10.8104C87.3794 11.5428 86.8131 12.5397 86.5299 13.8011H95.4194C95.3385 12.4583 94.9036 11.4411 94.1148 10.7494C93.3462 10.0577 92.436 9.71185 91.3842 9.71185Z" fill="currentColor"></path><path d="M25.9539 11.8973C25.9844 12.2608 26.0003 12.6286 26.0003 13C26.0003 20.1797 20.1799 26 13.0002 26C10.9098 26 8.9348 25.5065 7.185 24.6299L12.5706 13.0805L25.9539 11.8973ZM13.0002 0C14.838 0 16.5867 0.381571 18.1716 1.06947L12.5706 13.0805L0.0535326 14.1871C0.0181407 13.7962 0 13.4002 0 13C1.21899e-05 5.82031 5.82038 0 13.0002 0Z" fill="currentColor"></path></svg></span><p>Would you rather have people do all of this for you?</p><button class="btn ghost" data-flip="team">Flip the site over</button></footer>
+</main>
+
+<!-- ============ FACE TWO: Run it for me ============ -->
+<main class="face team" id="face-team" inert>
+  <section class="hero" id="bridge">
+    <canvas id="c-bridge" aria-hidden="true"></canvas>
+    <header class="top"><span class="logo"><svg role="img" aria-label="Slate" height="26" width="98" viewBox="0 0 98 26" fill="none"><path d="M36.4524 16.5475H38.6368C38.6975 17.402 38.9503 18.1649 39.3953 18.8363C39.8403 19.5076 40.4471 20.0366 41.2157 20.4231C42.0045 20.8097 42.9248 21.0029 43.9766 21.0029C44.8868 21.0029 45.6453 20.8707 46.252 20.6062C46.8791 20.3214 47.3443 19.9349 47.6477 19.4466C47.9713 18.9583 48.1331 18.3887 48.1331 17.7377C48.1331 17.0663 47.9713 16.5272 47.6477 16.1203C47.324 15.7134 46.8588 15.3676 46.252 15.0827C45.6453 14.7979 44.9272 14.5233 44.0979 14.2588C43.3091 14.0147 42.5102 13.7298 41.7011 13.4043C40.8921 13.0788 40.1336 12.6821 39.4256 12.2142C38.738 11.7463 38.1817 11.1868 37.757 10.5358C37.3322 9.86444 37.1198 9.06084 37.1198 8.125C37.1198 7.20951 37.3626 6.35505 37.848 5.56162C38.3537 4.74785 39.0818 4.09683 40.0324 3.60857C41.0033 3.09996 42.1663 2.84566 43.5215 2.84566C45.6453 2.84566 47.233 3.42547 48.2848 4.58509C49.3366 5.74472 49.8422 7.28071 49.8018 9.19307H47.6173C47.5769 7.74863 47.1723 6.71107 46.4037 6.0804C45.6351 5.44973 44.6339 5.13439 43.4001 5.13439C42.3686 5.13439 41.4685 5.37852 40.6999 5.86678C39.9313 6.3347 39.547 7.07727 39.547 8.09448C39.547 8.54206 39.6279 8.93877 39.7897 9.28462C39.9718 9.61013 40.2549 9.91529 40.6392 10.2001C41.0438 10.4849 41.5798 10.7698 42.2472 11.0546C42.9349 11.3191 43.7743 11.614 44.7654 11.9396C45.4126 12.143 46.07 12.3871 46.7375 12.6719C47.4252 12.9568 48.0522 13.3128 48.6185 13.74C49.2051 14.1672 49.6703 14.7165 50.0141 15.3879C50.3782 16.0389 50.5603 16.8629 50.5603 17.8597C50.5603 18.8159 50.3277 19.7111 49.8624 20.5452C49.4175 21.359 48.7095 22.0201 47.7387 22.5288C46.788 23.0374 45.5542 23.2917 44.0373 23.2917C42.7428 23.2917 41.6303 23.1187 40.6999 22.7729C39.7897 22.4067 39.0413 21.9388 38.4548 21.3691C37.8682 20.7995 37.4131 20.2095 37.0895 19.5992C36.7861 18.9685 36.5838 18.3785 36.4827 17.8292C36.3816 17.2799 36.3715 16.8527 36.4524 16.5475Z" fill="currentColor"></path><path d="M53.1396 1.625H55.5668V22.9865H53.1396V1.625Z" fill="currentColor"></path><path d="M64.6525 23.2917C63.4591 23.2917 62.3568 22.956 61.3455 22.2846C60.3544 21.5929 59.5555 20.6571 58.9487 19.4771C58.3621 18.2768 58.0688 16.9137 58.0688 15.3879C58.0688 13.8621 58.3722 12.499 58.979 11.2987C59.5858 10.0984 60.405 9.15238 61.4365 8.46068C62.4883 7.76897 63.6614 7.42312 64.9559 7.42312C66.3717 7.42312 67.4437 7.78932 68.1719 8.52171C68.9203 9.23376 69.4259 10.1899 69.6889 11.3903C69.972 12.5906 70.1136 13.9231 70.1136 15.3879C70.1136 16.161 70.0327 17.0053 69.8709 17.9208C69.7091 18.8159 69.4259 19.6805 69.0214 20.5147C68.6371 21.3284 68.091 21.9998 67.383 22.5288C66.6751 23.0374 65.7649 23.2917 64.6525 23.2917ZM65.2593 20.9724C66.2908 20.9724 67.1403 20.7181 67.8078 20.2095C68.4955 19.7009 69.0012 19.0295 69.3248 18.1954C69.6484 17.341 69.8102 16.4051 69.8102 15.3879C69.8102 14.269 69.6383 13.2924 69.2944 12.4583C68.9708 11.6039 68.4652 10.9427 67.7775 10.4748C67.11 9.9865 66.2706 9.74237 65.2593 9.74237C63.7423 9.74237 62.5692 10.2815 61.7399 11.3597C60.9106 12.4176 60.496 13.7604 60.496 15.3879C60.496 16.4662 60.6982 17.4325 61.1028 18.287C61.5275 19.1211 62.0939 19.7823 62.8018 20.2705C63.5299 20.7385 64.3491 20.9724 65.2593 20.9724ZM69.8102 7.72829H72.2374V22.9865H70.0226C70.0226 22.9865 70.0024 22.8034 69.9619 22.4372C69.9417 22.071 69.9113 21.6438 69.8709 21.1555C69.8304 20.6672 69.8102 20.2604 69.8102 19.9349V7.72829Z" fill="currentColor"></path><path d="M74.2196 7.72829H83.1395V10.017H74.2196V7.72829ZM77.466 3.76115H79.8931V22.9865H77.466V3.76115Z" fill="currentColor"></path><path d="M95.5407 18.0734H97.8162C97.6544 19.0702 97.2903 19.9654 96.724 20.7588C96.1779 21.5319 95.4497 22.1524 94.5395 22.6203C93.6496 23.0679 92.618 23.2917 91.4449 23.2917C90.0291 23.2917 88.7548 22.956 87.6221 22.2846C86.4894 21.5929 85.5894 20.6571 84.9219 19.4771C84.2747 18.2768 83.951 16.9137 83.951 15.3879C83.951 13.8621 84.2645 12.499 84.8916 11.2987C85.5388 10.0984 86.4187 9.15238 87.5311 8.46068C88.6436 7.76897 89.8976 7.42312 91.2932 7.42312C92.7697 7.42312 94.0136 7.7588 95.025 8.43016C96.0565 9.08118 96.815 10.0475 97.3004 11.3292C97.8061 12.5906 98.0084 14.1469 97.9072 15.9982H86.3782C86.4793 16.9951 86.7524 17.8699 87.1974 18.6227C87.6423 19.3754 88.2289 19.9654 88.9571 20.3926C89.6852 20.7995 90.5145 21.0029 91.4449 21.0029C92.4764 21.0029 93.3462 20.7385 94.0541 20.2095C94.7822 19.6602 95.2778 18.9482 95.5407 18.0734ZM91.3842 9.71185C90.1302 9.71185 89.0784 10.078 88.2289 10.8104C87.3794 11.5428 86.8131 12.5397 86.5299 13.8011H95.4194C95.3385 12.4583 94.9036 11.4411 94.1148 10.7494C93.3462 10.0577 92.436 9.71185 91.3842 9.71185Z" fill="currentColor"></path><path d="M25.9539 11.8973C25.9844 12.2608 26.0003 12.6286 26.0003 13C26.0003 20.1797 20.1799 26 13.0002 26C10.9098 26 8.9348 25.5065 7.185 24.6299L12.5706 13.0805L25.9539 11.8973ZM13.0002 0C14.838 0 16.5867 0.381571 18.1716 1.06947L12.5706 13.0805L0.0535326 14.1871C0.0181407 13.7962 0 13.4002 0 13C1.21899e-05 5.82031 5.82038 0 13.0002 0Z" fill="currentColor"></path></svg></span>
+      <nav><a href="#build">What we build</a><a href="#ready">AI-ready</a><a href="#hours">Hours and pricing</a></nav>
+      <button class="btn cta" data-open="demo">Book a demo</button></header>
+    <div class="copy">
+      <h1>Draw the outcome. We hold it up.</h1>
+      <p>We build your agents, workflows and API connections on Slate, run them with our own people, and own the result.</p>
+      <div class="row"><button class="btn cta" data-open="demo">Book a demo</button><small>From $499 a month</small></div>
+    </div>
+    <div id="handles"></div>
+    <div class="load">
+      <p id="loadhint">Pull any point on the line. The structure under it changes to carry the load.</p>
+      <dl><div class="l-a"><dt>Custom agents</dt><dd id="n-a">0</dd></div><div class="l-w"><dt>Workflows</dt><dd id="n-w">0</dd></div><div class="l-c"><dt>API connections</dt><dd id="n-c">0</dd></div><div class="l-h"><dt>Hours from our people</dt><dd id="n-h">0</dd></div></dl>
+      <small>Example plan. Yours comes out of the demo call.</small>
+    </div>
+  </section>
+
+  <section class="commission" id="build">
+    <h2>Say it in one sentence. We build it.</h2>
+    <p class="lead">Every company works differently, so nothing here comes off a shelf. Change the underlined words to commission an agent.</p>
+    <p class="sentence" id="sentence"></p>
+    <ol class="line" id="spec"></ol>
+    <p class="foot" id="specfoot"></p>
+  </section>
+
+  <section class="ready" id="ready">
+    <h2>We leave your team able to run it.</h2>
+    <p class="lead">Owning the outcome is half the job. The other half is making your company AI-ready, so people know how to brief agents, check their work and trust the result.</p>
+    <div class="stairs">
+      <article style="--h:1"><div><h3>Map</h3><p>We study your site, your data and how your team works. Then we pick one outcome together and write it down.</p></div></article>
+      <article style="--h:2"><div><h3>Build</h3><p>Our engineers build your agents and workflows on Slate, and connect them to the tools you already use.</p></div></article>
+      <article style="--h:3"><div><h3>Run</h3><p>Our people and your agents do the work each week. You approve what matters and see what moved.</p></div></article>
+      <article style="--h:4"><div><h3>Teach</h3><p>Your team learns to brief, check and extend the agents. New ideas stop needing a new hire.</p></div></article>
+    </div>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="hcopy"><h2>Pay for the hours. We answer for the outcome.</h2>
+      <p>There are three kinds of hours. Pick the company closest to yours, then drag the mix.</p>
+      <div class="pre" role="group" aria-label="Company type"><button data-pre="lean" aria-pressed="false">Startup, lean team</button><button data-pre="ai" aria-pressed="true">AI-native company</button><button data-pre="ent" aria-pressed="false">Enterprise</button></div>
+      <p class="why" id="why"></p>
+      <div class="from"><span>Starts at</span><strong>$499</strong><span>a month</span></div>
+      <button class="btn cta" data-open="demo" id="mixcta">Book a demo with this mix</button></div>
+    <div class="stacks" id="stacks"></div>
+  </section>
+
+  <section class="proof">
+    <h2>The people behind it have worked with 300+ companies.</h2>
+    <p class="lead">Slate comes from the TripleDart team. These are customer results shown on slatehq.com today.</p>
+    <dl><div><dd>275%</dd><dt>more organic traffic</dt></div><div><dd>14x</dd><dt>blog traffic</dt></div><div><dd>134%</dd><dt>more AI citations</dt></div><div><dd>800+</dd><dt>LLM sessions a month</dt></div></dl>
+  </section>
+
+  <section class="sign"><h2>Bring us the number you are scared of.</h2><button class="btn cta" data-open="demo">Book a demo</button></section>
+  <footer><span class="logo"><svg role="img" aria-label="Slate" height="26" width="98" viewBox="0 0 98 26" fill="none"><path d="M36.4524 16.5475H38.6368C38.6975 17.402 38.9503 18.1649 39.3953 18.8363C39.8403 19.5076 40.4471 20.0366 41.2157 20.4231C42.0045 20.8097 42.9248 21.0029 43.9766 21.0029C44.8868 21.0029 45.6453 20.8707 46.252 20.6062C46.8791 20.3214 47.3443 19.9349 47.6477 19.4466C47.9713 18.9583 48.1331 18.3887 48.1331 17.7377C48.1331 17.0663 47.9713 16.5272 47.6477 16.1203C47.324 15.7134 46.8588 15.3676 46.252 15.0827C45.6453 14.7979 44.9272 14.5233 44.0979 14.2588C43.3091 14.0147 42.5102 13.7298 41.7011 13.4043C40.8921 13.0788 40.1336 12.6821 39.4256 12.2142C38.738 11.7463 38.1817 11.1868 37.757 10.5358C37.3322 9.86444 37.1198 9.06084 37.1198 8.125C37.1198 7.20951 37.3626 6.35505 37.848 5.56162C38.3537 4.74785 39.0818 4.09683 40.0324 3.60857C41.0033 3.09996 42.1663 2.84566 43.5215 2.84566C45.6453 2.84566 47.233 3.42547 48.2848 4.58509C49.3366 5.74472 49.8422 7.28071 49.8018 9.19307H47.6173C47.5769 7.74863 47.1723 6.71107 46.4037 6.0804C45.6351 5.44973 44.6339 5.13439 43.4001 5.13439C42.3686 5.13439 41.4685 5.37852 40.6999 5.86678C39.9313 6.3347 39.547 7.07727 39.547 8.09448C39.547 8.54206 39.6279 8.93877 39.7897 9.28462C39.9718 9.61013 40.2549 9.91529 40.6392 10.2001C41.0438 10.4849 41.5798 10.7698 42.2472 11.0546C42.9349 11.3191 43.7743 11.614 44.7654 11.9396C45.4126 12.143 46.07 12.3871 46.7375 12.6719C47.4252 12.9568 48.0522 13.3128 48.6185 13.74C49.2051 14.1672 49.6703 14.7165 50.0141 15.3879C50.3782 16.0389 50.5603 16.8629 50.5603 17.8597C50.5603 18.8159 50.3277 19.7111 49.8624 20.5452C49.4175 21.359 48.7095 22.0201 47.7387 22.5288C46.788 23.0374 45.5542 23.2917 44.0373 23.2917C42.7428 23.2917 41.6303 23.1187 40.6999 22.7729C39.7897 22.4067 39.0413 21.9388 38.4548 21.3691C37.8682 20.7995 37.4131 20.2095 37.0895 19.5992C36.7861 18.9685 36.5838 18.3785 36.4827 17.8292C36.3816 17.2799 36.3715 16.8527 36.4524 16.5475Z" fill="currentColor"></path><path d="M53.1396 1.625H55.5668V22.9865H53.1396V1.625Z" fill="currentColor"></path><path d="M64.6525 23.2917C63.4591 23.2917 62.3568 22.956 61.3455 22.2846C60.3544 21.5929 59.5555 20.6571 58.9487 19.4771C58.3621 18.2768 58.0688 16.9137 58.0688 15.3879C58.0688 13.8621 58.3722 12.499 58.979 11.2987C59.5858 10.0984 60.405 9.15238 61.4365 8.46068C62.4883 7.76897 63.6614 7.42312 64.9559 7.42312C66.3717 7.42312 67.4437 7.78932 68.1719 8.52171C68.9203 9.23376 69.4259 10.1899 69.6889 11.3903C69.972 12.5906 70.1136 13.9231 70.1136 15.3879C70.1136 16.161 70.0327 17.0053 69.8709 17.9208C69.7091 18.8159 69.4259 19.6805 69.0214 20.5147C68.6371 21.3284 68.091 21.9998 67.383 22.5288C66.6751 23.0374 65.7649 23.2917 64.6525 23.2917ZM65.2593 20.9724C66.2908 20.9724 67.1403 20.7181 67.8078 20.2095C68.4955 19.7009 69.0012 19.0295 69.3248 18.1954C69.6484 17.341 69.8102 16.4051 69.8102 15.3879C69.8102 14.269 69.6383 13.2924 69.2944 12.4583C68.9708 11.6039 68.4652 10.9427 67.7775 10.4748C67.11 9.9865 66.2706 9.74237 65.2593 9.74237C63.7423 9.74237 62.5692 10.2815 61.7399 11.3597C60.9106 12.4176 60.496 13.7604 60.496 15.3879C60.496 16.4662 60.6982 17.4325 61.1028 18.287C61.5275 19.1211 62.0939 19.7823 62.8018 20.2705C63.5299 20.7385 64.3491 20.9724 65.2593 20.9724ZM69.8102 7.72829H72.2374V22.9865H70.0226C70.0226 22.9865 70.0024 22.8034 69.9619 22.4372C69.9417 22.071 69.9113 21.6438 69.8709 21.1555C69.8304 20.6672 69.8102 20.2604 69.8102 19.9349V7.72829Z" fill="currentColor"></path><path d="M74.2196 7.72829H83.1395V10.017H74.2196V7.72829ZM77.466 3.76115H79.8931V22.9865H77.466V3.76115Z" fill="currentColor"></path><path d="M95.5407 18.0734H97.8162C97.6544 19.0702 97.2903 19.9654 96.724 20.7588C96.1779 21.5319 95.4497 22.1524 94.5395 22.6203C93.6496 23.0679 92.618 23.2917 91.4449 23.2917C90.0291 23.2917 88.7548 22.956 87.6221 22.2846C86.4894 21.5929 85.5894 20.6571 84.9219 19.4771C84.2747 18.2768 83.951 16.9137 83.951 15.3879C83.951 13.8621 84.2645 12.499 84.8916 11.2987C85.5388 10.0984 86.4187 9.15238 87.5311 8.46068C88.6436 7.76897 89.8976 7.42312 91.2932 7.42312C92.7697 7.42312 94.0136 7.7588 95.025 8.43016C96.0565 9.08118 96.815 10.0475 97.3004 11.3292C97.8061 12.5906 98.0084 14.1469 97.9072 15.9982H86.3782C86.4793 16.9951 86.7524 17.8699 87.1974 18.6227C87.6423 19.3754 88.2289 19.9654 88.9571 20.3926C89.6852 20.7995 90.5145 21.0029 91.4449 21.0029C92.4764 21.0029 93.3462 20.7385 94.0541 20.2095C94.7822 19.6602 95.2778 18.9482 95.5407 18.0734ZM91.3842 9.71185C90.1302 9.71185 89.0784 10.078 88.2289 10.8104C87.3794 11.5428 86.8131 12.5397 86.5299 13.8011H95.4194C95.3385 12.4583 94.9036 11.4411 94.1148 10.7494C93.3462 10.0577 92.436 9.71185 91.3842 9.71185Z" fill="currentColor"></path><path d="M25.9539 11.8973C25.9844 12.2608 26.0003 12.6286 26.0003 13C26.0003 20.1797 20.1799 26 13.0002 26C10.9098 26 8.9348 25.5065 7.185 24.6299L12.5706 13.0805L25.9539 11.8973ZM13.0002 0C14.838 0 16.5867 0.381571 18.1716 1.06947L12.5706 13.0805L0.0535326 14.1871C0.0181407 13.7962 0 13.4002 0 13C1.21899e-05 5.82031 5.82038 0 13.0002 0Z" fill="currentColor"></path></svg></span><p>Would you rather run it yourself for $99 a month?</p><button class="btn ghost" data-flip="self">Flip the site over</button></footer>
+</main>
+
+<i class="edge l"></i><i class="edge r"></i>
+</div>
+</div>
+
+<!-- the toggle: click it, or grab it and turn the slab by hand -->
+<div id="dock" role="group" aria-label="How do you want to work with Slate?">
+  <i id="thumb"></i>
+  <button id="t-self" data-flip="self" aria-pressed="true"><b>I run Slate</b><span>$99, sign up</span></button>
+  <button id="t-team" data-flip="team" aria-pressed="false"><b>Run it for me</b><span>from $499, demo</span></button>
+</div>
+
+<dialog id="signup" aria-labelledby="su-h">
+  <form id="suform" novalidate>
+    <button type="button" class="x" data-close aria-label="Close">×</button>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <fieldset data-s="0"><legend id="su-h">Where does Slate clock in?</legend>
+      <label for="su-site">Your website</label><input id="su-site" placeholder="yourcompany.com" autocomplete="url">
+      <label for="su-r1">Two rivals to keep an eye on</label><input id="su-r1" placeholder="rival.com"><input id="su-r2" aria-label="Second rival" placeholder="otherrival.com"></fieldset>
+    <fieldset data-s="1"><legend>What should be better by morning?</legend><div class="picks" id="su-goals"></div></fieldset>
+    <fieldset data-s="2"><legend>When do you wake up?</legend>
+      <svg viewBox="-110 -110 220 220" id="alarm" aria-hidden="true"><circle r="100"/><g id="ticks"></g><line id="hh" y2="-48"/><line id="mh" y2="-74"/><circle r="8" class="pin"/></svg>
+      <output id="wakeout" for="su-wake">7:00 am</output>
+      <label class="sr" for="su-wake">Wake-up time</label><input type="range" id="su-wake" min="300" max="660" step="15" value="420">
+      <label for="su-mail">Where should your morning list go?</label><input id="su-mail" type="email" placeholder="you@yourcompany.com" autocomplete="email"></fieldset>
+    <fieldset data-s="3"><legend id="su-done">Good night.</legend><p id="su-sum"></p><button type="button" class="btn cta" data-close>Turn off the light</button></fieldset>
+    <p class="err" id="su-err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn ghost" id="su-back">Back</button><button class="btn cta" id="su-next">Next</button></div>
+    <small class="mock">Mock flow. Nothing is sent.</small>
+  </form>
+</dialog>
+
+<dialog id="demo" aria-labelledby="de-h">
+  <form id="deform" novalidate>
+    <button type="button" class="x" data-close aria-label="Close">×</button>
+    <h2 id="de-h">The brief</h2>
+    <p class="brief">We want <select id="de-goal" aria-label="Outcome"><option>more qualified pipeline</option><option>to be named in AI answers</option><option>more organic traffic</option><option>a team that is AI-ready</option></select> for <input id="de-co" aria-label="Company" placeholder="your company">. We are <select id="de-size" aria-label="Company type"><option value="lean">a startup with a lean team</option><option value="ai">an AI-native company</option><option value="ent">an enterprise</option></select>, and we need it by <select id="de-by" aria-label="Deadline"><option>next quarter</option><option>the middle of the year</option><option>the end of the year</option></select>. Send the invite to <input id="de-mail" type="email" aria-label="Work email" placeholder="you@company.com" autocomplete="email">.</p>
+    <div class="slots" id="slots" role="group" aria-label="Pick a time"></div>
+    <div class="signs"><div><canvas id="pad" width="600" height="180" aria-label="Optional signature area"></canvas><span>You, if you like signing things</span></div>
+      <div><svg viewBox="0 0 300 90" id="oursign" aria-hidden="true"><path pathLength="1" d="M42 26c-10-14-34-4-24 10 8 11 30 10 24 26-6 14-32 8-32-4M62 8c-4 24-8 44-6 58M82 44c-14-6-20 22-6 22 10 0 12-20 12-20s-4 22 6 20M108 16c-4 20-8 50 4 50M98 34h24M128 52c18 0 18-14 8-14-14 0-14 28 2 28 12 0 20-8 28-20 20 8 60 10 112-18"/></svg><span>Slate, once you pick a time</span></div></div>
+    <p class="err" id="de-err" role="alert"></p>
+    <button class="btn cta" id="de-go">Book the demo</button>
+    <small class="mock">Mock flow. Nothing is sent. This is a brief, not a contract.</small>
+    <div class="stamp" id="stamp" role="status"></div>
+  </form>
+</dialog>
+
+<script src="lib/three-0.128.0.min.js"></script>
+<script src="night.js"></script>
+<script src="bridge.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

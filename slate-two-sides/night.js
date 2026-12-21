@@ -82,7 +82,7 @@ const frame=now=>{size();const s=now/1000,a=W/Hh;
  cm.color.copy(sky).lerp(new T.Color('#ffffff'),.3+.35*day);stars.material.opacity=1-day;hemi.intensity=.62+.12*day;key.color.set(day>.5?0xffe2c0:0xdfe2ff);
  site.scale.setScalar(narrow?.82:1);const br=1+.035*Math.sin(s*1.35);duvet.scale.y=br;head.position.y=1.55+.03*Math.sin(s*1.35+.4);
  const D=narrow?Math.min(58,25/a):Math.max(23,37/Math.max(a,1.1));cam.position.set(-3.2+mx*1.2,8+D*.12-my*.8,D);cam.lookAt(narrow?0:-1.5,narrow?D*.085:3.05,0);
- const th=Math.sin(Math.PI*(.12+.8*t));moon.position.set(narrow?3.6+t*3.2:7.2+t*5.6,narrow?.5+th*1.6:1.4+th*4.4,-9);moon.lookAt(cam.position);mm.color.set(day>.6?0xffe27a:0xfff4d2);moon.scale.setScalar(narrow?.6:1.15);
+ const th=Math.sin(Math.PI*(.12+.8*t));moon.position.set(narrow?6.7+t*.7:7.2+t*5.6,narrow?.5+th*1.6:1.4+th*4.4,-9);moon.lookAt(cam.position);mm.color.set(day>.6?0xffe27a:0xfff4d2);moon.scale.setScalar(narrow?.6:1.15);
  key.position.set(moon.position.x*.8+(day*-2),13,8);
  drawPage(Math.max(0,Math.min(1,(t-.12)/.5)));plank.position.y=2.55-1.9*Math.max(0,Math.min(1,(t-.12)/.5));
  bars.forEach((b,j)=>{const g=.25+Math.max(0,Math.min(1,(t-.45-j*.05)/.25))*(.4+j*.42);b.scale.y=g;b.position.y=b.base*br+g/2-.1});
